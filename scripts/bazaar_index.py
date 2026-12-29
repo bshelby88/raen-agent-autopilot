@@ -233,7 +233,8 @@ def cmd_check(_args):
         if res["status"] == 200:
             try:
                 j = json.loads(res["body"])
-                items = j.get("items") or j.get("results") or []
+                # search API returns {"resources": [...], "searchMethod": ...}
+                items = j.get("resources") or j.get("items") or j.get("results") or []
                 n_items = len(items)
                 hits = _hits_from(items)
             except Exception as e:  # noqa: BLE001
@@ -243,20 +244,53 @@ def cmd_check(_args):
         for h in hits:
             all_hits[h["resource"]] = h
         print(f"SEARCH {q!r:28s} http={res['status']} items={n_items} raen_hits={len(hits)}")
-    # direct payTo lookup
-    res = http(f"{SEARCH_URL}?payTo={CANONICAL}&limit=50")
+    # direct payTo lookup (limit is capped at 20 by the API)
+    res = http(f"{SEARCH_URL}?payTo={CANONICAL}&limit=20")
     payto_hits = []
     if res["status"] == 200:
         try:
             j = json.loads(res["body"])
-            payto_hits = _hits_from(j.get("items") or j.get("results") or [])
+            payto_hits = _hits_from(j.get("resources") or j.get("items") or [])
         except Exception as e:  # noqa: BLE001
             res["error"] = f"parse: {e}"
     for h in payto_hits:
         all_hits[h["resource"]] = h
     print(f"SEARCH payTo={CANONICAL[:10]}… http={res['status']} raen_hits={len(payto_hits)}")
+    # full catalog scan (GET /discovery/resources is paginated: items + pagination.total)
+    catalog_total = 0
+    catalog_hits = []
+    offset = 0
+    for _ in range(10):
+        r2 = http(f"{RESOURCES_URL}?type=http&limit=1000&offset={offset}")
+        if r2["status"] != 200:
+            break
+        try:
+            j2 = json.loads(r2["body"])
+        except Exception:  # noqa: BLE001
+            break
+        items2 = j2.get("items") or []
+        pg = j2.get("pagination") or {}
+        catalog_total = pg.get("total") or catalog_total
+        hits2 = _hits_from(items2)
+        catalog_hits.extend(hits2)
+        for h in hits2:
+            all_hits[h["resource"]] = h
+        offset += len(items2)
+        if not items2 or offset >= (catalog_total or 0):
+            break
+    print(f"CATALOG scanned={offset} total={catalog_total} raen_hits={len(catalog_hits)}")
+    # Agentic Market public API (separate frontend surface)
+    am = []
+    for q in ("shipgate", "RAEN", "address check"):
+        r3 = http(f"https://api.agentic.market/v1/services/search?q={urllib.parse.quote(q)}")
+        body = r3["body"] or ""
+        found = ("shipgate402" in body) or any(a in body.lower() for a in RAEN_ADDRESSES)
+        am.append({"query": q, "status": r3["status"], "found": found, "bytes": len(body)})
+        print(f"AGENTIC_MARKET {q!r:16s} http={r3['status']} found={found} bytes={len(body)}")
     st["last_check_at"] = now()
     st["last_check"] = {"queries": queries, "payto_status": res["status"], "payto_hits": len(payto_hits),
+                         "catalog_scanned": offset, "catalog_total": catalog_total,
+                         "catalog_hits": len(catalog_hits), "agentic_market": am,
                          "raen_hits": list(all_hits.values())}
     for url, entry in st["routes"].items():
         entry["indexed"] = url in all_hits

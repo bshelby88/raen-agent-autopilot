@@ -109,7 +109,21 @@ for (const { url, entry, ageDays } of due) {
         const decoded = JSON.parse(Buffer.from(respHeader, "base64").toString("utf8"));
         tx = decoded.transaction || decoded.txHash || null;
         console.log("payment_response", JSON.stringify(decoded).slice(0, 500));
+        entry.last_payment_response = decoded;
       } catch { console.log("payment_response", "<undecodable>"); }
+    }
+    // CDP Facilitator reports Bazaar cataloging outcome in EXTENSION-RESPONSES:
+    //   {"bazaar":{"status":"success"|"processing"|"rejected","rejectedReason":...}}
+    const extHeader = paid.headers.get("extension-responses") || paid.headers.get("x-extension-responses");
+    if (extHeader) {
+      try {
+        const decoded = JSON.parse(Buffer.from(extHeader, "base64").toString("utf8"));
+        console.log("extension_responses", JSON.stringify(decoded).slice(0, 500));
+        entry.last_extension_responses = decoded;
+      } catch { console.log("extension_responses", "<undecodable>"); }
+    } else {
+      console.log("extension_responses", "<absent>");
+      entry.last_extension_responses = null;
     }
     entry.last_paid_at = now();
     entry.last_paid_status = paid.status;

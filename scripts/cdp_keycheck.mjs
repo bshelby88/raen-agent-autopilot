@@ -12,7 +12,8 @@ const b64u = (b) => Buffer.from(b).toString("base64url");
 function makeJwt(kid, secretRaw, method, host, pathq) {
   const now = Math.floor(Date.now() / 1000);
   const nonce = crypto.randomBytes(16).toString("hex");
-  const claims = { sub: kid, iss: "cdp", aud: ["cdp_service"], uris: [`${method} ${host}${pathq}`], iat: now, nbf: now, exp: now + 120 };
+  const urisPath = pathq.split("?")[0];
+  const claims = { sub: kid, iss: "cdp", aud: ["cdp_service"], uris: [`${method} ${host}${urisPath}`], iat: now, nbf: now, exp: now + 120 };
   const raw = Buffer.from(secretRaw.trim(), "base64");
   let header;
   let key;
