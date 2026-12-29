@@ -1,0 +1,24 @@
+name: cdp-keycheck
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Probe CDP credentials
+        env:
+          CDP_KID_A: ${{ secrets.CDP_KID_A }}
+          CDP_KID_B: ${{ secrets.CDP_KID_B }}
+          CDP_SEC_1: ${{ secrets.CDP_SEC_1 }}
+          CDP_SEC_2: ${{ secrets.CDP_SEC_2 }}
+        run: node scripts/cdp_keycheck.mjs
