@@ -1,0 +1,99 @@
+name: bazaar
+
+# Coinbase Bazaar (Agentic Market) indexing loop for RAEN's paid routes.
+#
+# Bazaar has no sign-up form: a route is indexed after it advertises a valid
+# `extensions.bazaar` declaration in its 402 and one payment settles through
+# the CDP Facilitator. Routes with no settlement for 30 days are removed.
+#
+# This workflow:
+#   1. validates every RAEN paid route with the public validate API
+#   2. makes a small internal self-payment (AgentCash -> canonical treasury,
+#      own wallet to own wallet, flagged internal, never revenue) when a
+#      route's last settlement is older than 25 days
+#   3. waits for indexing and searches Bazaar for RAEN's payTo
+#   4. commits the evidence to state/bazaar.json + state/bazaar-status.md
+
+on:
+  schedule:
+    - cron: "13 5 * * *"
+  workflow_dispatch:
+    inputs:
+      force:
+        description: "Pay every route even if recently paid"
+        type: boolean
+        default: false
+      wait_seconds:
+        description: "Seconds to wait for Bazaar indexing after payment"
+        default: "900"
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: autopilot-bazaar
+  cancel-in-progress: false
+
+jobs:
+  bazaar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Install node deps
+        run: |
+          npm ci --no-audit --no-fund
+          npm install --no-save --no-audit --no-fund @x402/core@2.32.0 @x402/evm@2.32.0 viem@2.58.7
+
+      - name: Validate RAEN routes with CDP validate API
+        run: python3 scripts/bazaar_index.py validate || true
+
+      - name: Internal self-pay to trigger/refresh Bazaar indexing (only when due)
+        env:
+          X402_PAYER_KEY: ${{ secrets.X402_PAYER_KEY }}
+          REPAY_AFTER_DAYS: "25"
+          FORCE_PAY: ${{ inputs.force }}
+        run: |
+          if [ "$FORCE_PAY" = "true" ]; then
+            node scripts/self_pay.mjs --force
+          else
+            node scripts/self_pay.mjs
+          fi
+
+      - name: Wait for Bazaar indexing
+        env:
+          WAIT_SECONDS: ${{ inputs.wait_seconds || 900 }}
+        run: sleep "$WAIT_SECONDS"
+
+      - name: Check Bazaar for RAEN payTo
+        run: python3 scripts/bazaar_index.py check
+
+      - name: Render status
+        run: python3 scripts/bazaar_index.py status
+
+      - name: Commit state
+        run: |
+          git config user.name "raen-autopilot"
+          git config user.email "raen-autopilot@users.noreply.github.com"
+          git add state
+          if git diff --cached --quiet; then
+            echo "no state change"
+            exit 0
+          fi
+          git commit -m "chore(state): bazaar index $(date -u +%Y-%m-%dT%H:%MZ)"
+          for i in 1 2 3; do
+            git pull --rebase --autostash origin main && git push && exit 0
+            sleep 5
+          done
+          echo "push failed after 3 attempts"
+          exit 1
