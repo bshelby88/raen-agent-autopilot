@@ -1,0 +1,19 @@
+# RAEN Autopilot status (2026-12-29T04:44:11Z)
+
+- heartbeat: ok=True critical_down=[] noncritical_down=['worker_health', 'worker_offers'] block=76645363
+  - OK shipgate_health HTTP 200 (90ms) 
+  - OK shipgate_ping HTTP 402 (63ms) 
+  - OK shipgate_revenue HTTP 200 (58ms) 
+  - DOWN worker_health HTTP 402 (97ms) x-vercel-error=DEPLOYMENT_DISABLED (Vercel team billing overdue - owner must pay Vercel; agent cannot); expected 200, got 402
+  - DOWN worker_offers HTTP 402 (127ms) x-vercel-error=DEPLOYMENT_DISABLED (Vercel team billing overdue - owner must pay Vercel; agent cannot); expected 200, got 402
+  - OK directory HTTP 200 (82ms) 
+  - OK directory_agents HTTP 200 (100ms) 
+- bazaar RAEN hits: 0
+- ledger totals: {'external_usdc': 0.442104, 'internal_usdc': 0.05, 'new_inbound_count': 0, 'new_external_count': 0} last_block=76642621
+  - canonical: 19.106104 USDC Base, 1e-06 ETH Base
+  - agentcash: 10.788259 USDC Base, 0.001695 ETH Base, 5.0 USDC Ethereum
+  - retired: 16.628295 USDC Base, 1e-06 ETH Base
+  - twin: 26.696473 USDC Base, 0.002492 ETH Base
+- correctness: last run {'at': '2026-12-29T04:36:53Z', 'probed': 40, 'grades': {'F': 4, 'A': 35, 'C': 1}, 'defects': {'DEAD': 4, 'PRICE_DRIFT': 1}, 'cursor_before': 30, 'cursor_after': 70, 'pool': 29344, 'new_contacts': 5}
+- outreach: sent total 0 last {'at': '2026-12-29T04:38:23Z', 'planned': 6, 'sent': 0, 'dry_run': True, 'cap': 10, 'total_sent': 0}
+- opensea: {'at': '2026-12-29T04:43:00Z', 'assets_checked': 21, 'listed': 20, 'unlisted': 1, 'new_offers': 0, 'total_offers_now': 0}
