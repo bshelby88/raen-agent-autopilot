@@ -1,12 +1,85 @@
 {
-  "sent": {},
-  "opt_outs": [],
+  "sent": {
+    "agensi.opendata.best": {
+      "url": "https://agensi.opendata.best/s/sportsbet-com-au/v1/racing",
+      "email": "ceo@apple.com",
+      "at": "2026-12-29T04:51:09Z",
+      "grade": "C",
+      "subject": "Your x402 endpoint agensi.opendata.best graded C (PRICE_DRIFT)"
+    },
+    "agent.chiemgaufilms.com": {
+      "url": "https://agent.chiemgaufilms.com/api/v1/us-market-size",
+      "email": "info@chiemgaufilms.de",
+      "at": "2026-12-29T04:51:13Z",
+      "grade": "C",
+      "subject": "Your x402 endpoint agent.chiemgaufilms.com graded C (PAYEE_MISMATCH)"
+    },
+    "aipaygen.com": {
+      "url": "https://aipaygen.com/v1/translate",
+      "email": "hello@aipaygen.com",
+      "at": "2026-12-29T04:51:17Z",
+      "grade": "C",
+      "subject": "Your x402 endpoint aipaygen.com graded C (PRICE_DRIFT)"
+    },
+    "api.knowapi.dev": {
+      "url": "https://api.knowapi.dev/v1/data/sec-insider-trades",
+      "email": "thezonemedia@gmail.com",
+      "at": "2026-12-29T04:51:21Z",
+      "grade": "C",
+      "subject": "Your x402 endpoint api.knowapi.dev graded C (PRICE_DRIFT)"
+    },
+    "api.vextorium.com": {
+      "url": "https://api.vextorium.com/v1/spain-geocode",
+      "email": "a@x.com",
+      "at": "2026-12-29T04:51:25Z",
+      "grade": "C",
+      "subject": "Your x402 endpoint api.vextorium.com graded C (PAYEE_MISMATCH)"
+    },
+    "app.mihenkai.com": {
+      "url": "https://app.mihenkai.com/x402/pay/kol/:handle",
+      "email": "hello@mihenkai.com",
+      "at": "2026-12-29T04:51:29Z",
+      "grade": "C",
+      "subject": "Your x402 endpoint app.mihenkai.com graded C (PRICE_DRIFT)"
+    },
+    "ask.singitai.app": {
+      "url": "https://ask.singitai.app/v1/models/abliteration-abliterated-model-large-v2/chat",
+      "email": "contact@singitai.app",
+      "at": "2026-12-29T04:51:33Z",
+      "grade": "C",
+      "subject": "Your x402 endpoint ask.singitai.app graded C (PRICE_DRIFT)"
+    },
+    "gero.uz": {
+      "url": "https://www.gero.uz/api/x402/verify_loan_payment",
+      "email": "kadyrbekovhamit@gmail.com",
+      "at": "2026-12-29T04:51:37Z",
+      "grade": "C",
+      "subject": "Your x402 endpoint www.gero.uz graded C (PRICE_DRIFT)"
+    },
+    "ledgerproofhq.io": {
+      "url": "https://ledgerproofhq.io/api/lain/live/solana-token-check",
+      "email": "hello@ledgerproofhq.io",
+      "at": "2026-12-29T04:51:41Z",
+      "grade": "C",
+      "subject": "Your x402 endpoint ledgerproofhq.io graded C (PRICE_DRIFT)"
+    },
+    "list-smith-production.up.railway.app": {
+      "url": "https://list-smith-production.up.railway.app/v1/fix",
+      "email": "patrol@verdictrow.com",
+      "at": "2026-12-29T04:51:45Z",
+      "grade": "C",
+      "subject": "Your x402 endpoint list-smith-production.up.railway.app graded C (PAYEE_MISMATCH)"
+    }
+  },
+  "opt_outs": [
+    "emails.hertz.com"
+  ],
   "last_run": {
-    "at": "2026-12-29T04:38:23Z",
-    "planned": 6,
-    "sent": 0,
-    "dry_run": true,
+    "at": "2026-12-29T04:51:04Z",
+    "planned": 34,
+    "sent": 10,
+    "dry_run": false,
     "cap": 10,
-    "total_sent": 0
+    "total_sent": 10
   }
 }
