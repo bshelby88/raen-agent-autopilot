@@ -1,56 +1,150 @@
 {
   "last_check": {
-    "payto_hits": 0,
-    "payto_status": 400,
+    "agentic_market": [
+      {
+        "bytes": 1418,
+        "found": true,
+        "query": "shipgate",
+        "status": 200
+      },
+      {
+        "bytes": 3350,
+        "found": false,
+        "query": "RAEN",
+        "status": 200
+      },
+      {
+        "bytes": 20757,
+        "found": false,
+        "query": "address check",
+        "status": 200
+      }
+    ],
+    "catalog_hits": 0,
+    "catalog_scanned": 10000,
+    "catalog_total": 60879,
+    "payto_hits": 7,
+    "payto_status": 200,
     "queries": [
       {
         "error": null,
-        "items": 0,
+        "items": 3,
         "query": "shipgate",
-        "raen_hits": 0,
+        "raen_hits": 3,
         "status": 200
       },
       {
         "error": null,
-        "items": 0,
+        "items": 7,
         "query": "x402 ship check",
-        "raen_hits": 0,
+        "raen_hits": 2,
         "status": 200
       },
       {
         "error": null,
-        "items": 0,
+        "items": 15,
         "query": "validate x402 endpoint",
         "raen_hits": 0,
         "status": 200
       },
       {
         "error": null,
-        "items": 0,
+        "items": 17,
         "query": "x402 liveness ping",
         "raen_hits": 0,
         "status": 200
       },
       {
         "error": null,
-        "items": 0,
+        "items": 4,
         "query": "RAEN",
-        "raen_hits": 0,
+        "raen_hits": 4,
         "status": 200
       }
     ],
-    "raen_hits": []
+    "raen_hits": [
+      {
+        "amount": "5000",
+        "description": "Deploy-gate validation for one x402 endpoint. POST { url, expect?: {amountAtoms, payTo, network} } -> live 402 decode (S1), manifest lint (S2), payTo/price truth vs on-chain settlements (S3), SHIP/FIX",
+        "l30DaysTotalCalls": 1,
+        "l30DaysUniquePayers": 1,
+        "lastCalledAt": "2026-12-25T03:51:05.113Z",
+        "network": "eip155:8453",
+        "payTo": "0x9b8a27e03ceba490953cda8ab1291c0e13baf72f",
+        "resource": "https://shipgate402.fly.dev/v1/ship-check"
+      },
+      {
+        "amount": "2000",
+        "description": "Batch deploy-gate validation: one $0.002 call validates up to 25 x402 endpoints (the directory-embed tier \u2014 built for >=10; fewer are processed with a tier note, a payer is never stranded). POST { url",
+        "l30DaysTotalCalls": null,
+        "l30DaysUniquePayers": null,
+        "lastCalledAt": "2026-12-29T15:03:38.495Z",
+        "network": "eip155:8453",
+        "payTo": "0x9b8a27e03ceba490953cda8ab1291c0e13baf72f",
+        "resource": "https://shipgate402.fly.dev/v1/ship-check/batch"
+      },
+      {
+        "amount": "1000",
+        "description": "Cheapest alive-check on this wall: GET or POST /v1/ping for $0.001 USDC on Base and receive {status:'alive', service, price_usdc, latency_ms, catalog_url}. Built for crawlers, uptime watchers, and mac",
+        "l30DaysTotalCalls": null,
+        "l30DaysUniquePayers": null,
+        "lastCalledAt": "2026-12-29T15:03:36.073Z",
+        "network": "eip155:8453",
+        "payTo": "0x9b8a27e03ceba490953cda8ab1291c0e13baf72f",
+        "resource": "https://shipgate402.fly.dev/v1/ping"
+      },
+      {
+        "amount": "10000",
+        "description": "Scan any public x402 endpoint: probe its 402 response, list defects, and grade it A-F (accepts, payee/network/asset check, latency).",
+        "l30DaysTotalCalls": 3,
+        "l30DaysUniquePayers": 2,
+        "lastCalledAt": "2026-12-25T13:44:20.403Z",
+        "network": "eip155:8453",
+        "payTo": "0x9b8a27e03ceba490953cda8ab1291c0e13baf72f",
+        "resource": "https://serverless-worker-red.vercel.app/api/x402-scan"
+      },
+      {
+        "amount": "1000",
+        "description": "Check if the RAEN Tool Worker paid API is alive: current Base block height, round-trip latency, catalog URL.",
+        "l30DaysTotalCalls": 2,
+        "l30DaysUniquePayers": 1,
+        "lastCalledAt": "2026-12-25T04:19:59.186Z",
+        "network": "eip155:8453",
+        "payTo": "0x9b8a27e03ceba490953cda8ab1291c0e13baf72f",
+        "resource": "https://serverless-worker-red.vercel.app/api/ping"
+      },
+      {
+        "amount": "1000",
+        "description": "Verify a Base transaction receipt: success or reverted status, block, decoded USDC transfers, and whether it is an x402 settlement.",
+        "l30DaysTotalCalls": 2,
+        "l30DaysUniquePayers": 1,
+        "lastCalledAt": "2026-12-25T04:20:07.569Z",
+        "network": "eip155:8453",
+        "payTo": "0x9b8a27e03ceba490953cda8ab1291c0e13baf72f",
+        "resource": "https://serverless-worker-red.vercel.app/api/receipt-check"
+      },
+      {
+        "amount": "1000",
+        "description": "Check an EVM address before sending USDC: EIP-55 checksum, known-token label, and address-poisoning lookalike detection against addresses you pass in compare=.",
+        "l30DaysTotalCalls": 2,
+        "l30DaysUniquePayers": 1,
+        "lastCalledAt": "2026-12-25T04:20:03.482Z",
+        "network": "eip155:8453",
+        "payTo": "0x9b8a27e03ceba490953cda8ab1291c0e13baf72f",
+        "resource": "https://serverless-worker-red.vercel.app/api/address-check"
+      }
+    ]
   },
-  "last_check_at": "2026-12-29T15:18:39Z",
-  "last_validate_at": "2026-12-29T15:03:34Z",
+  "last_check_at": "2026-12-29T15:39:11Z",
+  "last_validate_at": "2026-12-29T15:39:01Z",
   "routes": {
     "https://shipgate402.fly.dev/v1/ping": {
       "body": null,
-      "indexed": false,
+      "indexed": true,
       "last_paid_at": "2026-12-29T15:03:35Z",
       "last_paid_status": 200,
       "last_tx": "0x44dccbf068ed89915187d0187cf7a765d2c86ae487d7d3647ed2944fb98b7a75",
-      "last_validated_at": "2026-12-29T15:03:34Z",
+      "last_validated_at": "2026-12-29T15:39:01Z",
       "method": "GET",
       "name": "shipgate_ping",
       "url": "https://shipgate402.fly.dev/v1/ping",
@@ -247,11 +341,11 @@
       "body": {
         "url": "https://shipgate402.fly.dev/v1/ping"
       },
-      "indexed": false,
+      "indexed": true,
       "last_paid_at": "2026-12-29T15:03:37Z",
       "last_paid_status": 200,
       "last_tx": "0x9da82969b767798f13f2f9454833e47580562c430cc65270080b178c8bdaa0e5",
-      "last_validated_at": "2026-12-29T15:03:34Z",
+      "last_validated_at": "2026-12-29T15:39:01Z",
       "method": "POST",
       "name": "shipgate_ship_check",
       "url": "https://shipgate402.fly.dev/v1/ship-check",
@@ -450,11 +544,11 @@
           "https://shipgate402.fly.dev/v1/ping"
         ]
       },
-      "indexed": false,
+      "indexed": true,
       "last_paid_at": "2026-12-29T15:03:38Z",
       "last_paid_status": 200,
       "last_tx": "0x64a503f1a85eb672839c7f43872719a309f70b5504b9db67837b5e64a7b7c738",
-      "last_validated_at": "2026-12-29T15:03:34Z",
+      "last_validated_at": "2026-12-29T15:39:01Z",
       "method": "POST",
       "name": "shipgate_ship_check_batch",
       "url": "https://shipgate402.fly.dev/v1/ship-check/batch",
