@@ -1,6 +1,6 @@
 {
   "started_at": "2026-12-29T04:34:59Z",
-  "last_block": 76677815,
+  "last_block": 76784461,
   "baseline_external_usdc": 0.442104,
   "baseline_internal_usdc": 0.05,
   "inbound": [],
@@ -97,9 +97,40 @@
           "eth_base": 0.002492
         }
       }
+    },
+    {
+      "at": "2026-12-29T12:27:47Z",
+      "block": 76784461,
+      "balances": {
+        "canonical": {
+          "address": "0x9b8a27e03ceba490953cda8ab1291c0e13baf72f",
+          "label": "RAEN treasury (canonical payTo)",
+          "usdc_base": 19.106104,
+          "eth_base": 1e-06
+        },
+        "agentcash": {
+          "address": "0xfbc0eb7811d477e55261d956df39f0046e192240",
+          "label": "AgentCash (RAEN machine payer)",
+          "usdc_base": 10.788259,
+          "eth_base": 0.001695,
+          "usdc_ethereum": 5.0
+        },
+        "retired": {
+          "address": "0x7861db4efc14a1ed5dd8c96c528a3796560f1393",
+          "label": "RAEN legacy treasury (retired)",
+          "usdc_base": 16.628295,
+          "eth_base": 1e-06
+        },
+        "twin": {
+          "address": "0x9b8a2786a3df7a7837ccfc4e792e9eb90a36f72f",
+          "label": "RAEN twin wallet (no signer)",
+          "usdc_base": 26.696473,
+          "eth_base": 0.002492
+        }
+      }
     }
   ],
-  "updated_at": "2026-12-29T06:32:18Z",
+  "updated_at": "2026-12-29T12:27:47Z",
   "totals": {
     "external_usdc": 0.442104,
     "internal_usdc": 0.05,
