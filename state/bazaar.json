@@ -1,0 +1,651 @@
+{
+  "last_check": {
+    "payto_hits": 0,
+    "payto_status": 400,
+    "queries": [
+      {
+        "error": null,
+        "items": 0,
+        "query": "shipgate",
+        "raen_hits": 0,
+        "status": 200
+      },
+      {
+        "error": null,
+        "items": 0,
+        "query": "x402 ship check",
+        "raen_hits": 0,
+        "status": 200
+      },
+      {
+        "error": null,
+        "items": 0,
+        "query": "validate x402 endpoint",
+        "raen_hits": 0,
+        "status": 200
+      },
+      {
+        "error": null,
+        "items": 0,
+        "query": "x402 liveness ping",
+        "raen_hits": 0,
+        "status": 200
+      },
+      {
+        "error": null,
+        "items": 0,
+        "query": "RAEN",
+        "raen_hits": 0,
+        "status": 200
+      }
+    ],
+    "raen_hits": []
+  },
+  "last_check_at": "2026-12-29T15:18:39Z",
+  "last_validate_at": "2026-12-29T15:03:34Z",
+  "routes": {
+    "https://shipgate402.fly.dev/v1/ping": {
+      "body": null,
+      "indexed": false,
+      "last_paid_at": "2026-12-29T15:03:35Z",
+      "last_paid_status": 200,
+      "last_tx": "0x44dccbf068ed89915187d0187cf7a765d2c86ae487d7d3647ed2944fb98b7a75",
+      "last_validated_at": "2026-12-29T15:03:34Z",
+      "method": "GET",
+      "name": "shipgate_ping",
+      "url": "https://shipgate402.fly.dev/v1/ping",
+      "validate_status": 200,
+      "validation": {
+        "error": null,
+        "preflight": [
+          {
+            "check": "url_valid",
+            "detail": "URL is well-formed",
+            "passed": true,
+            "severity": "required"
+          },
+          {
+            "actual": "https",
+            "check": "url_https",
+            "detail": "Resource URL uses HTTPS",
+            "expected": "https",
+            "passed": true,
+            "severity": "required"
+          },
+          {
+            "check": "endpoint_reachable",
+            "detail": "Endpoint responded with status 402",
+            "passed": true,
+            "severity": "required"
+          },
+          {
+            "actual": "402",
+            "check": "returns_402",
+            "detail": "Endpoint correctly returns HTTP 402 Payment Required",
+            "expected": "402",
+            "passed": true,
+            "severity": "required"
+          },
+          {
+            "check": "valid_json",
+            "detail": "Response body parsed as JSON",
+            "passed": true,
+            "severity": "required"
+          },
+          {
+            "actual": "2",
+            "check": "x402_version",
+            "detail": "x402 version is 2",
+            "expected": "2",
+            "passed": true,
+            "severity": "required"
+          },
+          {
+            "actual": "PAYMENT-REQUIRED header",
+            "check": "payment_required_header",
+            "detail": "PaymentRequired delivered via the PAYMENT-REQUIRED response header",
+            "expected": "PaymentRequired delivered via PAYMENT-REQUIRED response header",
+            "passed": true,
+            "severity": "required"
+          },
+          {
+            "check": "has_accepts",
+            "detail": "Found 1 payment method(s) in accepts array",
+            "passed": true,
+            "severity": "required"
+          },
+          {
+            "actual": "exact",
+            "check": "accepts[0].scheme",
+            "detail": "Scheme is exact",
+            "expected": "exact or upto",
+            "passed": true,
+            "severity": "required"
+          },
+          {
+            "actual": "eip155:8453",
+            "check": "accepts[0].network",
+            "detail": "Network eip155:8453 is supported",
+            "expected": "a facilitator-supported network (Base, Solana, Polygon, Arbitrum, World, Monad)",
+            "passed": true,
+            "severity": "required"
+          },
+          {
+            "actual": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+            "check": "accepts[0].asset",
+            "detail": "Asset is USDC",
+            "passed": true,
+            "severity": "required"
+          },
+          {
+            "actual": "1000",
+            "check": "accepts[0].amount",
+            "detail": "Amount 1000 meets $0.001 USDC minimum",
+            "expected": ">= 1000",
+            "passed": true,
+            "severity": "required"
+          },
+          {
+            "actual": "0x9b8a27e03ceba490953cda8ab1291c0e13baf72f",
+            "check": "accepts[0].payTo",
+            "detail": "payTo address present",
+            "passed": true,
+            "severity": "required"
+          },
+          {
+            "check": "accepts[0].maxTimeoutSeconds",
+            "detail": "maxTimeoutSeconds is set",
+            "passed": true,
+            "severity": "required"
+          },
+          {
+            "check": "has_resource",
+            "detail": "Resource URL: https://shipgate402.fly.dev/v1/ping",
+            "passed": true,
+            "severity": "required"
+          },
+          {
+            "check": "has_bazaar_extension",
+            "detail": "Bazaar extension found",
+            "passed": true,
+            "severity": "required"
+          },
+          {
+            "check": "bazaar.info",
+            "detail": "Bazaar info block present",
+            "passed": true,
+            "severity": "required"
+          },
+          {
+            "check": "bazaar.info.input",
+            "detail": "Input metadata present in bazaar info",
+            "passed": true,
+            "severity": "required"
+          },
+          {
+            "actual": "http",
+            "check": "bazaar.info.input.type",
+            "detail": "Input type is \"http\"",
+            "passed": true,
+            "severity": "required"
+          },
+          {
+            "actual": "GET",
+            "check": "bazaar.info.input.method",
+            "detail": "HTTP method is \"GET\"",
+            "passed": true,
+            "severity": "required"
+          },
+          {
+            "actual": "GET",
+            "check": "bazaar.info.input.method.matches_request",
+            "detail": "Declared method GET matches the probed method",
+            "expected": "GET",
+            "passed": true,
+            "severity": "required"
+          },
+          {
+            "check": "bazaar.info.output",
+            "detail": "Output metadata present in bazaar info",
+            "passed": true,
+            "severity": "advisory"
+          },
+          {
+            "check": "bazaar.info.output.example",
+            "detail": "Output example provided",
+            "passed": true,
+            "severity": "advisory"
+          },
+          {
+            "check": "bazaar.schema",
+            "detail": "Bazaar schema present",
+            "passed": true,
+            "severity": "required"
+          },
+          {
+            "check": "parse",
+            "detail": "Bazaar discovery extension parsed successfully",
+            "passed": true,
+            "severity": "required"
+          }
+        ],
+        "raw_keys": [
+          "bazaarExtension",
+          "index",
+          "paymentRequirements",
+          "preflight",
+          "simulation",
+          "statusCode",
+          "valid",
+          "x402Version"
+        ],
+        "simulation_outcome": "accepted",
+        "valid": true
+      }
+    },
+    "https://shipgate402.fly.dev/v1/ship-check": {
+      "body": {
+        "url": "https://shipgate402.fly.dev/v1/ping"
+      },
+      "indexed": false,
+      "last_paid_at": "2026-12-29T15:03:37Z",
+      "last_paid_status": 200,
+      "last_tx": "0x9da82969b767798f13f2f9454833e47580562c430cc65270080b178c8bdaa0e5",
+      "last_validated_at": "2026-12-29T15:03:34Z",
+      "method": "POST",
+      "name": "shipgate_ship_check",
+      "url": "https://shipgate402.fly.dev/v1/ship-check",
+      "validate_status": 200,
+      "validation": {
+        "error": null,
+        "preflight": [
+          {
+            "check": "url_valid",
+            "detail": "URL is well-formed",
+            "passed": true,
+            "severity": "required"
+          },
+          {
+            "actual": "https",
+            "check": "url_https",
+            "detail": "Resource URL uses HTTPS",
+            "expected": "https",
+            "passed": true,
+            "severity": "required"
+          },
+          {
+            "check": "endpoint_reachable",
+            "detail": "Endpoint responded with status 402",
+            "passed": true,
+            "severity": "required"
+          },
+          {
+            "actual": "402",
+            "check": "returns_402",
+            "detail": "Endpoint correctly returns HTTP 402 Payment Required",
+            "expected": "402",
+            "passed": true,
+            "severity": "required"
+          },
+          {
+            "check": "valid_json",
+            "detail": "Response body parsed as JSON",
+            "passed": true,
+            "severity": "required"
+          },
+          {
+            "actual": "2",
+            "check": "x402_version",
+            "detail": "x402 version is 2",
+            "expected": "2",
+            "passed": true,
+            "severity": "required"
+          },
+          {
+            "actual": "PAYMENT-REQUIRED header",
+            "check": "payment_required_header",
+            "detail": "PaymentRequired delivered via the PAYMENT-REQUIRED response header",
+            "expected": "PaymentRequired delivered via PAYMENT-REQUIRED response header",
+            "passed": true,
+            "severity": "required"
+          },
+          {
+            "check": "has_accepts",
+            "detail": "Found 1 payment method(s) in accepts array",
+            "passed": true,
+            "severity": "required"
+          },
+          {
+            "actual": "exact",
+            "check": "accepts[0].scheme",
+            "detail": "Scheme is exact",
+            "expected": "exact or upto",
+            "passed": true,
+            "severity": "required"
+          },
+          {
+            "actual": "eip155:8453",
+            "check": "accepts[0].network",
+            "detail": "Network eip155:8453 is supported",
+            "expected": "a facilitator-supported network (Base, Solana, Polygon, Arbitrum, World, Monad)",
+            "passed": true,
+            "severity": "required"
+          },
+          {
+            "actual": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+            "check": "accepts[0].asset",
+            "detail": "Asset is USDC",
+            "passed": true,
+            "severity": "required"
+          },
+          {
+            "actual": "5000",
+            "check": "accepts[0].amount",
+            "detail": "Amount 5000 meets $0.001 USDC minimum",
+            "expected": ">= 1000",
+            "passed": true,
+            "severity": "required"
+          },
+          {
+            "actual": "0x9b8a27e03ceba490953cda8ab1291c0e13baf72f",
+            "check": "accepts[0].payTo",
+            "detail": "payTo address present",
+            "passed": true,
+            "severity": "required"
+          },
+          {
+            "check": "accepts[0].maxTimeoutSeconds",
+            "detail": "maxTimeoutSeconds is set",
+            "passed": true,
+            "severity": "required"
+          },
+          {
+            "check": "has_resource",
+            "detail": "Resource URL: https://shipgate402.fly.dev/v1/ship-check",
+            "passed": true,
+            "severity": "required"
+          },
+          {
+            "check": "has_bazaar_extension",
+            "detail": "Bazaar extension found",
+            "passed": true,
+            "severity": "required"
+          },
+          {
+            "check": "bazaar.info",
+            "detail": "Bazaar info block present",
+            "passed": true,
+            "severity": "required"
+          },
+          {
+            "check": "bazaar.info.input",
+            "detail": "Input metadata present in bazaar info",
+            "passed": true,
+            "severity": "required"
+          },
+          {
+            "actual": "http",
+            "check": "bazaar.info.input.type",
+            "detail": "Input type is \"http\"",
+            "passed": true,
+            "severity": "required"
+          },
+          {
+            "actual": "POST",
+            "check": "bazaar.info.input.method",
+            "detail": "HTTP method is \"POST\"",
+            "passed": true,
+            "severity": "required"
+          },
+          {
+            "actual": "POST",
+            "check": "bazaar.info.input.method.matches_request",
+            "detail": "Declared method POST matches the probed method",
+            "expected": "POST",
+            "passed": true,
+            "severity": "required"
+          },
+          {
+            "check": "bazaar.info.output",
+            "detail": "Output metadata present in bazaar info",
+            "passed": true,
+            "severity": "advisory"
+          },
+          {
+            "check": "bazaar.info.output.example",
+            "detail": "Output example provided",
+            "passed": true,
+            "severity": "advisory"
+          },
+          {
+            "check": "bazaar.schema",
+            "detail": "Bazaar schema present",
+            "passed": true,
+            "severity": "required"
+          },
+          {
+            "check": "parse",
+            "detail": "Bazaar discovery extension parsed successfully",
+            "passed": true,
+            "severity": "required"
+          }
+        ],
+        "raw_keys": [
+          "bazaarExtension",
+          "index",
+          "paymentRequirements",
+          "preflight",
+          "simulation",
+          "statusCode",
+          "valid",
+          "x402Version"
+        ],
+        "simulation_outcome": "accepted",
+        "valid": true
+      }
+    },
+    "https://shipgate402.fly.dev/v1/ship-check/batch": {
+      "body": {
+        "urls": [
+          "https://shipgate402.fly.dev/v1/ping"
+        ]
+      },
+      "indexed": false,
+      "last_paid_at": "2026-12-29T15:03:38Z",
+      "last_paid_status": 200,
+      "last_tx": "0x64a503f1a85eb672839c7f43872719a309f70b5504b9db67837b5e64a7b7c738",
+      "last_validated_at": "2026-12-29T15:03:34Z",
+      "method": "POST",
+      "name": "shipgate_ship_check_batch",
+      "url": "https://shipgate402.fly.dev/v1/ship-check/batch",
+      "validate_status": 200,
+      "validation": {
+        "error": null,
+        "preflight": [
+          {
+            "check": "url_valid",
+            "detail": "URL is well-formed",
+            "passed": true,
+            "severity": "required"
+          },
+          {
+            "actual": "https",
+            "check": "url_https",
+            "detail": "Resource URL uses HTTPS",
+            "expected": "https",
+            "passed": true,
+            "severity": "required"
+          },
+          {
+            "check": "endpoint_reachable",
+            "detail": "Endpoint responded with status 402",
+            "passed": true,
+            "severity": "required"
+          },
+          {
+            "actual": "402",
+            "check": "returns_402",
+            "detail": "Endpoint correctly returns HTTP 402 Payment Required",
+            "expected": "402",
+            "passed": true,
+            "severity": "required"
+          },
+          {
+            "check": "valid_json",
+            "detail": "Response body parsed as JSON",
+            "passed": true,
+            "severity": "required"
+          },
+          {
+            "actual": "2",
+            "check": "x402_version",
+            "detail": "x402 version is 2",
+            "expected": "2",
+            "passed": true,
+            "severity": "required"
+          },
+          {
+            "actual": "PAYMENT-REQUIRED header",
+            "check": "payment_required_header",
+            "detail": "PaymentRequired delivered via the PAYMENT-REQUIRED response header",
+            "expected": "PaymentRequired delivered via PAYMENT-REQUIRED response header",
+            "passed": true,
+            "severity": "required"
+          },
+          {
+            "check": "has_accepts",
+            "detail": "Found 1 payment method(s) in accepts array",
+            "passed": true,
+            "severity": "required"
+          },
+          {
+            "actual": "exact",
+            "check": "accepts[0].scheme",
+            "detail": "Scheme is exact",
+            "expected": "exact or upto",
+            "passed": true,
+            "severity": "required"
+          },
+          {
+            "actual": "eip155:8453",
+            "check": "accepts[0].network",
+            "detail": "Network eip155:8453 is supported",
+            "expected": "a facilitator-supported network (Base, Solana, Polygon, Arbitrum, World, Monad)",
+            "passed": true,
+            "severity": "required"
+          },
+          {
+            "actual": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+            "check": "accepts[0].asset",
+            "detail": "Asset is USDC",
+            "passed": true,
+            "severity": "required"
+          },
+          {
+            "actual": "2000",
+            "check": "accepts[0].amount",
+            "detail": "Amount 2000 meets $0.001 USDC minimum",
+            "expected": ">= 1000",
+            "passed": true,
+            "severity": "required"
+          },
+          {
+            "actual": "0x9b8a27e03ceba490953cda8ab1291c0e13baf72f",
+            "check": "accepts[0].payTo",
+            "detail": "payTo address present",
+            "passed": true,
+            "severity": "required"
+          },
+          {
+            "check": "accepts[0].maxTimeoutSeconds",
+            "detail": "maxTimeoutSeconds is set",
+            "passed": true,
+            "severity": "required"
+          },
+          {
+            "check": "has_resource",
+            "detail": "Resource URL: https://shipgate402.fly.dev/v1/ship-check/batch",
+            "passed": true,
+            "severity": "required"
+          },
+          {
+            "check": "has_bazaar_extension",
+            "detail": "Bazaar extension found",
+            "passed": true,
+            "severity": "required"
+          },
+          {
+            "check": "bazaar.info",
+            "detail": "Bazaar info block present",
+            "passed": true,
+            "severity": "required"
+          },
+          {
+            "check": "bazaar.info.input",
+            "detail": "Input metadata present in bazaar info",
+            "passed": true,
+            "severity": "required"
+          },
+          {
+            "actual": "http",
+            "check": "bazaar.info.input.type",
+            "detail": "Input type is \"http\"",
+            "passed": true,
+            "severity": "required"
+          },
+          {
+            "actual": "POST",
+            "check": "bazaar.info.input.method",
+            "detail": "HTTP method is \"POST\"",
+            "passed": true,
+            "severity": "required"
+          },
+          {
+            "actual": "POST",
+            "check": "bazaar.info.input.method.matches_request",
+            "detail": "Declared method POST matches the probed method",
+            "expected": "POST",
+            "passed": true,
+            "severity": "required"
+          },
+          {
+            "check": "bazaar.info.output",
+            "detail": "Output metadata present in bazaar info",
+            "passed": true,
+            "severity": "advisory"
+          },
+          {
+            "check": "bazaar.info.output.example",
+            "detail": "Output example provided",
+            "passed": true,
+            "severity": "advisory"
+          },
+          {
+            "check": "bazaar.schema",
+            "detail": "Bazaar schema present",
+            "passed": true,
+            "severity": "required"
+          },
+          {
+            "check": "parse",
+            "detail": "Bazaar discovery extension parsed successfully",
+            "passed": true,
+            "severity": "required"
+          }
+        ],
+        "raw_keys": [
+          "bazaarExtension",
+          "index",
+          "paymentRequirements",
+          "preflight",
+          "simulation",
+          "statusCode",
+          "valid",
+          "x402Version"
+        ],
+        "simulation_outcome": "accepted",
+        "valid": true
+      }
+    }
+  }
+}
