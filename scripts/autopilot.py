@@ -704,23 +704,27 @@ def cmd_correctness(args):
         for d in r["defects"]:
             defects[d] = defects.get(d, 0) + 1
 
-    # Contacts for non-clean endpoints (A = clean, no outreach).
-    new_contacts = 0
+    # Contacts for broken/misleading endpoints (B = warnings only, not contacted).
+    todo = []
     for r in rows:
-        if r["grade"] == "A":
+        if r["grade"] not in ("C", "F"):
             continue
-        try:
-            sp = urllib.parse.urlsplit(r["url"])
-            origin = f"{sp.scheme}://{sp.netloc}"
-        except Exception:
-            origin = None
-        if not origin or origin in st["contacts"]:
+        sp = urllib.parse.urlsplit(r["url"])
+        origin = f"{sp.scheme}://{sp.netloc}"
+        if origin in st["contacts"]:
             continue
-        emails = find_contact_emails(origin)
-        st["contacts"][origin] = {"url": r["url"], "emails": emails, "grade": r["grade"],
-                                   "defects": r["defects"], "found_at": at}
-        if emails:
-            new_contacts += 1
+        todo.append((origin, r))
+    new_contacts = 0
+    if todo:
+        def _find(pair):
+            origin, r = pair
+            return origin, r, find_contact_emails(origin)
+        with ThreadPoolExecutor(max_workers=12) as ex:
+            for origin, r, emails in ex.map(_find, todo):
+                st["contacts"][origin] = {"url": r["url"], "emails": emails, "grade": r["grade"],
+                                           "defects": r["defects"], "found_at": at}
+                if emails:
+                    new_contacts += 1
 
     # keep last 2000 rows
     st["rows"] = (st.get("rows") or []) + rows
