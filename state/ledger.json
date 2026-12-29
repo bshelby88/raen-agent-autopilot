@@ -1,9 +1,80 @@
 {
   "started_at": "2026-12-29T04:34:59Z",
-  "last_block": 76784461,
+  "last_block": 76892183,
   "baseline_external_usdc": 0.442104,
   "baseline_internal_usdc": 0.05,
-  "inbound": [],
+  "inbound": [
+    {
+      "at": "2026-12-29T18:26:52Z",
+      "block": 76831201,
+      "tx": "0x44dccbf068ed89915187d0187cf7a765d2c86ae487d7d3647ed2944fb98b7a75",
+      "from": "0xfbc0eb7811d477e55261d956df39f0046e192240",
+      "to": "0x9b8a27e03ceba490953cda8ab1291c0e13baf72f",
+      "usdc": 0.001,
+      "internal": true,
+      "explorer": "https://basescan.org/tx/0x44dccbf068ed89915187d0187cf7a765d2c86ae487d7d3647ed2944fb98b7a75"
+    },
+    {
+      "at": "2026-12-29T18:26:52Z",
+      "block": 76831208,
+      "tx": "0x9da82969b767798f13f2f9454833e47580562c430cc65270080b178c8bdaa0e5",
+      "from": "0xfbc0eb7811d477e55261d956df39f0046e192240",
+      "to": "0x9b8a27e03ceba490953cda8ab1291c0e13baf72f",
+      "usdc": 0.005,
+      "internal": true,
+      "explorer": "https://basescan.org/tx/0x9da82969b767798f13f2f9454833e47580562c430cc65270080b178c8bdaa0e5"
+    },
+    {
+      "at": "2026-12-29T18:26:52Z",
+      "block": 76831213,
+      "tx": "0x64a503f1a85eb672839c7f43872719a309f70b5504b9db67837b5e64a7b7c738",
+      "from": "0xfbc0eb7811d477e55261d956df39f0046e192240",
+      "to": "0x9b8a27e03ceba490953cda8ab1291c0e13baf72f",
+      "usdc": 0.002,
+      "internal": true,
+      "explorer": "https://basescan.org/tx/0x64a503f1a85eb672839c7f43872719a309f70b5504b9db67837b5e64a7b7c738"
+    },
+    {
+      "at": "2026-12-29T18:26:52Z",
+      "block": 76844979,
+      "tx": "0x9d9648686c46bcef4a2a3c292f8feb89126c64b753cb87c251409394d921a479",
+      "from": "0xfbc0eb7811d477e55261d956df39f0046e192240",
+      "to": "0x9b8a27e03ceba490953cda8ab1291c0e13baf72f",
+      "usdc": 0.005,
+      "internal": true,
+      "explorer": "https://basescan.org/tx/0x9d9648686c46bcef4a2a3c292f8feb89126c64b753cb87c251409394d921a479"
+    },
+    {
+      "at": "2026-12-29T18:26:52Z",
+      "block": 76845253,
+      "tx": "0xf4a66a44047944a48f00f024bdc45aeb76dc1fb064de9f1b9f97898fcc80218c",
+      "from": "0xfbc0eb7811d477e55261d956df39f0046e192240",
+      "to": "0x9b8a27e03ceba490953cda8ab1291c0e13baf72f",
+      "usdc": 0.001,
+      "internal": true,
+      "explorer": "https://basescan.org/tx/0xf4a66a44047944a48f00f024bdc45aeb76dc1fb064de9f1b9f97898fcc80218c"
+    },
+    {
+      "at": "2026-12-29T18:26:52Z",
+      "block": 76850907,
+      "tx": "0xa1dddca7b748214835ef26e288cff28ed4bede3dac7491ef05b8196cda57973c",
+      "from": "0xfbc0eb7811d477e55261d956df39f0046e192240",
+      "to": "0x9b8a27e03ceba490953cda8ab1291c0e13baf72f",
+      "usdc": 0.005,
+      "internal": true,
+      "explorer": "https://basescan.org/tx/0xa1dddca7b748214835ef26e288cff28ed4bede3dac7491ef05b8196cda57973c"
+    },
+    {
+      "at": "2026-12-29T18:26:52Z",
+      "block": 76852439,
+      "tx": "0x0788a20abc43c7610ef542b6eaaf642caf6941a21d695e89de12079f5356599d",
+      "from": "0xfbc0eb7811d477e55261d956df39f0046e192240",
+      "to": "0x9b8a27e03ceba490953cda8ab1291c0e13baf72f",
+      "usdc": 0.005,
+      "internal": true,
+      "explorer": "https://basescan.org/tx/0x0788a20abc43c7610ef542b6eaaf642caf6941a21d695e89de12079f5356599d"
+    }
+  ],
   "snapshots": [
     {
       "at": "2026-12-29T04:34:59Z",
@@ -128,13 +199,44 @@
           "eth_base": 0.002492
         }
       }
+    },
+    {
+      "at": "2026-12-29T18:26:52Z",
+      "block": 76892183,
+      "balances": {
+        "canonical": {
+          "address": "0x9b8a27e03ceba490953cda8ab1291c0e13baf72f",
+          "label": "RAEN treasury (canonical payTo)",
+          "usdc_base": 19.130104,
+          "eth_base": 1e-06
+        },
+        "agentcash": {
+          "address": "0xfbc0eb7811d477e55261d956df39f0046e192240",
+          "label": "AgentCash (RAEN machine payer)",
+          "usdc_base": 10.764259,
+          "eth_base": 0.001695,
+          "usdc_ethereum": 5.0
+        },
+        "retired": {
+          "address": "0x7861db4efc14a1ed5dd8c96c528a3796560f1393",
+          "label": "RAEN legacy treasury (retired)",
+          "usdc_base": 16.628295,
+          "eth_base": 1e-06
+        },
+        "twin": {
+          "address": "0x9b8a2786a3df7a7837ccfc4e792e9eb90a36f72f",
+          "label": "RAEN twin wallet (no signer)",
+          "usdc_base": 26.696473,
+          "eth_base": 0.002492
+        }
+      }
     }
   ],
-  "updated_at": "2026-12-29T12:27:47Z",
+  "updated_at": "2026-12-29T18:26:52Z",
   "totals": {
     "external_usdc": 0.442104,
-    "internal_usdc": 0.05,
-    "new_inbound_count": 0,
+    "internal_usdc": 0.074,
+    "new_inbound_count": 7,
     "new_external_count": 0
   }
 }
