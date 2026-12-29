@@ -1,0 +1,58 @@
+name: outreach
+
+on:
+  schedule:
+    - cron: "47 5 * * *"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "If true, do not send any email"
+        required: false
+        default: "false"
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: autopilot-outreach
+  cancel-in-progress: false
+
+jobs:
+  outreach:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Email owners of non-clean endpoints (capped per day)
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+          OUTREACH_DAILY_CAP: ${{ vars.OUTREACH_DAILY_CAP || '10' }}
+        run: |
+          if [ "${{ inputs.dry_run }}" = "true" ]; then
+            python3 scripts/autopilot.py outreach --dry-run
+          else
+            python3 scripts/autopilot.py outreach
+          fi
+      - name: Status summary
+        run: python3 scripts/autopilot.py status
+      - name: Commit state
+        run: |
+          git config user.name "raen-autopilot"
+          git config user.email "raen-autopilot@users.noreply.github.com"
+          git add state
+          if git diff --cached --quiet; then
+            echo "no state change"
+            exit 0
+          fi
+          git commit -m "chore(state): outreach $(date -u +%Y-%m-%dT%H:%MZ)"
+          for i in 1 2 3; do
+            git pull --rebase --autostash origin main && git push && exit 0
+            sleep 5
+          done
+          echo "push failed after 3 attempts"
+          exit 1

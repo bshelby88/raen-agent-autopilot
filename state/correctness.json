@@ -1,0 +1,2419 @@
+{
+  "cursor": 70,
+  "rows": [
+    {
+      "url": "https://keyring-agent.blockchhub.link/api/send-native",
+      "advertised": {
+        "amount_atomic": "50000",
+        "payTo": "0x17cd53C04D707eF0Dd615EF56c633f02915a7905",
+        "payers": 10198,
+        "last": "2026-12-29T00:02:07.167Z"
+      },
+      "defects": [],
+      "method_used": "GET",
+      "status": 402,
+      "latency_ms": 470,
+      "live": {
+        "x402Version": 2,
+        "accepts": [
+          {
+            "scheme": "exact",
+            "network": "eip155:8453",
+            "amount": "50000",
+            "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+            "payTo": "0x17cd53C04D707eF0Dd615EF56c633f02915a7905"
+          }
+        ],
+        "n_options": 1
+      },
+      "grade": "A"
+    },
+    {
+      "url": "https://keyring-agent.blockchhub.link/api/send-token",
+      "advertised": {
+        "amount_atomic": "50000",
+        "payTo": "0x17cd53C04D707eF0Dd615EF56c633f02915a7905",
+        "payers": 9976,
+        "last": "2026-12-29T00:01:25.415Z"
+      },
+      "defects": [],
+      "method_used": "GET",
+      "status": 402,
+      "latency_ms": 449,
+      "live": {
+        "x402Version": 2,
+        "accepts": [
+          {
+            "scheme": "exact",
+            "network": "eip155:8453",
+            "amount": "50000",
+            "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+            "payTo": "0x17cd53C04D707eF0Dd615EF56c633f02915a7905"
+          }
+        ],
+        "n_options": 1
+      },
+      "grade": "A"
+    },
+    {
+      "url": "https://console.ax1.vc/api/dashboard/q-verdict/resource",
+      "advertised": {
+        "amount_atomic": "20000",
+        "payTo": "0x7284D41b5b852F2bd4c99bDf95043D84452d299C",
+        "payers": 4400,
+        "last": "2026-12-29T00:00:01.199Z"
+      },
+      "defects": [],
+      "method_used": "POST",
+      "status": 402,
+      "latency_ms": 684,
+      "live": {
+        "x402Version": 2,
+        "accepts": [
+          {
+            "scheme": "exact",
+            "network": "eip155:8453",
+            "amount": "20000",
+            "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+            "payTo": "0x7284D41b5b852F2bd4c99bDf95043D84452d299C"
+          }
+        ],
+        "n_options": 1
+      },
+      "grade": "A"
+    },
+    {
+      "url": "https://x402.clashofcoins.com/shop/x402/buy",
+      "advertised": {
+        "amount_atomic": "18000000",
+        "payTo": "0x8b29DABD6fBb5A09DAcbC7978eaed66A8540721d",
+        "payers": 756,
+        "last": "2026-12-29T00:02:49.147Z"
+      },
+      "defects": [],
+      "method_used": "GET",
+      "status": 402,
+      "latency_ms": 402,
+      "live": {
+        "x402Version": 2,
+        "accepts": [
+          {
+            "scheme": "exact",
+            "network": "eip155:8453",
+            "amount": "18000000",
+            "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+            "payTo": "0x8b29DABD6fBb5A09DAcbC7978eaed66A8540721d"
+          }
+        ],
+        "n_options": 1
+      },
+      "grade": "A"
+    },
+    {
+      "url": "https://ax1-new.vercel.app/api/dashboard/q-verdict/resource",
+      "advertised": {
+        "amount_atomic": "20000",
+        "payTo": "0x7284D41b5b852F2bd4c99bDf95043D84452d299C",
+        "payers": 568,
+        "last": "2026-12-28T11:08:48.323Z"
+      },
+      "defects": [],
+      "method_used": "POST",
+      "status": 402,
+      "latency_ms": 770,
+      "live": {
+        "x402Version": 2,
+        "accepts": [
+          {
+            "scheme": "exact",
+            "network": "eip155:8453",
+            "amount": "20000",
+            "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+            "payTo": "0x7284D41b5b852F2bd4c99bDf95043D84452d299C"
+          }
+        ],
+        "n_options": 1
+      },
+      "grade": "A"
+    },
+    {
+      "url": "https://www.api-xpay.com/x402/ping",
+      "advertised": {
+        "amount_atomic": "5000",
+        "payTo": "0x589a2314a2E05F45e40C4823Da3Ba58D421dB3d8",
+        "payers": 448,
+        "last": "2026-12-28T21:16:21.076Z"
+      },
+      "defects": [],
+      "method_used": "GET",
+      "status": 402,
+      "latency_ms": 604,
+      "live": {
+        "x402Version": 2,
+        "accepts": [
+          {
+            "scheme": "exact",
+            "network": "eip155:8453",
+            "amount": "5000",
+            "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+            "payTo": "0x589a2314a2E05F45e40C4823Da3Ba58D421dB3d8"
+          }
+        ],
+        "n_options": 1
+      },
+      "grade": "A"
+    },
+    {
+      "url": "https://www.api-xpay.com/x402/payment",
+      "advertised": {
+        "amount_atomic": "5000",
+        "payTo": "0x589a2314a2E05F45e40C4823Da3Ba58D421dB3d8",
+        "payers": 436,
+        "last": "2026-12-28T20:18:45.77Z"
+      },
+      "defects": [],
+      "method_used": "GET",
+      "status": 402,
+      "latency_ms": 437,
+      "live": {
+        "x402Version": 2,
+        "accepts": [
+          {
+            "scheme": "exact",
+            "network": "eip155:8453",
+            "amount": "5000",
+            "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+            "payTo": "0x589a2314a2E05F45e40C4823Da3Ba58D421dB3d8"
+          }
+        ],
+        "n_options": 1
+      },
+      "grade": "A"
+    },
+    {
+      "url": "https://www.api-xpay.com/x402/quote",
+      "advertised": {
+        "amount_atomic": "5000",
+        "payTo": "0x589a2314a2E05F45e40C4823Da3Ba58D421dB3d8",
+        "payers": 418,
+        "last": "2026-12-28T20:17:30.137Z"
+      },
+      "defects": [],
+      "method_used": "GET",
+      "status": 402,
+      "latency_ms": 438,
+      "live": {
+        "x402Version": 2,
+        "accepts": [
+          {
+            "scheme": "exact",
+            "network": "eip155:8453",
+            "amount": "5000",
+            "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+            "payTo": "0x589a2314a2E05F45e40C4823Da3Ba58D421dB3d8"
+          }
+        ],
+        "n_options": 1
+      },
+      "grade": "A"
+    },
+    {
+      "url": "https://www.api-xpay.com/x402/uuid",
+      "advertised": {
+        "amount_atomic": "5000",
+        "payTo": "0x589a2314a2E05F45e40C4823Da3Ba58D421dB3d8",
+        "payers": 415,
+        "last": "2026-12-28T20:17:23.801Z"
+      },
+      "defects": [],
+      "method_used": "GET",
+      "status": 402,
+      "latency_ms": 624,
+      "live": {
+        "x402Version": 2,
+        "accepts": [
+          {
+            "scheme": "exact",
+            "network": "eip155:8453",
+            "amount": "5000",
+            "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+            "payTo": "0x589a2314a2E05F45e40C4823Da3Ba58D421dB3d8"
+          }
+        ],
+        "n_options": 1
+      },
+      "grade": "A"
+    },
+    {
+      "url": "https://www.api-xpay.com/x402/status",
+      "advertised": {
+        "amount_atomic": "5000",
+        "payTo": "0x589a2314a2E05F45e40C4823Da3Ba58D421dB3d8",
+        "payers": 413,
+        "last": "2026-12-28T09:31:25.99Z"
+      },
+      "defects": [],
+      "method_used": "GET",
+      "status": 402,
+      "latency_ms": 440,
+      "live": {
+        "x402Version": 2,
+        "accepts": [
+          {
+            "scheme": "exact",
+            "network": "eip155:8453",
+            "amount": "5000",
+            "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+            "payTo": "0x589a2314a2E05F45e40C4823Da3Ba58D421dB3d8"
+          }
+        ],
+        "n_options": 1
+      },
+      "grade": "A"
+    },
+    {
+      "url": "https://www.api-xpay.com/x402/time",
+      "advertised": {
+        "amount_atomic": "5000",
+        "payTo": "0x589a2314a2E05F45e40C4823Da3Ba58D421dB3d8",
+        "payers": 413,
+        "last": "2026-12-28T09:32:38.234Z"
+      },
+      "defects": [],
+      "method_used": "GET",
+      "status": 402,
+      "latency_ms": 756,
+      "live": {
+        "x402Version": 2,
+        "accepts": [
+          {
+            "scheme": "exact",
+            "network": "eip155:8453",
+            "amount": "5000",
+            "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+            "payTo": "0x589a2314a2E05F45e40C4823Da3Ba58D421dB3d8"
+          }
+        ],
+        "n_options": 1
+      },
+      "grade": "A"
+    },
+    {
+      "url": "https://www.api-xpay.com/x402/network",
+      "advertised": {
+        "amount_atomic": "5000",
+        "payTo": "0x589a2314a2E05F45e40C4823Da3Ba58D421dB3d8",
+        "payers": 411,
+        "last": "2026-12-28T09:34:21.851Z"
+      },
+      "defects": [],
+      "method_used": "GET",
+      "status": 402,
+      "latency_ms": 609,
+      "live": {
+        "x402Version": 2,
+        "accepts": [
+          {
+            "scheme": "exact",
+            "network": "eip155:8453",
+            "amount": "5000",
+            "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+            "payTo": "0x589a2314a2E05F45e40C4823Da3Ba58D421dB3d8"
+          }
+        ],
+        "n_options": 1
+      },
+      "grade": "A"
+    },
+    {
+      "url": "https://www.api-xpay.com/x402/random",
+      "advertised": {
+        "amount_atomic": "5000",
+        "payTo": "0x589a2314a2E05F45e40C4823Da3Ba58D421dB3d8",
+        "payers": 410,
+        "last": "2026-12-28T09:35:14.204Z"
+      },
+      "defects": [],
+      "method_used": "GET",
+      "status": 402,
+      "latency_ms": 429,
+      "live": {
+        "x402Version": 2,
+        "accepts": [
+          {
+            "scheme": "exact",
+            "network": "eip155:8453",
+            "amount": "5000",
+            "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+            "payTo": "0x589a2314a2E05F45e40C4823Da3Ba58D421dB3d8"
+          }
+        ],
+        "n_options": 1
+      },
+      "grade": "A"
+    },
+    {
+      "url": "https://www.api-xpay.com/x402/ip",
+      "advertised": {
+        "amount_atomic": "5000",
+        "payTo": "0x589a2314a2E05F45e40C4823Da3Ba58D421dB3d8",
+        "payers": 410,
+        "last": "2026-12-28T09:36:48.891Z"
+      },
+      "defects": [],
+      "method_used": "GET",
+      "status": 402,
+      "latency_ms": 609,
+      "live": {
+        "x402Version": 2,
+        "accepts": [
+          {
+            "scheme": "exact",
+            "network": "eip155:8453",
+            "amount": "5000",
+            "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+            "payTo": "0x589a2314a2E05F45e40C4823Da3Ba58D421dB3d8"
+          }
+        ],
+        "n_options": 1
+      },
+      "grade": "A"
+    },
+    {
+      "url": "https://api.vapinetwork.ai/shim/lifi/chains",
+      "advertised": {
+        "amount_atomic": "1000",
+        "payTo": "0x29A57013BbF3fDBE2cCD6D3612FD45fd7ef27984",
+        "payers": 370,
+        "last": "2026-12-29T00:02:23.6Z"
+      },
+      "defects": [],
+      "method_used": "POST",
+      "status": 402,
+      "latency_ms": 665,
+      "live": {
+        "x402Version": 2,
+        "accepts": [
+          {
+            "scheme": "exact",
+            "network": "eip155:8453",
+            "amount": "1000",
+            "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+            "payTo": "0x29A57013BbF3fDBE2cCD6D3612FD45fd7ef27984"
+          }
+        ],
+        "n_options": 1
+      },
+      "grade": "A"
+    },
+    {
+      "url": "https://blockrun.ai/api/v1/chat/completions",
+      "advertised": {
+        "amount_atomic": "2000",
+        "payTo": "0xe9030014F5DAe217d0A152f02A043567b16c1aBf",
+        "payers": 277,
+        "last": "2026-12-29T00:01:46.272Z"
+      },
+      "defects": [],
+      "method_used": "GET",
+      "status": 402,
+      "latency_ms": 229,
+      "live": {
+        "x402Version": 2,
+        "accepts": [
+          {
+            "scheme": "exact",
+            "network": "eip155:8453",
+            "amount": "2000",
+            "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+            "payTo": "0xe9030014F5DAe217d0A152f02A043567b16c1aBf"
+          }
+        ],
+        "n_options": 1
+      },
+      "grade": "A"
+    },
+    {
+      "url": "https://api.vapinetwork.ai/native/images/z-image-turbo",
+      "advertised": {
+        "amount_atomic": "50000",
+        "payTo": "0x6B7B3cb62a2D7d232Bf5e0D030676bfb4F9Ba4E5",
+        "payers": 259,
+        "last": "2026-12-28T18:30:32.984Z"
+      },
+      "defects": [
+        "SLOW"
+      ],
+      "method_used": "POST",
+      "status": 402,
+      "latency_ms": 6614,
+      "live": {
+        "x402Version": 2,
+        "accepts": [
+          {
+            "scheme": "exact",
+            "network": "eip155:8453",
+            "amount": "50000",
+            "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+            "payTo": "0x6B7B3cb62a2D7d232Bf5e0D030676bfb4F9Ba4E5"
+          }
+        ],
+        "n_options": 1
+      },
+      "grade": "B"
+    },
+    {
+      "url": "https://api.onesource.io/api/chain/block-number",
+      "advertised": {
+        "amount_atomic": "1000",
+        "payTo": "0x52E29e0d2Aa49bfBfC548C0A9F2196F4aa51f3ea",
+        "payers": 185,
+        "last": "2026-12-28T20:17:34.019Z"
+      },
+      "defects": [],
+      "method_used": "GET",
+      "status": 402,
+      "latency_ms": 290,
+      "live": {
+        "x402Version": 2,
+        "accepts": [
+          {
+            "scheme": "exact",
+            "network": "eip155:8453",
+            "amount": "1000",
+            "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+            "payTo": "0x52E29e0d2Aa49bfBfC548C0A9F2196F4aa51f3ea"
+          }
+        ],
+        "n_options": 1
+      },
+      "grade": "A"
+    },
+    {
+      "url": "https://api.onesource.io/api/chain/erc20-balance",
+      "advertised": {
+        "amount_atomic": "3000",
+        "payTo": "0x52E29e0d2Aa49bfBfC548C0A9F2196F4aa51f3ea",
+        "payers": 170,
+        "last": "2026-12-28T20:17:34.988Z"
+      },
+      "defects": [],
+      "method_used": "GET",
+      "status": 402,
+      "latency_ms": 246,
+      "live": {
+        "x402Version": 2,
+        "accepts": [
+          {
+            "scheme": "exact",
+            "network": "eip155:8453",
+            "amount": "3000",
+            "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+            "payTo": "0x52E29e0d2Aa49bfBfC548C0A9F2196F4aa51f3ea"
+          }
+        ],
+        "n_options": 1
+      },
+      "grade": "A"
+    },
+    {
+      "url": "https://api.mrscraper.com/v1/cdp/web-search",
+      "advertised": {
+        "amount_atomic": "1000",
+        "payTo": "0x7697D53c3B8aFa641794Ac4Cb56Ed375798a0502",
+        "payers": 164,
+        "last": "2026-12-29T00:02:46.17Z"
+      },
+      "defects": [],
+      "method_used": "GET",
+      "status": 402,
+      "latency_ms": 324,
+      "live": {
+        "x402Version": 2,
+        "accepts": [
+          {
+            "scheme": "exact",
+            "network": "eip155:8453",
+            "amount": "1000",
+            "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+            "payTo": "0x7697D53c3B8aFa641794Ac4Cb56Ed375798a0502"
+          }
+        ],
+        "n_options": 1
+      },
+      "grade": "A"
+    },
+    {
+      "url": "https://api.mrscraper.com/v1/cdp/scrape-html",
+      "advertised": {
+        "amount_atomic": "1000",
+        "payTo": "0x7697D53c3B8aFa641794Ac4Cb56Ed375798a0502",
+        "payers": 158,
+        "last": "2026-12-29T00:03:08.739Z"
+      },
+      "defects": [],
+      "method_used": "GET",
+      "status": 402,
+      "latency_ms": 322,
+      "live": {
+        "x402Version": 2,
+        "accepts": [
+          {
+            "scheme": "exact",
+            "network": "eip155:8453",
+            "amount": "1000",
+            "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+            "payTo": "0x7697D53c3B8aFa641794Ac4Cb56Ed375798a0502"
+          }
+        ],
+        "n_options": 1
+      },
+      "grade": "A"
+    },
+    {
+      "url": "https://api.mrscraper.com/v1/cdp/scrape-brand",
+      "advertised": {
+        "amount_atomic": "1000",
+        "payTo": "0x7697D53c3B8aFa641794Ac4Cb56Ed375798a0502",
+        "payers": 156,
+        "last": "2026-12-29T00:02:00.025Z"
+      },
+      "defects": [],
+      "method_used": "GET",
+      "status": 402,
+      "latency_ms": 314,
+      "live": {
+        "x402Version": 2,
+        "accepts": [
+          {
+            "scheme": "exact",
+            "network": "eip155:8453",
+            "amount": "1000",
+            "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+            "payTo": "0x7697D53c3B8aFa641794Ac4Cb56Ed375798a0502"
+          }
+        ],
+        "n_options": 1
+      },
+      "grade": "A"
+    },
+    {
+      "url": "https://api.mrscraper.com/v1/cdp/scrape-markdown",
+      "advertised": {
+        "amount_atomic": "1000",
+        "payTo": "0x7697D53c3B8aFa641794Ac4Cb56Ed375798a0502",
+        "payers": 155,
+        "last": "2026-12-29T00:01:54.373Z"
+      },
+      "defects": [],
+      "method_used": "GET",
+      "status": 402,
+      "latency_ms": 314,
+      "live": {
+        "x402Version": 2,
+        "accepts": [
+          {
+            "scheme": "exact",
+            "network": "eip155:8453",
+            "amount": "1000",
+            "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+            "payTo": "0x7697D53c3B8aFa641794Ac4Cb56Ed375798a0502"
+          }
+        ],
+        "n_options": 1
+      },
+      "grade": "A"
+    },
+    {
+      "url": "https://api.mrscraper.com/v1/cdp/get-screenshot",
+      "advertised": {
+        "amount_atomic": "1000",
+        "payTo": "0x7697D53c3B8aFa641794Ac4Cb56Ed375798a0502",
+        "payers": 155,
+        "last": "2026-12-29T00:01:58.756Z"
+      },
+      "defects": [],
+      "method_used": "GET",
+      "status": 402,
+      "latency_ms": 293,
+      "live": {
+        "x402Version": 2,
+        "accepts": [
+          {
+            "scheme": "exact",
+            "network": "eip155:8453",
+            "amount": "1000",
+            "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+            "payTo": "0x7697D53c3B8aFa641794Ac4Cb56Ed375798a0502"
+          }
+        ],
+        "n_options": 1
+      },
+      "grade": "A"
+    },
+    {
+      "url": "https://api.mrscraper.com/v1/cdp/scrape-json",
+      "advertised": {
+        "amount_atomic": "1000",
+        "payTo": "0x7697D53c3B8aFa641794Ac4Cb56Ed375798a0502",
+        "payers": 154,
+        "last": "2026-12-29T00:03:07.84Z"
+      },
+      "defects": [],
+      "method_used": "GET",
+      "status": 402,
+      "latency_ms": 257,
+      "live": {
+        "x402Version": 2,
+        "accepts": [
+          {
+            "scheme": "exact",
+            "network": "eip155:8453",
+            "amount": "1000",
+            "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+            "payTo": "0x7697D53c3B8aFa641794Ac4Cb56Ed375798a0502"
+          }
+        ],
+        "n_options": 1
+      },
+      "grade": "A"
+    },
+    {
+      "url": "https://api.onesource.io/api/chain/live-balance",
+      "advertised": {
+        "amount_atomic": "3000",
+        "payTo": "0x52E29e0d2Aa49bfBfC548C0A9F2196F4aa51f3ea",
+        "payers": 149,
+        "last": "2026-12-28T20:17:36.056Z"
+      },
+      "defects": [],
+      "method_used": "GET",
+      "status": 402,
+      "latency_ms": 244,
+      "live": {
+        "x402Version": 2,
+        "accepts": [
+          {
+            "scheme": "exact",
+            "network": "eip155:8453",
+            "amount": "3000",
+            "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+            "payTo": "0x52E29e0d2Aa49bfBfC548C0A9F2196F4aa51f3ea"
+          }
+        ],
+        "n_options": 1
+      },
+      "grade": "A"
+    },
+    {
+      "url": "https://api.onesource.io/api/chain/erc20-transfers",
+      "advertised": {
+        "amount_atomic": "5000",
+        "payTo": "0x52E29e0d2Aa49bfBfC548C0A9F2196F4aa51f3ea",
+        "payers": 137,
+        "last": "2026-12-28T15:20:45.617Z"
+      },
+      "defects": [],
+      "method_used": "GET",
+      "status": 402,
+      "latency_ms": 261,
+      "live": {
+        "x402Version": 2,
+        "accepts": [
+          {
+            "scheme": "exact",
+            "network": "eip155:8453",
+            "amount": "5000",
+            "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+            "payTo": "0x52E29e0d2Aa49bfBfC548C0A9F2196F4aa51f3ea"
+          }
+        ],
+        "n_options": 1
+      },
+      "grade": "A"
+    },
+    {
+      "url": "https://api.onesource.io/api/chain/block/:number",
+      "advertised": {
+        "amount_atomic": "3000",
+        "payTo": "0x52E29e0d2Aa49bfBfC548C0A9F2196F4aa51f3ea",
+        "payers": 128,
+        "last": "2026-12-28T15:21:06.838Z"
+      },
+      "defects": [],
+      "method_used": "GET",
+      "status": 402,
+      "latency_ms": 252,
+      "live": {
+        "x402Version": 2,
+        "accepts": [
+          {
+            "scheme": "exact",
+            "network": "eip155:8453",
+            "amount": "3000",
+            "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+            "payTo": "0x52E29e0d2Aa49bfBfC548C0A9F2196F4aa51f3ea"
+          }
+        ],
+        "n_options": 1
+      },
+      "grade": "A"
+    },
+    {
+      "url": "https://api.onesource.io/api/chain/ens/:input",
+      "advertised": {
+        "amount_atomic": "5000",
+        "payTo": "0x52E29e0d2Aa49bfBfC548C0A9F2196F4aa51f3ea",
+        "payers": 127,
+        "last": "2026-12-28T15:20:41.879Z"
+      },
+      "defects": [],
+      "method_used": "GET",
+      "status": 402,
+      "latency_ms": 245,
+      "live": {
+        "x402Version": 2,
+        "accepts": [
+          {
+            "scheme": "exact",
+            "network": "eip155:8453",
+            "amount": "5000",
+            "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+            "payTo": "0x52E29e0d2Aa49bfBfC548C0A9F2196F4aa51f3ea"
+          }
+        ],
+        "n_options": 1
+      },
+      "grade": "A"
+    },
+    {
+      "url": "https://api.onesource.io/api/chain/contract/:address",
+      "advertised": {
+        "amount_atomic": "5000",
+        "payTo": "0x52E29e0d2Aa49bfBfC548C0A9F2196F4aa51f3ea",
+        "payers": 123,
+        "last": "2026-12-28T15:21:01.189Z"
+      },
+      "defects": [],
+      "method_used": "GET",
+      "status": 402,
+      "latency_ms": 258,
+      "live": {
+        "x402Version": 2,
+        "accepts": [
+          {
+            "scheme": "exact",
+            "network": "eip155:8453",
+            "amount": "5000",
+            "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+            "payTo": "0x52E29e0d2Aa49bfBfC548C0A9F2196F4aa51f3ea"
+          }
+        ],
+        "n_options": 1
+      },
+      "grade": "A"
+    },
+    {
+      "url": "https://agentconcierge.biz/api/agent/v1/notes/manners-c-korea-thanks-closing-records/content",
+      "advertised": {
+        "amount_atomic": "10000",
+        "payTo": "0xCae8dA283BAD53d1e315261E5b787D043B3e20ee",
+        "payers": 3,
+        "last": "2026-12-27T02:08:22.606Z"
+      },
+      "defects": [
+        "DEAD"
+      ],
+      "method_used": "GET",
+      "status": 200,
+      "latency_ms": 781,
+      "note": "http 200",
+      "body_head": "---\ntitle: Closing Well: Thanks, Records, and the Next Contact in Korea\nsaves: Ends a Korean institutional exchange so the next contact starts from trust: speci",
+      "grade": "F"
+    },
+    {
+      "url": "https://vanbornlabs.com/api/x402/v1/kr/calendar/lunar",
+      "advertised": {
+        "amount_atomic": "10000",
+        "payTo": "0x890c6Ce32c638300DaEF35604B4e7Eba2e16A2De",
+        "payers": 7,
+        "last": "2026-12-28T13:14:36.928Z"
+      },
+      "defects": [],
+      "method_used": "GET",
+      "status": 402,
+      "latency_ms": 331,
+      "live": {
+        "x402Version": 2,
+        "accepts": [
+          {
+            "scheme": "exact",
+            "network": "eip155:8453",
+            "amount": "10000",
+            "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+            "payTo": "0x890c6Ce32c638300DaEF35604B4e7Eba2e16A2De"
+          },
+          {
+            "scheme": "exact",
+            "network": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+            "amount": "10000",
+            "asset": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+            "payTo": "2NMvRcKWwjF1dZe7tR1JYCLYTJJSQ2Jy5KQmHG8fSpxc"
+          },
+          {
+            "scheme": "exact",
+            "network": "eip155:137",
+            "amount": "10000",
+            "asset": "0x3c499c542cEF5E3811e1192ce70d8cC03d5c3359",
+            "payTo": "0x890c6Ce32c638300DaEF35604B4e7Eba2e16A2De"
+          },
+          {
+            "scheme": "exact",
+            "network": "eip155:42161",
+            "amount": "10000",
+            "asset": "0xaf88d065e77c8cC2239327C5EDb3A432268e5831",
+            "payTo": "0x890c6Ce32c638300DaEF35604B4e7Eba2e16A2De"
+          },
+          {
+            "scheme": "exact",
+            "network": "eip155:5042",
+            "amount": "10000",
+            "asset": "0x3600000000000000000000000000000000000000",
+            "payTo": "0xa96e589b5db2b43d452bcd872e85b87ac342e14e"
+          },
+          {
+            "scheme": "exact",
+            "network": "eip155:4663",
+            "amount": "10000",
+            "asset": "0x5fc5360D0400a0Fd4f2af552ADD042D716F1d168",
+            "payTo": "0xa96e589b5db2b43d452bcd872e85b87ac342e14e"
+          }
+        ],
+        "n_options": 6
+      },
+      "grade": "A"
+    },
+    {
+      "url": "https://api.koreafilings.com/v1/disclosures/summary",
+      "advertised": {
+        "amount_atomic": "5000",
+        "payTo": "0x8467Be164C75824246CFd0fCa8E7F7009fB8f720",
+        "payers": 9,
+        "last": "2026-12-28T11:05:42.049Z"
+      },
+      "defects": [],
+      "method_used": "GET",
+      "status": 402,
+      "latency_ms": 567,
+      "live": {
+        "x402Version": 2,
+        "accepts": [
+          {
+            "scheme": "exact",
+            "network": "eip155:8453",
+            "amount": "5000",
+            "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+            "payTo": "0x8467Be164C75824246CFd0fCa8E7F7009fB8f720"
+          }
+        ],
+        "n_options": 1
+      },
+      "grade": "A"
+    },
+    {
+      "url": "https://chainhilt.ai/api/v1/perp/hyperliquid/isolated-margin/preview",
+      "advertised": {
+        "amount_atomic": "1000",
+        "payTo": "0xdECE8E839414E4a99213C658ABbD2294d5BD42B0",
+        "payers": 1,
+        "last": "2026-12-28T08:04:21.039Z"
+      },
+      "defects": [],
+      "method_used": "POST",
+      "status": 402,
+      "latency_ms": 1829,
+      "live": {
+        "x402Version": 2,
+        "accepts": [
+          {
+            "scheme": "exact",
+            "network": "eip155:8453",
+            "amount": "1000",
+            "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+            "payTo": "0xdECE8E839414E4a99213C658ABbD2294d5BD42B0"
+          }
+        ],
+        "n_options": 1
+      },
+      "grade": "A"
+    },
+    {
+      "url": "https://api.hergertsynthora.com/v1/tls-pqc",
+      "advertised": {
+        "amount_atomic": "9500",
+        "payTo": "0x6D9F318463168fF637b50E5b9a21392e97c7c167",
+        "payers": 2,
+        "last": "2026-12-23T14:07:28.958Z"
+      },
+      "defects": [],
+      "method_used": "GET",
+      "status": 402,
+      "latency_ms": 597,
+      "live": {
+        "x402Version": 2,
+        "accepts": [
+          {
+            "scheme": "exact",
+            "network": "eip155:8453",
+            "amount": "9500",
+            "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+            "payTo": "0x6D9F318463168fF637b50E5b9a21392e97c7c167"
+          }
+        ],
+        "n_options": 1
+      },
+      "grade": "A"
+    },
+    {
+      "url": "https://api.chainmarket-api.workers.dev/api/crypto/kaspa-mempool",
+      "advertised": {
+        "amount_atomic": "2000",
+        "payTo": "0xb8491F953e6860D3b5840b73c60883Ff099ceAfA",
+        "payers": 2,
+        "last": "2026-12-25T01:01:18.723Z"
+      },
+      "defects": [],
+      "method_used": "GET",
+      "status": 402,
+      "latency_ms": 471,
+      "live": {
+        "x402Version": 2,
+        "accepts": [
+          {
+            "scheme": "exact",
+            "network": "eip155:8453",
+            "amount": "2000",
+            "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+            "payTo": "0xb8491F953e6860D3b5840b73c60883Ff099ceAfA"
+          },
+          {
+            "scheme": "exact",
+            "network": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+            "amount": "2000",
+            "asset": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+            "payTo": "J8vnmBx4pS1X7UUBTfz1yWBKiw69Dj2yRGRHDaXBRdhR"
+          },
+          {
+            "scheme": "exact",
+            "network": "eip155:5042",
+            "amount": "2000",
+            "asset": "0x3600000000000000000000000000000000000000",
+            "payTo": "0xb8491F953e6860D3b5840b73c60883Ff099ceAfA"
+          },
+          {
+            "scheme": "exact",
+            "network": "eip155:137",
+            "amount": "2000",
+            "asset": "0x3c499c542cEF5E3811e1192ce70d8cC03d5c3359",
+            "payTo": "0xb8491F953e6860D3b5840b73c60883Ff099ceAfA"
+          },
+          {
+            "scheme": "exact",
+            "network": "eip155:42161",
+            "amount": "2000",
+            "asset": "0xaf88d065e77c8cC2239327C5EDb3A432268e5831",
+            "payTo": "0xb8491F953e6860D3b5840b73c60883Ff099ceAfA"
+          },
+          {
+            "scheme": "exact",
+            "network": "eip155:480",
+            "amount": "2000",
+            "asset": "0x79A02482A880bCE3F13e09Da970dC34db4CD24d1",
+            "payTo": "0xb8491F953e6860D3b5840b73c60883Ff099ceAfA"
+          }
+        ],
+        "n_options": 11
+      },
+      "grade": "A"
+    },
+    {
+      "url": "https://x402.freeq.one/tools/shortlink_create",
+      "advertised": {
+        "amount_atomic": "2000",
+        "payTo": "0x90b0dC893406d6eA63bb077ED59F5e8340f98d84",
+        "payers": 1,
+        "last": "2026-12-22T20:36:44.867Z"
+      },
+      "defects": [],
+      "method_used": "GET",
+      "status": 402,
+      "latency_ms": 297,
+      "live": {
+        "x402Version": 2,
+        "accepts": [
+          {
+            "scheme": "exact",
+            "network": "eip155:8453",
+            "amount": "2000",
+            "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+            "payTo": "0x90b0dC893406d6eA63bb077ED59F5e8340f98d84"
+          },
+          {
+            "scheme": "exact",
+            "network": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+            "amount": "2000",
+            "asset": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+            "payTo": "BqRh6TdQyabZMQ9gLSnkvv5ZPPdWmfYC3wpGGFKErxU"
+          }
+        ],
+        "n_options": 2
+      },
+      "grade": "A"
+    },
+    {
+      "url": "https://api.viper402.dev/v1/preflight",
+      "advertised": {
+        "amount_atomic": "10000",
+        "payTo": "0x45E1fF583b212444f95bce73aCd1F6ec33EC7FCB",
+        "payers": 2,
+        "last": "2026-12-19T04:09:17.408Z"
+      },
+      "defects": [],
+      "method_used": "POST",
+      "status": 402,
+      "latency_ms": 819,
+      "live": {
+        "x402Version": 2,
+        "accepts": [
+          {
+            "scheme": "exact",
+            "network": "eip155:8453",
+            "amount": "10000",
+            "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+            "payTo": "0x45E1fF583b212444f95bce73aCd1F6ec33EC7FCB"
+          },
+          {
+            "scheme": "exact",
+            "network": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+            "amount": "10000",
+            "asset": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+            "payTo": "3ZgozBEjwvHKdDQPvZicG9Nwzr64iamB6iaZzmm3wfpF"
+          }
+        ],
+        "n_options": 2
+      },
+      "grade": "A"
+    },
+    {
+      "url": "https://coil.trade/api/board/name",
+      "advertised": {
+        "amount_atomic": "5000",
+        "payTo": "0x7B53524d5c5D29EfB8C1d128C56F62FE38Cd9476",
+        "payers": 3,
+        "last": "2026-12-26T15:30:24.111Z"
+      },
+      "defects": [],
+      "method_used": "GET",
+      "status": 402,
+      "latency_ms": 534,
+      "live": {
+        "x402Version": 2,
+        "accepts": [
+          {
+            "scheme": "exact",
+            "network": "base",
+            "amount": "5000",
+            "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+            "payTo": "0x7B53524d5c5D29EfB8C1d128C56F62FE38Cd9476"
+          },
+          {
+            "scheme": "exact",
+            "network": "eip155:8453",
+            "amount": "5000",
+            "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+            "payTo": "0x7B53524d5c5D29EfB8C1d128C56F62FE38Cd9476"
+          },
+          {
+            "scheme": "exact",
+            "network": "algorand:wGHE2Pwdvd7S12BL5FaOP20EGYesN73k",
+            "amount": "5000",
+            "asset": "31566704",
+            "payTo": "LYIVIUSN3FAFIC2NUN6UYU2VN764U6YTCPTIX2O6EWYYU5WHAJHYMVTZM4"
+          },
+          {
+            "scheme": "exact",
+            "network": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+            "amount": "5000",
+            "asset": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+            "payTo": "5HGarauHaGFynzwNBqLkKcQ4LFR4UCXKZE7bJuP6Ew2N"
+          },
+          {
+            "scheme": "exact",
+            "network": "eip155:137",
+            "amount": "5000",
+            "asset": "0x3c499c542cEF5E3811e1192ce70d8cC03d5c3359",
+            "payTo": "0x7B53524d5c5D29EfB8C1d128C56F62FE38Cd9476"
+          }
+        ],
+        "n_options": 5
+      },
+      "grade": "A"
+    },
+    {
+      "url": "https://agent402.tools/api/mcp-package-check",
+      "advertised": {
+        "amount_atomic": "5000",
+        "payTo": "0xaBF4FAbd7c416fB67202E5f9002389Fc75e2a9D0",
+        "payers": 2,
+        "last": "2026-12-27T17:16:22.258Z"
+      },
+      "defects": [],
+      "method_used": "GET",
+      "status": 402,
+      "latency_ms": 961,
+      "live": {
+        "x402Version": 2,
+        "accepts": [
+          {
+            "scheme": "exact",
+            "network": "eip155:8453",
+            "amount": "5000",
+            "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+            "payTo": "0xaBF4FAbd7c416fB67202E5f9002389Fc75e2a9D0"
+          },
+          {
+            "scheme": "exact",
+            "network": "eip155:137",
+            "amount": "5000",
+            "asset": "0x3c499c542cEF5E3811e1192ce70d8cC03d5c3359",
+            "payTo": "0xaBF4FAbd7c416fB67202E5f9002389Fc75e2a9D0"
+          },
+          {
+            "scheme": "exact",
+            "network": "eip155:42161",
+            "amount": "5000",
+            "asset": "0xaf88d065e77c8cC2239327C5EDb3A432268e5831",
+            "payTo": "0xaBF4FAbd7c416fB67202E5f9002389Fc75e2a9D0"
+          },
+          {
+            "scheme": "exact",
+            "network": "eip155:143",
+            "amount": "5000",
+            "asset": "0x754704Bc059F8C67012fEd69BC8A327a5aafb603",
+            "payTo": "0xaBF4FAbd7c416fB67202E5f9002389Fc75e2a9D0"
+          },
+          {
+            "scheme": "exact",
+            "network": "eip155:4663",
+            "amount": "5000",
+            "asset": "0x5fc5360D0400a0Fd4f2af552ADD042D716F1d168",
+            "payTo": "0xaBF4FAbd7c416fB67202E5f9002389Fc75e2a9D0"
+          },
+          {
+            "scheme": "exact",
+            "network": "eip155:42220",
+            "amount": "5000",
+            "asset": "0xcebA9300f2b948710d2653dD7B07f33A8B32118C",
+            "payTo": "0xaBF4FAbd7c416fB67202E5f9002389Fc75e2a9D0"
+          }
+        ],
+        "n_options": 12
+      },
+      "grade": "A"
+    },
+    {
+      "url": "https://zeroexternal.ai/v1/x402/w1/cors-audit",
+      "advertised": {
+        "amount_atomic": "1000",
+        "payTo": "0x35e9c346cc21b1b6cc98243063ac1203dfbda163",
+        "payers": 1,
+        "last": "2026-12-27T04:25:46.671Z"
+      },
+      "defects": [],
+      "method_used": "GET",
+      "status": 402,
+      "latency_ms": 574,
+      "live": {
+        "x402Version": 2,
+        "accepts": [
+          {
+            "scheme": "exact",
+            "network": "eip155:8453",
+            "amount": "1000",
+            "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+            "payTo": "0x35e9c346cc21b1b6cc98243063ac1203dfbda163"
+          },
+          {
+            "scheme": "exact",
+            "network": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+            "amount": "1000",
+            "asset": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+            "payTo": "3xnW6JWzemKpHiF635GCeKj6zHQ4fxud2fAJvpw2eYCc"
+          }
+        ],
+        "n_options": 2
+      },
+      "grade": "A"
+    },
+    {
+      "url": "https://intel.halowerk.com/v1/memory/export",
+      "advertised": {
+        "amount_atomic": "5000",
+        "payTo": "0x2880EdfFF13100677Bf97A3CBdF3Bc34771C4E5E",
+        "payers": 1,
+        "last": "2026-12-07T09:57:34.204Z"
+      },
+      "defects": [],
+      "method_used": "GET",
+      "status": 402,
+      "latency_ms": 620,
+      "live": {
+        "x402Version": 2,
+        "accepts": [
+          {
+            "scheme": "exact",
+            "network": "eip155:8453",
+            "amount": "5000",
+            "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+            "payTo": "0x2880EdfFF13100677Bf97A3CBdF3Bc34771C4E5E"
+          }
+        ],
+        "n_options": 1
+      },
+      "grade": "A"
+    },
+    {
+      "url": "https://paywall.wickedapi.com/teddy-tools/entity-search",
+      "advertised": {
+        "amount_atomic": "10000",
+        "payTo": "0xeF08672310741027c23A19fFFeF2a3eb9a491731",
+        "payers": 1,
+        "last": "2026-12-18T05:27:09.36Z"
+      },
+      "defects": [],
+      "method_used": "GET",
+      "status": 402,
+      "latency_ms": 627,
+      "live": {
+        "x402Version": 2,
+        "accepts": [
+          {
+            "scheme": "exact",
+            "network": "eip155:8453",
+            "amount": "10000",
+            "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+            "payTo": "0xeF08672310741027c23A19fFFeF2a3eb9a491731"
+          }
+        ],
+        "n_options": 1
+      },
+      "grade": "A"
+    },
+    {
+      "url": "https://x402.synthexforge.com/v1/travel/visitors/cz",
+      "advertised": {
+        "amount_atomic": "2000",
+        "payTo": "0x0c121d7857eaa264A3E7D883D1496658f6E74647",
+        "payers": 2,
+        "last": "2026-12-27T22:47:52.734Z"
+      },
+      "defects": [],
+      "method_used": "GET",
+      "status": 402,
+      "latency_ms": 598,
+      "live": {
+        "x402Version": 2,
+        "accepts": [
+          {
+            "scheme": "exact",
+            "network": "eip155:8453",
+            "amount": "2000",
+            "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+            "payTo": "0x0c121d7857eaa264A3E7D883D1496658f6E74647"
+          }
+        ],
+        "n_options": 1
+      },
+      "grade": "A"
+    },
+    {
+      "url": "https://quantx402.app/api/v1/stocks/forecast/tsla",
+      "advertised": {
+        "amount_atomic": "20000",
+        "payTo": "0x2b79541911a436a83074eb3a38a920042524db96",
+        "payers": 1,
+        "last": "2026-12-13T13:51:43.721Z"
+      },
+      "defects": [],
+      "method_used": "GET",
+      "status": 402,
+      "latency_ms": 403,
+      "live": {
+        "x402Version": 2,
+        "accepts": [
+          {
+            "scheme": "exact",
+            "network": "eip155:8453",
+            "amount": "20000",
+            "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+            "payTo": "0x2b79541911a436a83074eb3a38a920042524db96"
+          },
+          {
+            "scheme": "exact",
+            "network": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+            "amount": "20000",
+            "asset": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+            "payTo": "Aujwcy6DgrXbrxcqpcX7eLRxBooescXBN8SyBMvVe1Kb"
+          }
+        ],
+        "n_options": 2
+      },
+      "grade": "A"
+    },
+    {
+      "url": "https://api.mankatowebsolutions.com/items/nginx-config-security-lint",
+      "advertised": {
+        "amount_atomic": "5000",
+        "payTo": "0xe9834a23261cfc658322c5c560B3d2B97970C10f",
+        "payers": 1,
+        "last": "2026-12-25T04:17:48.945Z"
+      },
+      "defects": [],
+      "method_used": "GET",
+      "status": 402,
+      "latency_ms": 448,
+      "live": {
+        "x402Version": 2,
+        "accepts": [
+          {
+            "scheme": "exact",
+            "network": "eip155:8453",
+            "amount": "5000",
+            "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+            "payTo": "0xe9834a23261cfc658322c5c560B3d2B97970C10f"
+          }
+        ],
+        "n_options": 1
+      },
+      "grade": "A"
+    },
+    {
+      "url": "https://www.x402financialdata.com/memory/get",
+      "advertised": {
+        "amount_atomic": "5000",
+        "payTo": "0xe4181c7de066959bcca010525304ba68a84768e0",
+        "payers": 1,
+        "last": "2026-12-01T15:51:34.347Z"
+      },
+      "defects": [],
+      "method_used": "GET",
+      "status": 402,
+      "latency_ms": 355,
+      "live": {
+        "x402Version": 2,
+        "accepts": [
+          {
+            "scheme": "exact",
+            "network": "eip155:8453",
+            "amount": "5000",
+            "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+            "payTo": "0xe4181c7de066959bcca010525304ba68a84768e0"
+          },
+          {
+            "scheme": "exact",
+            "network": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+            "amount": "5000",
+            "asset": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+            "payTo": "GJ1fu5pi1WaMHWy9nR1Fh67FEtrWXKrY2Ud6fdGbq33b"
+          }
+        ],
+        "n_options": 2
+      },
+      "grade": "A"
+    },
+    {
+      "url": "https://api.financialdatasets.ai/financials/income-statements/segments",
+      "advertised": {
+        "amount_atomic": "20000",
+        "payTo": "0xC45E70793C01C6Ae4336dd5a5503baC958d32403",
+        "payers": 1,
+        "last": "2026-12-14T17:07:23.185Z"
+      },
+      "defects": [],
+      "method_used": "GET",
+      "status": 402,
+      "latency_ms": 313,
+      "live": {
+        "x402Version": 2,
+        "accepts": [
+          {
+            "scheme": "exact",
+            "network": "eip155:8453",
+            "amount": "20000",
+            "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+            "payTo": "0xC45E70793C01C6Ae4336dd5a5503baC958d32403"
+          },
+          {
+            "scheme": "exact",
+            "network": "eip155:8453",
+            "amount": "41",
+            "asset": "0xcbB7C0000aB88B473b1f5aFd9ef808440eed33Bf",
+            "payTo": "0xC45E70793C01C6Ae4336dd5a5503baC958d32403"
+          },
+          {
+            "scheme": "exact",
+            "network": "eip155:8453",
+            "amount": "12661994390737",
+            "asset": "0x4200000000000000000000000000000000000006",
+            "payTo": "0xC45E70793C01C6Ae4336dd5a5503baC958d32403"
+          }
+        ],
+        "n_options": 3
+      },
+      "grade": "A"
+    },
+    {
+      "url": "https://zeroexternal.ai/v1/x402/url-to-markdown",
+      "advertised": {
+        "amount_atomic": "1000",
+        "payTo": "0x35e9c346cc21b1b6cc98243063ac1203dfbda163",
+        "payers": 2,
+        "last": "2026-12-27T08:42:03.47Z"
+      },
+      "defects": [],
+      "method_used": "GET",
+      "status": 402,
+      "latency_ms": 467,
+      "live": {
+        "x402Version": 2,
+        "accepts": [
+          {
+            "scheme": "exact",
+            "network": "eip155:8453",
+            "amount": "1000",
+            "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+            "payTo": "0x35e9c346cc21b1b6cc98243063ac1203dfbda163"
+          },
+          {
+            "scheme": "exact",
+            "network": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+            "amount": "1000",
+            "asset": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+            "payTo": "3xnW6JWzemKpHiF635GCeKj6zHQ4fxud2fAJvpw2eYCc"
+          }
+        ],
+        "n_options": 2
+      },
+      "grade": "A"
+    },
+    {
+      "url": "https://pennyfact-api.pennyfactdata.workers.dev/v1/chain/balance",
+      "advertised": {
+        "amount_atomic": "1800",
+        "payTo": "0xdfB9124BE9C1db8a8C7d3106284fBd8EC31100B1",
+        "payers": 3,
+        "last": "2026-12-25T22:51:00.732Z"
+      },
+      "defects": [],
+      "method_used": "GET",
+      "status": 402,
+      "latency_ms": 1615,
+      "live": {
+        "x402Version": 1,
+        "accepts": [
+          {
+            "scheme": "exact",
+            "network": "base",
+            "amount": "1800",
+            "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+            "payTo": "0xdfB9124BE9C1db8a8C7d3106284fBd8EC31100B1"
+          },
+          {
+            "scheme": "exact",
+            "network": "eip155:8453",
+            "amount": "1800",
+            "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+            "payTo": "0xdfB9124BE9C1db8a8C7d3106284fBd8EC31100B1"
+          }
+        ],
+        "n_options": 2
+      },
+      "grade": "A"
+    },
+    {
+      "url": "https://win.oneshotagent.com/v1/tools/lookup/person-email-status",
+      "advertised": {
+        "amount_atomic": "1000",
+        "payTo": "0x9fb365E4E9385E2a39FeBAd70368267e6f571d9A",
+        "payers": 6,
+        "last": "2026-12-29T00:02:25.049Z"
+      },
+      "defects": [
+        "DEAD"
+      ],
+      "method_used": "GET",
+      "status": 404,
+      "latency_ms": 218,
+      "note": "http 404",
+      "body_head": "{\"error\":\"not_found\",\"message\":\"GET /v1/tools/lookup/person-email-status does not exist\"}",
+      "grade": "F"
+    },
+    {
+      "url": "https://api.lrsinteractive.co/v1/document/text",
+      "advertised": {
+        "amount_atomic": "5000",
+        "payTo": "0xbdfFc370Be166F5448315B50aB42Ee2C03D12246",
+        "payers": 2,
+        "last": "2026-12-11T18:49:11.279Z"
+      },
+      "defects": [],
+      "method_used": "POST",
+      "status": 402,
+      "latency_ms": 636,
+      "live": {
+        "x402Version": 2,
+        "accepts": [
+          {
+            "scheme": "exact",
+            "network": "eip155:8453",
+            "amount": "5000",
+            "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+            "payTo": "0xbdfFc370Be166F5448315B50aB42Ee2C03D12246"
+          }
+        ],
+        "n_options": 1
+      },
+      "grade": "A"
+    },
+    {
+      "url": "https://dato402.com/api/calendario/festivos",
+      "advertised": {
+        "amount_atomic": "1000",
+        "payTo": "0x52C9D9b7a0522F6B9BeaE5F01F31C2ac72Fa3A04",
+        "payers": 1,
+        "last": "2026-12-23T00:10:04.182Z"
+      },
+      "defects": [],
+      "method_used": "GET",
+      "status": 402,
+      "latency_ms": 630,
+      "live": {
+        "x402Version": 2,
+        "accepts": [
+          {
+            "scheme": "exact",
+            "network": "eip155:8453",
+            "amount": "1000",
+            "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+            "payTo": "0x52C9D9b7a0522F6B9BeaE5F01F31C2ac72Fa3A04"
+          }
+        ],
+        "n_options": 1
+      },
+      "grade": "A"
+    },
+    {
+      "url": "https://document-evidence.halowerk.com/v1/services/dossier-pack-tier-purchase",
+      "advertised": {
+        "amount_atomic": "100000",
+        "payTo": "0x2880EdfFF13100677Bf97A3CBdF3Bc34771C4E5E",
+        "payers": 1,
+        "last": "2026-12-20T22:59:10.9Z"
+      },
+      "defects": [],
+      "method_used": "GET",
+      "status": 402,
+      "latency_ms": 731,
+      "live": {
+        "x402Version": 2,
+        "accepts": [
+          {
+            "scheme": "exact",
+            "network": "eip155:8453",
+            "amount": "100000",
+            "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+            "payTo": "0x2880EdfFF13100677Bf97A3CBdF3Bc34771C4E5E"
+          }
+        ],
+        "n_options": 1
+      },
+      "grade": "A"
+    },
+    {
+      "url": "https://os-agent-data-api.mechatomic1.workers.dev/api/v1/crypto/protocol-risk",
+      "advertised": {
+        "amount_atomic": "20000",
+        "payTo": "0x8C89E4B26eEd83fDea9618745530F510B08Cf665",
+        "payers": 1,
+        "last": "2026-12-28T22:15:22.608Z"
+      },
+      "defects": [],
+      "method_used": "GET",
+      "status": 402,
+      "latency_ms": 680,
+      "live": {
+        "x402Version": 2,
+        "accepts": [
+          {
+            "scheme": "exact",
+            "network": "eip155:8453",
+            "amount": "20000",
+            "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+            "payTo": "0x8C89E4B26eEd83fDea9618745530F510B08Cf665"
+          },
+          {
+            "scheme": "exact",
+            "network": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+            "amount": "20000",
+            "asset": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+            "payTo": "87exaUUX1UWzLDLNwC5XQhetFRtU3y4iRari2SUvURhx"
+          },
+          {
+            "scheme": "exact",
+            "network": "eip155:137",
+            "amount": "20000",
+            "asset": "0x3c499c542cEF5E3811e1192ce70d8cC03d5c3359",
+            "payTo": "0x8C89E4B26eEd83fDea9618745530F510B08Cf665"
+          },
+          {
+            "scheme": "exact",
+            "network": "eip155:42161",
+            "amount": "20000",
+            "asset": "0xaf88d065e77c8cC2239327C5EDb3A432268e5831",
+            "payTo": "0x8C89E4B26eEd83fDea9618745530F510B08Cf665"
+          },
+          {
+            "scheme": "exact",
+            "network": "eip155:43114",
+            "amount": "20000",
+            "asset": "0xB97EF9Ef8734C71904D8002F8b6bc66Dd9c48a6E",
+            "payTo": "0x8C89E4B26eEd83fDea9618745530F510B08Cf665"
+          },
+          {
+            "scheme": "exact",
+            "network": "eip155:56",
+            "amount": "20000000000000000",
+            "asset": "0x8AC76a51cc950d9822D68b83fE1Ad97B32Cd580d",
+            "payTo": "0x8C89E4B26eEd83fDea9618745530F510B08Cf665"
+          }
+        ],
+        "n_options": 8
+      },
+      "grade": "A"
+    },
+    {
+      "url": "https://coinsbridge.online/v1/crypto/price",
+      "advertised": {
+        "amount_atomic": "2000",
+        "payTo": "0x041844775d4411aa971da034b30ff15db9fb2ee6",
+        "payers": 1,
+        "last": "2026-12-07T13:51:53.831Z"
+      },
+      "defects": [],
+      "method_used": "GET",
+      "status": 402,
+      "latency_ms": 646,
+      "live": {
+        "x402Version": 1,
+        "accepts": [
+          {
+            "scheme": "exact",
+            "network": "base",
+            "amount": "2000",
+            "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+            "payTo": "0x041844775d4411aa971da034b30ff15db9fb2ee6"
+          },
+          {
+            "scheme": "exact",
+            "network": "polygon",
+            "amount": "2000",
+            "asset": "0x3c499c542cEF5E3811e1192ce70d8cC03d5c3359",
+            "payTo": "0x041844775d4411aa971da034b30ff15db9fb2ee6"
+          },
+          {
+            "scheme": "exact",
+            "network": "solana",
+            "amount": "2000",
+            "asset": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+            "payTo": "BYkPYxzibHMQuvJcAMrKFe1FwnkuKcZr4tN8s4dvUEAN"
+          },
+          {
+            "scheme": "exact",
+            "network": "eip155:8453",
+            "amount": "2000",
+            "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+            "payTo": "0x041844775d4411aa971da034b30ff15db9fb2ee6"
+          },
+          {
+            "scheme": "exact",
+            "network": "eip155:137",
+            "amount": "2000",
+            "asset": "0x3c499c542cEF5E3811e1192ce70d8cC03d5c3359",
+            "payTo": "0x041844775d4411aa971da034b30ff15db9fb2ee6"
+          },
+          {
+            "scheme": "exact",
+            "network": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+            "amount": "2000",
+            "asset": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+            "payTo": "BYkPYxzibHMQuvJcAMrKFe1FwnkuKcZr4tN8s4dvUEAN"
+          }
+        ],
+        "n_options": 7
+      },
+      "grade": "A"
+    },
+    {
+      "url": "https://sicht.halowerk.com/v1/pruef/sicht/gptbot/strukturdatum",
+      "advertised": {
+        "amount_atomic": "1000",
+        "payTo": "0x2880EdfFF13100677Bf97A3CBdF3Bc34771C4E5E",
+        "payers": 1,
+        "last": "2026-12-06T07:10:42.105Z"
+      },
+      "defects": [],
+      "method_used": "GET",
+      "status": 402,
+      "latency_ms": 584,
+      "live": {
+        "x402Version": 2,
+        "accepts": [
+          {
+            "scheme": "exact",
+            "network": "eip155:8453",
+            "amount": "1000",
+            "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+            "payTo": "0x2880EdfFF13100677Bf97A3CBdF3Bc34771C4E5E"
+          }
+        ],
+        "n_options": 1
+      },
+      "grade": "A"
+    },
+    {
+      "url": "https://clawdmkt.com/api/x402/endpoint-check",
+      "advertised": {
+        "amount_atomic": "20000",
+        "payTo": "0x3E911a2EaFbE60ca538F659836d6DE60Db639D44",
+        "payers": 1,
+        "last": "2026-12-22T06:49:13.806Z"
+      },
+      "defects": [
+        "DEAD"
+      ],
+      "method_used": "GET",
+      "status": 200,
+      "latency_ms": 398,
+      "note": "http 200",
+      "body_head": "{\"service\":\"endpoint-check\",\"title\":\"Paid endpoint check (x402 and MPP)\",\"description\":\"Send one unpaid request to a public https endpoint and report how x402 a",
+      "grade": "F"
+    },
+    {
+      "url": "https://aipaygen.com/v1/translate",
+      "advertised": {
+        "amount_atomic": "1000",
+        "payTo": "0xebA22e8CD05Cb72A2F913099D6cCA666DD6D35B0",
+        "payers": 1,
+        "last": "2026-12-02T02:26:09.186Z"
+      },
+      "defects": [
+        "PRICE_DRIFT"
+      ],
+      "method_used": "GET",
+      "status": 402,
+      "latency_ms": 223,
+      "live": {
+        "x402Version": 2,
+        "accepts": [
+          {
+            "scheme": "exact",
+            "network": "eip155:8453",
+            "amount": "3000",
+            "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+            "payTo": "0xebA22e8CD05Cb72A2F913099D6cCA666DD6D35B0"
+          }
+        ],
+        "n_options": 1
+      },
+      "grade": "C"
+    },
+    {
+      "url": "https://x402-seller.onrender.com/gas/price",
+      "advertised": {
+        "amount_atomic": "1000",
+        "payTo": "0xbd61dfb01f81c91f02b0ccd51b0220e0c8918639",
+        "payers": 2,
+        "last": "2026-12-19T11:23:57.357Z"
+      },
+      "defects": [],
+      "method_used": "GET",
+      "status": 402,
+      "latency_ms": 214,
+      "live": {
+        "x402Version": 2,
+        "accepts": [
+          {
+            "scheme": "exact",
+            "network": "eip155:8453",
+            "amount": "1000",
+            "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+            "payTo": "0xbd61dfb01f81c91f02b0ccd51b0220e0c8918639"
+          }
+        ],
+        "n_options": 1
+      },
+      "grade": "A"
+    },
+    {
+      "url": "https://medien.halowerk.com/v1/stt",
+      "advertised": {
+        "amount_atomic": "20000",
+        "payTo": "0x2880EdfFF13100677Bf97A3CBdF3Bc34771C4E5E",
+        "payers": 1,
+        "last": "2026-12-02T12:16:20.236Z"
+      },
+      "defects": [],
+      "method_used": "GET",
+      "status": 402,
+      "latency_ms": 765,
+      "live": {
+        "x402Version": 2,
+        "accepts": [
+          {
+            "scheme": "exact",
+            "network": "eip155:8453",
+            "amount": "20000",
+            "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+            "payTo": "0x2880EdfFF13100677Bf97A3CBdF3Bc34771C4E5E"
+          }
+        ],
+        "n_options": 1
+      },
+      "grade": "A"
+    },
+    {
+      "url": "https://coord.taifoon.dev/v1/x402/class/code.write",
+      "advertised": {
+        "amount_atomic": "1000",
+        "payTo": "0x3574999dd4c96eB73Bd6e11D4177010C83E14f5b",
+        "payers": 2,
+        "last": "2026-12-14T01:54:08.821Z"
+      },
+      "defects": [],
+      "method_used": "GET",
+      "status": 402,
+      "latency_ms": 1834,
+      "live": {
+        "x402Version": 2,
+        "accepts": [
+          {
+            "scheme": "exact",
+            "network": "eip155:8453",
+            "amount": "1000",
+            "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+            "payTo": "0x3574999dd4c96eB73Bd6e11D4177010C83E14f5b"
+          },
+          {
+            "scheme": "exact",
+            "network": "eip155:42161",
+            "amount": "1000",
+            "asset": "0xaf88d065e77c8cC2239327C5EDb3A432268e5831",
+            "payTo": "0x3574999dd4c96eB73Bd6e11D4177010C83E14f5b"
+          },
+          {
+            "scheme": "exact",
+            "network": "eip155:5042",
+            "amount": "800",
+            "asset": "0x3600000000000000000000000000000000000000",
+            "payTo": "0x3574999dd4c96eB73Bd6e11D4177010C83E14f5b"
+          },
+          {
+            "scheme": "exact",
+            "network": "eip155:4663",
+            "amount": "800",
+            "asset": "0x5fc5360D0400a0Fd4f2af552ADD042D716F1d168",
+            "payTo": "0x3574999dd4c96eB73Bd6e11D4177010C83E14f5b"
+          },
+          {
+            "scheme": "exact",
+            "network": "eip155:143",
+            "amount": "800",
+            "asset": "0x754704Bc059F8C67012fEd69BC8A327a5aafb603",
+            "payTo": "0x3574999dd4c96eB73Bd6e11D4177010C83E14f5b"
+          },
+          {
+            "scheme": "exact",
+            "network": "eip155:43114",
+            "amount": "800",
+            "asset": "0xB97EF9Ef8734C71904D8002F8b6Bc66Dd9c48a6E",
+            "payTo": "0x3574999dd4c96eB73Bd6e11D4177010C83E14f5b"
+          }
+        ],
+        "n_options": 11
+      },
+      "grade": "A"
+    },
+    {
+      "url": "https://agent402.tools/api/chain/pending",
+      "advertised": {
+        "amount_atomic": "1000",
+        "payTo": "0xaBF4FAbd7c416fB67202E5f9002389Fc75e2a9D0",
+        "payers": 1,
+        "last": "2026-12-14T14:43:41.196Z"
+      },
+      "defects": [],
+      "method_used": "GET",
+      "status": 402,
+      "latency_ms": 316,
+      "live": {
+        "x402Version": 2,
+        "accepts": [
+          {
+            "scheme": "exact",
+            "network": "eip155:8453",
+            "amount": "1000",
+            "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+            "payTo": "0xaBF4FAbd7c416fB67202E5f9002389Fc75e2a9D0"
+          },
+          {
+            "scheme": "exact",
+            "network": "eip155:137",
+            "amount": "1000",
+            "asset": "0x3c499c542cEF5E3811e1192ce70d8cC03d5c3359",
+            "payTo": "0xaBF4FAbd7c416fB67202E5f9002389Fc75e2a9D0"
+          },
+          {
+            "scheme": "exact",
+            "network": "eip155:42161",
+            "amount": "1000",
+            "asset": "0xaf88d065e77c8cC2239327C5EDb3A432268e5831",
+            "payTo": "0xaBF4FAbd7c416fB67202E5f9002389Fc75e2a9D0"
+          },
+          {
+            "scheme": "exact",
+            "network": "eip155:143",
+            "amount": "1000",
+            "asset": "0x754704Bc059F8C67012fEd69BC8A327a5aafb603",
+            "payTo": "0xaBF4FAbd7c416fB67202E5f9002389Fc75e2a9D0"
+          },
+          {
+            "scheme": "exact",
+            "network": "eip155:4663",
+            "amount": "1000",
+            "asset": "0x5fc5360D0400a0Fd4f2af552ADD042D716F1d168",
+            "payTo": "0xaBF4FAbd7c416fB67202E5f9002389Fc75e2a9D0"
+          },
+          {
+            "scheme": "exact",
+            "network": "eip155:42220",
+            "amount": "1000",
+            "asset": "0xcebA9300f2b948710d2653dD7B07f33A8B32118C",
+            "payTo": "0xaBF4FAbd7c416fB67202E5f9002389Fc75e2a9D0"
+          }
+        ],
+        "n_options": 12
+      },
+      "grade": "A"
+    },
+    {
+      "url": "https://x402.freeq.one/tools/url_codec",
+      "advertised": {
+        "amount_atomic": "2000",
+        "payTo": "0x90b0dC893406d6eA63bb077ED59F5e8340f98d84",
+        "payers": 1,
+        "last": "2026-12-14T22:18:01.337Z"
+      },
+      "defects": [],
+      "method_used": "GET",
+      "status": 402,
+      "latency_ms": 192,
+      "live": {
+        "x402Version": 2,
+        "accepts": [
+          {
+            "scheme": "exact",
+            "network": "eip155:8453",
+            "amount": "2000",
+            "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+            "payTo": "0x90b0dC893406d6eA63bb077ED59F5e8340f98d84"
+          },
+          {
+            "scheme": "exact",
+            "network": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+            "amount": "2000",
+            "asset": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+            "payTo": "BqRh6TdQyabZMQ9gLSnkvv5ZPPdWmfYC3wpGGFKErxU"
+          }
+        ],
+        "n_options": 2
+      },
+      "grade": "A"
+    },
+    {
+      "url": "https://vanbornlabs.com/api/x402/v1/commerce/psp-settlement-bridge",
+      "advertised": {
+        "amount_atomic": "20000",
+        "payTo": "0x890c6Ce32c638300DaEF35604B4e7Eba2e16A2De",
+        "payers": 3,
+        "last": "2026-12-24T03:33:43.25Z"
+      },
+      "defects": [],
+      "method_used": "POST",
+      "status": 402,
+      "latency_ms": 574,
+      "live": {
+        "x402Version": 2,
+        "accepts": [
+          {
+            "scheme": "exact",
+            "network": "eip155:8453",
+            "amount": "20000",
+            "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+            "payTo": "0x890c6Ce32c638300DaEF35604B4e7Eba2e16A2De"
+          },
+          {
+            "scheme": "exact",
+            "network": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+            "amount": "20000",
+            "asset": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+            "payTo": "2NMvRcKWwjF1dZe7tR1JYCLYTJJSQ2Jy5KQmHG8fSpxc"
+          },
+          {
+            "scheme": "exact",
+            "network": "eip155:137",
+            "amount": "20000",
+            "asset": "0x3c499c542cEF5E3811e1192ce70d8cC03d5c3359",
+            "payTo": "0x890c6Ce32c638300DaEF35604B4e7Eba2e16A2De"
+          },
+          {
+            "scheme": "exact",
+            "network": "eip155:42161",
+            "amount": "20000",
+            "asset": "0xaf88d065e77c8cC2239327C5EDb3A432268e5831",
+            "payTo": "0x890c6Ce32c638300DaEF35604B4e7Eba2e16A2De"
+          },
+          {
+            "scheme": "exact",
+            "network": "eip155:5042",
+            "amount": "20000",
+            "asset": "0x3600000000000000000000000000000000000000",
+            "payTo": "0xa96e589b5db2b43d452bcd872e85b87ac342e14e"
+          },
+          {
+            "scheme": "exact",
+            "network": "eip155:4663",
+            "amount": "20000",
+            "asset": "0x5fc5360D0400a0Fd4f2af552ADD042D716F1d168",
+            "payTo": "0xa96e589b5db2b43d452bcd872e85b87ac342e14e"
+          }
+        ],
+        "n_options": 6
+      },
+      "grade": "A"
+    },
+    {
+      "url": "https://phion.systems/v1/paid/trust/verified-web-extract",
+      "advertised": {
+        "amount_atomic": "3000",
+        "payTo": "0x7BEcA68DD9aC733D4de6b16d16B85Dc391c071e2",
+        "payers": 1,
+        "last": "2026-12-09T12:10:41.173Z"
+      },
+      "defects": [],
+      "method_used": "GET",
+      "status": 402,
+      "latency_ms": 397,
+      "live": {
+        "x402Version": 2,
+        "accepts": [
+          {
+            "scheme": "exact",
+            "network": "eip155:8453",
+            "amount": "3000",
+            "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+            "payTo": "0x7BEcA68DD9aC733D4de6b16d16B85Dc391c071e2"
+          },
+          {
+            "scheme": "exact",
+            "network": "eip155:137",
+            "amount": "3000",
+            "asset": "0x3c499c542cEF5E3811e1192ce70d8cC03d5c3359",
+            "payTo": "0x7BEcA68DD9aC733D4de6b16d16B85Dc391c071e2"
+          },
+          {
+            "scheme": "exact",
+            "network": "eip155:42161",
+            "amount": "3000",
+            "asset": "0xaf88d065e77c8cC2239327C5EDb3A432268e5831",
+            "payTo": "0x7BEcA68DD9aC733D4de6b16d16B85Dc391c071e2"
+          },
+          {
+            "scheme": "exact",
+            "network": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+            "amount": "3000",
+            "asset": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+            "payTo": "2Yt1wWXY1R498sDh3UMXpcnwT3qUWyZxLqkGQy51yLCp"
+          }
+        ],
+        "n_options": 4
+      },
+      "grade": "A"
+    },
+    {
+      "url": "https://ai-agentz.com/api/v1/diff_structured_json",
+      "advertised": {
+        "amount_atomic": "2500",
+        "payTo": "0xF3e5E55b49f7B00C7C40147208ceb49b8333Fa6E",
+        "payers": 3,
+        "last": "2026-12-27T23:10:42.168Z"
+      },
+      "defects": [
+        "DEAD"
+      ],
+      "method_used": "GET",
+      "status": 200,
+      "latency_ms": 341,
+      "note": "http 200",
+      "body_head": "{\"tool\":\"diff_structured_json\",\"method\":\"POST\",\"endpoint\":\"https://ai-agentz.com/api/v1/diff_structured_json\",\"description\":\"Deterministic structural JSON Point",
+      "grade": "F"
+    },
+    {
+      "url": "https://api.sitecheck-api.workers.dev/api/holidays",
+      "advertised": {
+        "amount_atomic": "2000",
+        "payTo": "0xb8491F953e6860D3b5840b73c60883Ff099ceAfA",
+        "payers": 1,
+        "last": "2026-12-23T05:28:24.022Z"
+      },
+      "defects": [],
+      "method_used": "GET",
+      "status": 402,
+      "latency_ms": 743,
+      "live": {
+        "x402Version": 2,
+        "accepts": [
+          {
+            "scheme": "exact",
+            "network": "eip155:8453",
+            "amount": "2000",
+            "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+            "payTo": "0xb8491F953e6860D3b5840b73c60883Ff099ceAfA"
+          },
+          {
+            "scheme": "exact",
+            "network": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+            "amount": "2000",
+            "asset": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+            "payTo": "J8vnmBx4pS1X7UUBTfz1yWBKiw69Dj2yRGRHDaXBRdhR"
+          },
+          {
+            "scheme": "exact",
+            "network": "eip155:5042",
+            "amount": "2000",
+            "asset": "0x3600000000000000000000000000000000000000",
+            "payTo": "0xb8491F953e6860D3b5840b73c60883Ff099ceAfA"
+          },
+          {
+            "scheme": "exact",
+            "network": "eip155:137",
+            "amount": "2000",
+            "asset": "0x3c499c542cEF5E3811e1192ce70d8cC03d5c3359",
+            "payTo": "0xb8491F953e6860D3b5840b73c60883Ff099ceAfA"
+          },
+          {
+            "scheme": "exact",
+            "network": "eip155:42161",
+            "amount": "2000",
+            "asset": "0xaf88d065e77c8cC2239327C5EDb3A432268e5831",
+            "payTo": "0xb8491F953e6860D3b5840b73c60883Ff099ceAfA"
+          },
+          {
+            "scheme": "exact",
+            "network": "eip155:480",
+            "amount": "2000",
+            "asset": "0x79A02482A880bCE3F13e09Da970dC34db4CD24d1",
+            "payTo": "0xb8491F953e6860D3b5840b73c60883Ff099ceAfA"
+          }
+        ],
+        "n_options": 11
+      },
+      "grade": "A"
+    },
+    {
+      "url": "https://skaybase-sentinel-checkout.skaybase-machine.workers.dev/v1/market/order/browser-workflow",
+      "advertised": {
+        "amount_atomic": "50000",
+        "payTo": "0x93F731fd42af4E9456bc766715F012c32e079E19",
+        "payers": 1,
+        "last": "2026-12-17T03:14:20.095Z"
+      },
+      "defects": [],
+      "method_used": "POST",
+      "status": 402,
+      "latency_ms": 841,
+      "live": {
+        "x402Version": 2,
+        "accepts": [
+          {
+            "scheme": "exact",
+            "network": "eip155:8453",
+            "amount": "50000",
+            "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+            "payTo": "0x93F731fd42af4E9456bc766715F012c32e079E19"
+          }
+        ],
+        "n_options": 1
+      },
+      "grade": "A"
+    },
+    {
+      "url": "https://pagetext.yashil.workers.dev/balance",
+      "advertised": {
+        "amount_atomic": "1000",
+        "payTo": "0x81a7031258011929544B25983c803F1D21DA673f",
+        "payers": 1,
+        "last": "2026-11-29T13:12:42.557Z"
+      },
+      "defects": [],
+      "method_used": "GET",
+      "status": 402,
+      "latency_ms": 483,
+      "live": {
+        "x402Version": 2,
+        "accepts": [
+          {
+            "scheme": "exact",
+            "network": "eip155:8453",
+            "amount": "1000",
+            "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+            "payTo": "0x81a7031258011929544B25983c803F1D21DA673f"
+          }
+        ],
+        "n_options": 1
+      },
+      "grade": "A"
+    }
+  ],
+  "contacts": {
+    "https://api.vapinetwork.ai": {
+      "url": "https://api.vapinetwork.ai/native/images/z-image-turbo",
+      "emails": [
+        "support@ax1.vc"
+      ],
+      "grade": "B",
+      "defects": [
+        "SLOW"
+      ],
+      "found_at": "2026-12-29T04:35:07Z"
+    },
+    "https://agentconcierge.biz": {
+      "url": "https://agentconcierge.biz/api/agent/v1/notes/manners-c-korea-thanks-closing-records/content",
+      "emails": [
+        "contact@agentconcierge.biz"
+      ],
+      "grade": "F",
+      "defects": [
+        "DEAD"
+      ],
+      "found_at": "2026-12-29T04:36:53Z"
+    },
+    "https://win.oneshotagent.com": {
+      "url": "https://win.oneshotagent.com/v1/tools/lookup/person-email-status",
+      "emails": [
+        "support@oneshotagent.com"
+      ],
+      "grade": "F",
+      "defects": [
+        "DEAD"
+      ],
+      "found_at": "2026-12-29T04:36:53Z"
+    },
+    "https://clawdmkt.com": {
+      "url": "https://clawdmkt.com/api/x402/endpoint-check",
+      "emails": [
+        "motto-corny-spoon@duck.com"
+      ],
+      "grade": "F",
+      "defects": [
+        "DEAD"
+      ],
+      "found_at": "2026-12-29T04:36:53Z"
+    },
+    "https://aipaygen.com": {
+      "url": "https://aipaygen.com/v1/translate",
+      "emails": [
+        "hello@aipaygen.com",
+        "jane.doe@gmial.com",
+        "sales@acme.io"
+      ],
+      "grade": "C",
+      "defects": [
+        "PRICE_DRIFT"
+      ],
+      "found_at": "2026-12-29T04:36:53Z"
+    },
+    "https://ai-agentz.com": {
+      "url": "https://ai-agentz.com/api/v1/diff_structured_json",
+      "emails": [
+        "alice@acme.io"
+      ],
+      "grade": "F",
+      "defects": [
+        "DEAD"
+      ],
+      "found_at": "2026-12-29T04:36:53Z"
+    }
+  },
+  "runs": [
+    {
+      "at": "2026-12-29T04:35:07Z",
+      "probed": 30,
+      "grades": {
+        "A": 29,
+        "B": 1
+      },
+      "defects": {
+        "SLOW": 1
+      },
+      "cursor_before": 0,
+      "cursor_after": 30,
+      "pool": 29344,
+      "new_contacts": 1
+    },
+    {
+      "at": "2026-12-29T04:36:53Z",
+      "probed": 40,
+      "grades": {
+        "F": 4,
+        "A": 35,
+        "C": 1
+      },
+      "defects": {
+        "DEAD": 4,
+        "PRICE_DRIFT": 1
+      },
+      "cursor_before": 30,
+      "cursor_after": 70,
+      "pool": 29344,
+      "new_contacts": 5
+    }
+  ],
+  "updated_at": "2026-12-29T04:36:53Z",
+  "last_run": {
+    "at": "2026-12-29T04:36:53Z",
+    "probed": 40,
+    "grades": {
+      "F": 4,
+      "A": 35,
+      "C": 1
+    },
+    "defects": {
+      "DEAD": 4,
+      "PRICE_DRIFT": 1
+    },
+    "cursor_before": 30,
+    "cursor_after": 70,
+    "pool": 29344,
+    "new_contacts": 5
+  }
+}

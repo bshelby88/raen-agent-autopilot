@@ -1,0 +1,144 @@
+{
+  "generated_at": "2026-12-29T04:34:49Z",
+  "block": 76642594,
+  "ok": true,
+  "critical_down": [],
+  "noncritical_down": [
+    "worker_health",
+    "worker_offers"
+  ],
+  "checks": [
+    {
+      "name": "shipgate_health",
+      "url": "https://shipgate402.fly.dev/health",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "ms": 197,
+      "critical": true,
+      "note": null
+    },
+    {
+      "name": "shipgate_ping",
+      "url": "https://shipgate402.fly.dev/v1/ping",
+      "status": 402,
+      "expected": 402,
+      "ok": true,
+      "ms": 140,
+      "critical": true,
+      "note": null
+    },
+    {
+      "name": "shipgate_revenue",
+      "url": "https://shipgate402.fly.dev/revenue.json",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "ms": 177,
+      "critical": true,
+      "note": null
+    },
+    {
+      "name": "worker_health",
+      "url": "https://serverless-worker-red.vercel.app/api/health",
+      "status": 402,
+      "expected": 200,
+      "ok": false,
+      "ms": 263,
+      "critical": false,
+      "note": "x-vercel-error=DEPLOYMENT_DISABLED (Vercel team billing overdue - owner must pay Vercel; agent cannot); expected 200, got 402"
+    },
+    {
+      "name": "worker_offers",
+      "url": "https://serverless-worker-red.vercel.app/api/offers.json",
+      "status": 402,
+      "expected": 200,
+      "ok": false,
+      "ms": 207,
+      "critical": false,
+      "note": "x-vercel-error=DEPLOYMENT_DISABLED (Vercel team billing overdue - owner must pay Vercel; agent cannot); expected 200, got 402"
+    },
+    {
+      "name": "directory",
+      "url": "https://bshelby88.github.io/raen-agent-directory/",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "ms": 216,
+      "critical": false,
+      "note": null
+    },
+    {
+      "name": "directory_agents",
+      "url": "https://bshelby88.github.io/raen-agent-directory/agents.json",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "ms": 152,
+      "critical": false,
+      "note": null
+    }
+  ],
+  "bazaar": {
+    "queries": [
+      {
+        "query": "RAEN",
+        "status": 200,
+        "items": 0,
+        "raen_hits": 0
+      },
+      {
+        "query": "shipgate",
+        "status": 200,
+        "items": 0,
+        "raen_hits": 0
+      },
+      {
+        "query": "x402 scan",
+        "status": 200,
+        "items": 0,
+        "raen_hits": 0
+      },
+      {
+        "query": "address check",
+        "status": 200,
+        "items": 0,
+        "raen_hits": 0
+      },
+      {
+        "query": "x402",
+        "status": 200,
+        "items": 0,
+        "raen_hits": 0
+      }
+    ],
+    "raen_hits": []
+  },
+  "balances": {
+    "canonical": {
+      "address": "0x9b8a27e03ceba490953cda8ab1291c0e13baf72f",
+      "label": "RAEN treasury (canonical payTo)",
+      "usdc_base": 19.106104,
+      "eth_base": 1e-06
+    },
+    "agentcash": {
+      "address": "0xfbc0eb7811d477e55261d956df39f0046e192240",
+      "label": "AgentCash (RAEN machine payer)",
+      "usdc_base": 10.788259,
+      "eth_base": 0.001695,
+      "usdc_ethereum": 5.0
+    },
+    "retired": {
+      "address": "0x7861db4efc14a1ed5dd8c96c528a3796560f1393",
+      "label": "RAEN legacy treasury (retired)",
+      "usdc_base": 16.628295,
+      "eth_base": 1e-06
+    },
+    "twin": {
+      "address": "0x9b8a2786a3df7a7837ccfc4e792e9eb90a36f72f",
+      "label": "RAEN twin wallet (no signer)",
+      "usdc_base": 26.696473,
+      "eth_base": 0.002492
+    }
+  }
+}

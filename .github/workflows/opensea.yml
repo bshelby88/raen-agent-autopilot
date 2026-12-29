@@ -1,0 +1,52 @@
+name: opensea
+
+on:
+  schedule:
+    - cron: "37 */6 * * *"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: autopilot-opensea
+  cancel-in-progress: false
+
+jobs:
+  opensea:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install dependencies
+        run: npm install --no-audit --no-fund
+      - name: Watch RAEN NFTs for offers and listings
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          OPENSEA_API_KEY: ${{ secrets.OPENSEA_API_KEY }}
+        run: node scripts/opensea_autopilot.mjs
+      - name: Status summary
+        run: python3 scripts/autopilot.py status
+      - name: Commit state
+        run: |
+          git config user.name "raen-autopilot"
+          git config user.email "raen-autopilot@users.noreply.github.com"
+          git add state
+          if git diff --cached --quiet; then
+            echo "no state change"
+            exit 0
+          fi
+          git commit -m "chore(state): opensea $(date -u +%Y-%m-%dT%H:%MZ)"
+          for i in 1 2 3; do
+            git pull --rebase --autostash origin main && git push && exit 0
+            sleep 5
+          done
+          echo "push failed after 3 attempts"
+          exit 1

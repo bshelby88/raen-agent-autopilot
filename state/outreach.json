@@ -1,0 +1,12 @@
+{
+  "sent": {},
+  "opt_outs": [],
+  "last_run": {
+    "at": "2026-12-29T04:38:23Z",
+    "planned": 6,
+    "sent": 0,
+    "dry_run": true,
+    "cap": 10,
+    "total_sent": 0
+  }
+}

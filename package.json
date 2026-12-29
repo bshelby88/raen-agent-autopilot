@@ -1,0 +1,18 @@
+{
+  "name": "raen-agent-autopilot",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "RAEN Autopilot: zero-human x402 revenue loop running on GitHub Actions (heartbeat, ledger, correctness index, outreach, OpenSea watch).",
+  "scripts": {
+    "heartbeat": "python3 scripts/autopilot.py heartbeat",
+    "ledger": "python3 scripts/autopilot.py ledger",
+    "correctness": "python3 scripts/autopilot.py correctness",
+    "outreach": "python3 scripts/autopilot.py outreach",
+    "status": "python3 scripts/autopilot.py status",
+    "opensea": "node scripts/opensea_autopilot.mjs"
+  },
+  "dependencies": {
+    "@opensea/sdk": "^16.4.0"
+  }
+}

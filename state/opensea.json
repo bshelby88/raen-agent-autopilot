@@ -1,0 +1,182 @@
+{
+  "seen_offers": {},
+  "last_run": {
+    "at": "2026-12-29T04:43:00Z",
+    "assets_checked": 21,
+    "listed": 20,
+    "unlisted": 1,
+    "new_offers": 0,
+    "total_offers_now": 0
+  },
+  "assets": [
+    {
+      "asset": "Diamond Genesis",
+      "contract": "0xc771263915cbe17d0f2835319347de279532e253",
+      "tokenId": "1",
+      "listed": true,
+      "offers": 0,
+      "best_offer": null
+    },
+    {
+      "asset": "Diamond Genesis",
+      "contract": "0xc771263915cbe17d0f2835319347de279532e253",
+      "tokenId": "2",
+      "listed": true,
+      "offers": 0,
+      "best_offer": null
+    },
+    {
+      "asset": "Diamond Genesis",
+      "contract": "0xc771263915cbe17d0f2835319347de279532e253",
+      "tokenId": "3",
+      "listed": true,
+      "offers": 0,
+      "best_offer": null
+    },
+    {
+      "asset": "Diamond Genesis",
+      "contract": "0xc771263915cbe17d0f2835319347de279532e253",
+      "tokenId": "4",
+      "listed": true,
+      "offers": 0,
+      "best_offer": null
+    },
+    {
+      "asset": "Diamond Genesis",
+      "contract": "0xc771263915cbe17d0f2835319347de279532e253",
+      "tokenId": "5",
+      "listed": true,
+      "offers": 0,
+      "best_offer": null
+    },
+    {
+      "asset": "Diamond Genesis",
+      "contract": "0xc771263915cbe17d0f2835319347de279532e253",
+      "tokenId": "6",
+      "listed": true,
+      "offers": 0,
+      "best_offer": null
+    },
+    {
+      "asset": "Diamond Genesis",
+      "contract": "0xc771263915cbe17d0f2835319347de279532e253",
+      "tokenId": "7",
+      "listed": true,
+      "offers": 0,
+      "best_offer": null
+    },
+    {
+      "asset": "Diamond Genesis",
+      "contract": "0xc771263915cbe17d0f2835319347de279532e253",
+      "tokenId": "8",
+      "listed": true,
+      "offers": 0,
+      "best_offer": null
+    },
+    {
+      "asset": "Diamond Genesis",
+      "contract": "0xc771263915cbe17d0f2835319347de279532e253",
+      "tokenId": "9",
+      "listed": true,
+      "offers": 0,
+      "best_offer": null
+    },
+    {
+      "asset": "Diamond Genesis",
+      "contract": "0xc771263915cbe17d0f2835319347de279532e253",
+      "tokenId": "10",
+      "listed": true,
+      "offers": 0,
+      "best_offer": null
+    },
+    {
+      "asset": "Ruby Wisdom",
+      "contract": "0xf582ac875d3e19e3adec7eb7548fe89b3b77cb6b",
+      "tokenId": "1",
+      "listed": true,
+      "offers": 0,
+      "best_offer": null
+    },
+    {
+      "asset": "Ruby Wisdom",
+      "contract": "0xf582ac875d3e19e3adec7eb7548fe89b3b77cb6b",
+      "tokenId": "2",
+      "listed": true,
+      "offers": 0,
+      "best_offer": null
+    },
+    {
+      "asset": "Ruby Wisdom",
+      "contract": "0xf582ac875d3e19e3adec7eb7548fe89b3b77cb6b",
+      "tokenId": "3",
+      "listed": true,
+      "offers": 0,
+      "best_offer": null
+    },
+    {
+      "asset": "Ruby Wisdom",
+      "contract": "0xf582ac875d3e19e3adec7eb7548fe89b3b77cb6b",
+      "tokenId": "4",
+      "listed": true,
+      "offers": 0,
+      "best_offer": null
+    },
+    {
+      "asset": "Ruby Wisdom",
+      "contract": "0xf582ac875d3e19e3adec7eb7548fe89b3b77cb6b",
+      "tokenId": "5",
+      "listed": true,
+      "offers": 0,
+      "best_offer": null
+    },
+    {
+      "asset": "Ruby Wisdom",
+      "contract": "0xf582ac875d3e19e3adec7eb7548fe89b3b77cb6b",
+      "tokenId": "6",
+      "listed": true,
+      "offers": 0,
+      "best_offer": null
+    },
+    {
+      "asset": "Ruby Wisdom",
+      "contract": "0xf582ac875d3e19e3adec7eb7548fe89b3b77cb6b",
+      "tokenId": "7",
+      "listed": true,
+      "offers": 0,
+      "best_offer": null
+    },
+    {
+      "asset": "Ruby Wisdom",
+      "contract": "0xf582ac875d3e19e3adec7eb7548fe89b3b77cb6b",
+      "tokenId": "8",
+      "listed": true,
+      "offers": 0,
+      "best_offer": null
+    },
+    {
+      "asset": "Ruby Wisdom",
+      "contract": "0xf582ac875d3e19e3adec7eb7548fe89b3b77cb6b",
+      "tokenId": "9",
+      "listed": true,
+      "offers": 0,
+      "best_offer": null
+    },
+    {
+      "asset": "Ruby Wisdom",
+      "contract": "0xf582ac875d3e19e3adec7eb7548fe89b3b77cb6b",
+      "tokenId": "10",
+      "listed": true,
+      "offers": 0,
+      "best_offer": null
+    },
+    {
+      "asset": "RAEN MCP Gateway identity",
+      "contract": "0x8004a169fb4a3325136eb29fa0ceb6d2e539a432",
+      "tokenId": "1178050",
+      "listed": false,
+      "offers": 0,
+      "best_offer": null
+    }
+  ],
+  "wallet": "0xfbc0eb7811d477e55261d956df39f0046e192240"
+}
