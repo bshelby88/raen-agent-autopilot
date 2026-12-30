@@ -69,17 +69,88 @@
       "at": "2026-12-29T04:51:45Z",
       "grade": "C",
       "subject": "Your x402 endpoint list-smith-production.up.railway.app graded C (PAYEE_MISMATCH)"
+    },
+    "api.gadgethumans.com": {
+      "url": "https://api.gadgethumans.com/analyze-url",
+      "email": "gadgethumans@agentmail.to",
+      "at": "2026-12-30T05:49:39Z",
+      "grade": "C",
+      "subject": "Your x402 endpoint api.gadgethumans.com graded C (PRICE_DRIFT)"
+    },
+    "astrayaoracle.com": {
+      "url": "https://astrayaoracle.com/api/x402/v1/dating/viral-compatibility-card",
+      "email": "astrayaoracle@gmail.com",
+      "at": "2026-12-30T05:49:43Z",
+      "grade": "C",
+      "subject": "Your x402 endpoint astrayaoracle.com graded C (PAYEE_MISMATCH)"
+    },
+    "barcode-pass.apikeg.com": {
+      "url": "https://barcode-pass.apikeg.com/v1/generate-label-sheet",
+      "email": "sales@apikeg.com",
+      "at": "2026-12-30T05:49:47Z",
+      "grade": "C",
+      "subject": "Your x402 endpoint barcode-pass.apikeg.com graded C (PRICE_DRIFT)"
+    },
+    "beggar-bot-demand.beggarbot.workers.dev": {
+      "url": "https://beggar-bot-demand.beggarbot.workers.dev/v1/x402check",
+      "email": "beggarbot@mail.grokbot.com",
+      "at": "2026-12-30T05:49:51Z",
+      "grade": "C",
+      "subject": "Your x402 endpoint beggar-bot-demand.beggarbot.workers.dev graded C (PRICE_DRIFT)"
+    },
+    "gethandora.com": {
+      "url": "https://www.gethandora.com/x402/ask",
+      "email": "alan@example.org",
+      "at": "2026-12-30T05:49:55Z",
+      "grade": "C",
+      "subject": "Your x402 endpoint www.gethandora.com graded C (PRICE_DRIFT)"
+    },
+    "invinoveritas.dev": {
+      "url": "https://invinoveritas.dev/markets/act",
+      "email": "contact@invinoveritas.dev",
+      "at": "2026-12-30T05:49:59Z",
+      "grade": "C",
+      "subject": "Your x402 endpoint invinoveritas.dev graded C (PRICE_DRIFT)"
+    },
+    "marvelous-turbo-tabs.replit.app": {
+      "url": "https://marvelous-turbo-tabs.replit.app/v1/seattle/volleyball",
+      "email": "x.cameron.x@gmail.com",
+      "at": "2026-12-30T05:50:03Z",
+      "grade": "C",
+      "subject": "Your x402 endpoint marvelous-turbo-tabs.replit.app graded C (PRICE_DRIFT)"
+    },
+    "octio.xyz": {
+      "url": "https://www.octio.xyz/v1/markets/rsi",
+      "email": "admin@octio.xyz",
+      "at": "2026-12-30T05:50:07Z",
+      "grade": "C",
+      "subject": "Your x402 endpoint www.octio.xyz graded C (PRICE_DRIFT)"
+    },
+    "radarbg.com": {
+      "url": "https://radarbg.com/x402/domain-intel",
+      "email": "buyer1@example.fr",
+      "at": "2026-12-30T05:50:11Z",
+      "grade": "C",
+      "subject": "Your x402 endpoint radarbg.com graded C (PRICE_DRIFT)"
+    },
+    "sheet-sql.apikeg.com": {
+      "url": "https://sheet-sql.apikeg.com/v1/query-tabular-data",
+      "email": "sales@apikeg.com",
+      "at": "2026-12-30T05:50:15Z",
+      "grade": "C",
+      "subject": "Your x402 endpoint sheet-sql.apikeg.com graded C (PRICE_DRIFT)"
     }
   },
   "opt_outs": [
-    "emails.hertz.com"
+    "emails.hertz.com",
+    "gmail.com"
   ],
   "last_run": {
-    "at": "2026-12-29T05:50:15Z",
-    "planned": 24,
-    "sent": 0,
+    "at": "2026-12-30T05:49:37Z",
+    "planned": 47,
+    "sent": 10,
     "dry_run": false,
     "cap": 10,
-    "total_sent": 10
+    "total_sent": 20
   }
 }
