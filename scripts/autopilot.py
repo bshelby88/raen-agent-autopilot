@@ -67,7 +67,7 @@ GITHUB_REPO = os.environ.get("GITHUB_REPOSITORY") or "bshelby88/raen-agent-autop
 BASELINE_EXTERNAL_USDC = float(os.environ.get("BASELINE_EXTERNAL_USDC", "0.442104"))
 BASELINE_INTERNAL_USDC = float(os.environ.get("BASELINE_INTERNAL_USDC", "0.05"))
 
-NOISE_EMAIL = ("example.com", "acme.io", "john.doe", "johndoe", "noreply", "no-reply", "sentry.io", "wixpress",
+NOISE_EMAIL = ("acme.io", "john.doe", "johndoe", "noreply", "no-reply", "sentry.io", "wixpress",
                 "cloudflare.com", "googlemail.com.invalid", "your@email", ".png", ".jpg", ".svg")
 
 # Emails scraped from marketing copy / docs, not the endpoint owner: a bare
@@ -75,6 +75,22 @@ NOISE_EMAIL = ("example.com", "acme.io", "john.doe", "johndoe", "noreply", "no-r
 # endpoint being probed. Sending to these bounces and harms sender reputation.
 PLACEHOLDER_EMAIL_DOMAINS = ("x.com", "twitter.com", "apple.com", "google.com", "microsoft.com", "amazon.com",
                                "facebook.com", "github.com", "w3.org", "schema.org", "localhost")
+
+# RFC 2606 / RFC 6761 reserved names plus the common "example.<tld>" placeholder
+# convention. These never belong to an endpoint owner; mail to them bounces
+# (bounced example.org/example.fr sends on 2026-12-30 burned sender reputation).
+RESERVED_EMAIL_DOMAINS = ("example.com", "example.net", "example.org", "example.edu")
+RESERVED_EMAIL_TLDS = ("example", "test", "invalid", "localhost")
+
+
+def is_reserved_placeholder_domain(dom):
+    """RFC 2606/6761 reserved names or the example.<tld> placeholder convention."""
+    dom = (dom or "").lower()
+    if dom in RESERVED_EMAIL_DOMAINS or any(dom.endswith("." + d) for d in RESERVED_EMAIL_DOMAINS):
+        return True
+    if dom.rsplit(".", 1)[-1] in RESERVED_EMAIL_TLDS:
+        return True
+    return dom.split(".", 1)[0] == "example"
 
 
 def is_valid_contact_email(email, origin=""):
@@ -86,6 +102,8 @@ def is_valid_contact_email(email, origin=""):
     if len(local) < 2 or local.isdigit() or "." not in dom or len(dom.rsplit(".", 1)[-1]) < 2:
         return False
     if any(n in e for n in NOISE_EMAIL):
+        return False
+    if is_reserved_placeholder_domain(dom):
         return False
     ohost = origin.split("//")[-1].split("/")[0].lower()
     ohost = re.sub(r"^www\.", "", ohost)

@@ -21,6 +21,17 @@ class TestContactEmail(unittest.TestCase):
         self.assertFalse(is_valid_contact_email("ceo@apple.com", "https://agensi.opendata.best"))
         self.assertFalse(is_valid_contact_email("support@github.com", "https://some-x402-service.dev"))
 
+    def test_rejects_reserved_and_example_placeholder_domains(self):
+        self.assertFalse(is_valid_contact_email("alan@example.org", "https://www.gethandora.com"))
+        self.assertFalse(is_valid_contact_email("buyer1@example.fr", "https://radarbg.com"))
+        self.assertFalse(is_valid_contact_email("hi@sub.example.net", "https://sub.example.net"))
+        self.assertFalse(is_valid_contact_email("hi@service.example", "https://service.example"))
+        self.assertFalse(is_valid_contact_email("hi@foo.test", "https://foo.test"))
+        self.assertFalse(is_valid_contact_email("hi@foo.invalid", "https://foo.invalid"))
+        self.assertFalse(is_valid_contact_email("hi@example.co.uk", "https://example.co.uk"))
+        self.assertTrue(is_valid_contact_email("hi@myexample.com", "https://myexample.com"))
+        self.assertTrue(is_valid_contact_email("hi@examplelabs.io", "https://examplelabs.io"))
+
     def test_vendor_domain_allowed_for_its_own_origin(self):
         self.assertTrue(is_valid_contact_email("secevent@apple.com", "https://www.apple.com"))
 
