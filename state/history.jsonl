@@ -77,3 +77,4 @@
 {"at": "2026-12-30T18:12:46Z", "ok": true, "critical_down": [], "noncritical_down": ["worker_health", "worker_offers"], "bazaar_raen_hits": 0, "canonical_usdc": 19.157104}
 {"at": "2026-12-30T18:37:15Z", "ok": true, "critical_down": [], "noncritical_down": ["worker_health", "worker_offers"], "bazaar_raen_hits": 0, "canonical_usdc": 19.157104}
 {"at": "2026-12-30T19:09:21Z", "ok": true, "critical_down": [], "noncritical_down": ["worker_health", "worker_offers"], "bazaar_raen_hits": 0, "canonical_usdc": 19.157104}
+{"at": "2026-12-30T19:36:18Z", "ok": false, "critical_down": ["shipgate_revenue"], "noncritical_down": ["worker_health", "worker_offers"], "bazaar_raen_hits": 0, "canonical_usdc": 19.157104}
