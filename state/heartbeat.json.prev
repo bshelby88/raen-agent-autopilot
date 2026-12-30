@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-30T18:37:15Z",
-  "block": 77327322,
+  "generated_at": "2026-12-30T19:09:21Z",
+  "block": 77336942,
   "ok": true,
   "critical_down": [],
   "noncritical_down": [
@@ -14,7 +14,7 @@
       "status": 200,
       "expected": 200,
       "ok": true,
-      "ms": 255,
+      "ms": 80,
       "critical": true,
       "note": null
     },
@@ -24,7 +24,7 @@
       "status": 402,
       "expected": 402,
       "ok": true,
-      "ms": 150,
+      "ms": 128,
       "critical": true,
       "note": null
     },
@@ -34,7 +34,7 @@
       "status": 200,
       "expected": 200,
       "ok": true,
-      "ms": 174,
+      "ms": 61,
       "critical": true,
       "note": null
     },
@@ -44,7 +44,7 @@
       "status": 402,
       "expected": 200,
       "ok": false,
-      "ms": 376,
+      "ms": 73,
       "critical": false,
       "note": "x-vercel-error=DEPLOYMENT_DISABLED (Vercel team billing overdue - owner must pay Vercel; agent cannot); expected 200, got 402"
     },
@@ -54,7 +54,7 @@
       "status": 402,
       "expected": 200,
       "ok": false,
-      "ms": 95,
+      "ms": 46,
       "critical": false,
       "note": "x-vercel-error=DEPLOYMENT_DISABLED (Vercel team billing overdue - owner must pay Vercel; agent cannot); expected 200, got 402"
     },
@@ -64,7 +64,7 @@
       "status": 200,
       "expected": 200,
       "ok": true,
-      "ms": 222,
+      "ms": 200,
       "critical": false,
       "note": null
     },
@@ -74,7 +74,7 @@
       "status": 200,
       "expected": 200,
       "ok": true,
-      "ms": 127,
+      "ms": 79,
       "critical": false,
       "note": null
     }
