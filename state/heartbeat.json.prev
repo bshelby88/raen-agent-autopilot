@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-30T21:36:15Z",
-  "block": 77381019,
+  "generated_at": "2026-12-30T22:10:20Z",
+  "block": 77391256,
   "ok": false,
   "critical_down": [
     "shipgate_revenue"
@@ -16,7 +16,7 @@
       "status": 200,
       "expected": 200,
       "ok": true,
-      "ms": 433,
+      "ms": 166,
       "critical": true,
       "note": null
     },
@@ -26,7 +26,7 @@
       "status": 402,
       "expected": 402,
       "ok": true,
-      "ms": 142,
+      "ms": 132,
       "critical": true,
       "note": null
     },
@@ -36,7 +36,7 @@
       "status": 404,
       "expected": 200,
       "ok": false,
-      "ms": 149,
+      "ms": 86,
       "critical": true,
       "note": "expected 200, got 404"
     },
@@ -46,7 +46,7 @@
       "status": 402,
       "expected": 200,
       "ok": false,
-      "ms": 88,
+      "ms": 100,
       "critical": false,
       "note": "x-vercel-error=DEPLOYMENT_DISABLED (Vercel team billing overdue - owner must pay Vercel; agent cannot); expected 200, got 402"
     },
@@ -56,7 +56,7 @@
       "status": 402,
       "expected": 200,
       "ok": false,
-      "ms": 86,
+      "ms": 109,
       "critical": false,
       "note": "x-vercel-error=DEPLOYMENT_DISABLED (Vercel team billing overdue - owner must pay Vercel; agent cannot); expected 200, got 402"
     },
@@ -66,7 +66,7 @@
       "status": 200,
       "expected": 200,
       "ok": true,
-      "ms": 147,
+      "ms": 302,
       "critical": false,
       "note": null
     },
@@ -76,7 +76,7 @@
       "status": 200,
       "expected": 200,
       "ok": true,
-      "ms": 121,
+      "ms": 316,
       "critical": false,
       "note": null
     }
