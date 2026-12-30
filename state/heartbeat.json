@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-30T16:37:05Z",
-  "block": 77291258,
+  "generated_at": "2026-12-30T17:09:41Z",
+  "block": 77301047,
   "ok": true,
   "critical_down": [],
   "noncritical_down": [
@@ -14,7 +14,7 @@
       "status": 200,
       "expected": 200,
       "ok": true,
-      "ms": 105,
+      "ms": 215,
       "critical": true,
       "note": null
     },
@@ -24,7 +24,7 @@
       "status": 402,
       "expected": 402,
       "ok": true,
-      "ms": 119,
+      "ms": 197,
       "critical": true,
       "note": null
     },
@@ -34,7 +34,7 @@
       "status": 200,
       "expected": 200,
       "ok": true,
-      "ms": 49,
+      "ms": 198,
       "critical": true,
       "note": null
     },
@@ -44,7 +44,7 @@
       "status": 402,
       "expected": 200,
       "ok": false,
-      "ms": 38,
+      "ms": 149,
       "critical": false,
       "note": "x-vercel-error=DEPLOYMENT_DISABLED (Vercel team billing overdue - owner must pay Vercel; agent cannot); expected 200, got 402"
     },
@@ -54,7 +54,7 @@
       "status": 402,
       "expected": 200,
       "ok": false,
-      "ms": 24,
+      "ms": 131,
       "critical": false,
       "note": "x-vercel-error=DEPLOYMENT_DISABLED (Vercel team billing overdue - owner must pay Vercel; agent cannot); expected 200, got 402"
     },
@@ -64,7 +64,7 @@
       "status": 200,
       "expected": 200,
       "ok": true,
-      "ms": 64,
+      "ms": 212,
       "critical": false,
       "note": null
     },
@@ -74,7 +74,7 @@
       "status": 200,
       "expected": 200,
       "ok": true,
-      "ms": 84,
+      "ms": 132,
       "critical": false,
       "note": null
     }
@@ -118,13 +118,13 @@
     "canonical": {
       "address": "0x9b8a27e03ceba490953cda8ab1291c0e13baf72f",
       "label": "RAEN treasury (canonical payTo)",
-      "usdc_base": 19.152104,
+      "usdc_base": 19.157104,
       "eth_base": 1e-06
     },
     "agentcash": {
       "address": "0xfbc0eb7811d477e55261d956df39f0046e192240",
       "label": "AgentCash (RAEN machine payer)",
-      "usdc_base": 10.742259,
+      "usdc_base": 10.737259,
       "eth_base": 0.001695,
       "usdc_ethereum": 5.0
     },
