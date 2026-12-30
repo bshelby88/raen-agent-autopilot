@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-30T22:10:20Z",
-  "block": 77391256,
+  "generated_at": "2026-12-30T22:36:24Z",
+  "block": 77399055,
   "ok": false,
   "critical_down": [
     "shipgate_revenue"
@@ -16,7 +16,7 @@
       "status": 200,
       "expected": 200,
       "ok": true,
-      "ms": 166,
+      "ms": 85,
       "critical": true,
       "note": null
     },
@@ -26,7 +26,7 @@
       "status": 402,
       "expected": 402,
       "ok": true,
-      "ms": 132,
+      "ms": 60,
       "critical": true,
       "note": null
     },
@@ -36,7 +36,7 @@
       "status": 404,
       "expected": 200,
       "ok": false,
-      "ms": 86,
+      "ms": 61,
       "critical": true,
       "note": "expected 200, got 404"
     },
@@ -56,7 +56,7 @@
       "status": 402,
       "expected": 200,
       "ok": false,
-      "ms": 109,
+      "ms": 95,
       "critical": false,
       "note": "x-vercel-error=DEPLOYMENT_DISABLED (Vercel team billing overdue - owner must pay Vercel; agent cannot); expected 200, got 402"
     },
@@ -66,7 +66,7 @@
       "status": 200,
       "expected": 200,
       "ok": true,
-      "ms": 302,
+      "ms": 122,
       "critical": false,
       "note": null
     },
@@ -76,7 +76,7 @@
       "status": 200,
       "expected": 200,
       "ok": true,
-      "ms": 316,
+      "ms": 108,
       "critical": false,
       "note": null
     }
@@ -120,13 +120,13 @@
     "canonical": {
       "address": "0x9b8a27e03ceba490953cda8ab1291c0e13baf72f",
       "label": "RAEN treasury (canonical payTo)",
-      "usdc_base": 19.177104,
+      "usdc_base": 19.187104,
       "eth_base": 1e-06
     },
     "agentcash": {
       "address": "0xfbc0eb7811d477e55261d956df39f0046e192240",
       "label": "AgentCash (RAEN machine payer)",
-      "usdc_base": 10.717259,
+      "usdc_base": 10.707259,
       "eth_base": 0.001695,
       "usdc_ethereum": 5.0
     },
