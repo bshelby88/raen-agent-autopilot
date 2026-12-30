@@ -2,19 +2,19 @@
   "last_check": {
     "agentic_market": [
       {
-        "bytes": 1418,
+        "bytes": 2796,
         "found": true,
         "query": "shipgate",
         "status": 200
       },
       {
-        "bytes": 3350,
+        "bytes": 3468,
         "found": false,
         "query": "RAEN",
         "status": 200
       },
       {
-        "bytes": 20757,
+        "bytes": 21364,
         "found": false,
         "query": "address check",
         "status": 200
@@ -22,8 +22,8 @@
     ],
     "catalog_hits": 0,
     "catalog_scanned": 10000,
-    "catalog_total": 60879,
-    "payto_hits": 7,
+    "catalog_total": 59505,
+    "payto_hits": 9,
     "payto_status": 200,
     "queries": [
       {
@@ -35,14 +35,14 @@
       },
       {
         "error": null,
-        "items": 7,
+        "items": 8,
         "query": "x402 ship check",
         "raen_hits": 2,
         "status": 200
       },
       {
         "error": null,
-        "items": 15,
+        "items": 16,
         "query": "validate x402 endpoint",
         "raen_hits": 0,
         "status": 200
@@ -64,31 +64,31 @@
     ],
     "raen_hits": [
       {
-        "amount": "5000",
-        "description": "Deploy-gate validation for one x402 endpoint. POST { url, expect?: {amountAtoms, payTo, network} } -> live 402 decode (S1), manifest lint (S2), payTo/price truth vs on-chain settlements (S3), SHIP/FIX",
-        "l30DaysTotalCalls": 1,
-        "l30DaysUniquePayers": 1,
-        "lastCalledAt": "2026-12-25T03:51:05.113Z",
-        "network": "eip155:8453",
-        "payTo": "0x9b8a27e03ceba490953cda8ab1291c0e13baf72f",
-        "resource": "https://shipgate402.fly.dev/v1/ship-check"
-      },
-      {
         "amount": "2000",
         "description": "Batch deploy-gate validation: one $0.002 call validates up to 25 x402 endpoints (the directory-embed tier \u2014 built for >=10; fewer are processed with a tier note, a payer is never stranded). POST { url",
-        "l30DaysTotalCalls": null,
-        "l30DaysUniquePayers": null,
-        "lastCalledAt": "2026-12-29T15:03:38.495Z",
+        "l30DaysTotalCalls": 6,
+        "l30DaysUniquePayers": 4,
+        "lastCalledAt": "2026-12-29T15:03:38.342Z",
         "network": "eip155:8453",
         "payTo": "0x9b8a27e03ceba490953cda8ab1291c0e13baf72f",
         "resource": "https://shipgate402.fly.dev/v1/ship-check/batch"
       },
       {
+        "amount": "5000",
+        "description": "Deploy-gate validation for one x402 endpoint. POST { url, expect?: {amountAtoms, payTo, network} } -> live 402 decode (S1), manifest lint (S2), payTo/price truth vs on-chain settlements (S3), SHIP/FIX",
+        "l30DaysTotalCalls": 2,
+        "l30DaysUniquePayers": 1,
+        "lastCalledAt": "2026-12-29T15:03:37.256Z",
+        "network": "eip155:8453",
+        "payTo": "0x9b8a27e03ceba490953cda8ab1291c0e13baf72f",
+        "resource": "https://shipgate402.fly.dev/v1/ship-check"
+      },
+      {
         "amount": "1000",
         "description": "Cheapest alive-check on this wall: GET or POST /v1/ping for $0.001 USDC on Base and receive {status:'alive', service, price_usdc, latency_ms, catalog_url}. Built for crawlers, uptime watchers, and mac",
-        "l30DaysTotalCalls": null,
-        "l30DaysUniquePayers": null,
-        "lastCalledAt": "2026-12-29T15:03:36.073Z",
+        "l30DaysTotalCalls": 1,
+        "l30DaysUniquePayers": 1,
+        "lastCalledAt": "2026-12-29T15:03:35.94Z",
         "network": "eip155:8453",
         "payTo": "0x9b8a27e03ceba490953cda8ab1291c0e13baf72f",
         "resource": "https://shipgate402.fly.dev/v1/ping"
@@ -132,11 +132,31 @@
         "network": "eip155:8453",
         "payTo": "0x9b8a27e03ceba490953cda8ab1291c0e13baf72f",
         "resource": "https://serverless-worker-red.vercel.app/api/address-check"
+      },
+      {
+        "amount": "5000",
+        "description": "Look up US federal and state consumer-protection law citations on a topic. Returns FCRA / FDCPA / TILA / state UDAP statutes with formal citations, plain-English summaries, key provisions, reporting t",
+        "l30DaysTotalCalls": 17,
+        "l30DaysUniquePayers": 3,
+        "lastCalledAt": "2026-12-29T16:09:17.157Z",
+        "network": "eip155:8453",
+        "payTo": "0x9b8a27e03ceba490953cda8ab1291c0e13baf72f",
+        "resource": "https://royal-ruby-x402.fly.dev/api/law-lookup"
+      },
+      {
+        "amount": "5000",
+        "description": "Analyze contract text for risky, one-sided, or unusual clauses. POST {text, focus?}, receive risk score, flagged clauses with severity/explanation/suggested edits as JSON. $0.005 per call, Base USDC x",
+        "l30DaysTotalCalls": 1,
+        "l30DaysUniquePayers": 1,
+        "lastCalledAt": "2026-12-29T16:14:23.475Z",
+        "network": "eip155:8453",
+        "payTo": "0x9b8a27e03ceba490953cda8ab1291c0e13baf72f",
+        "resource": "https://contract-eye-x402.fly.dev/api/analyze-contract"
       }
     ]
   },
-  "last_check_at": "2026-12-29T15:39:11Z",
-  "last_validate_at": "2026-12-29T15:39:01Z",
+  "last_check_at": "2026-12-30T05:32:15Z",
+  "last_validate_at": "2026-12-30T05:17:02Z",
   "routes": {
     "https://shipgate402.fly.dev/v1/ping": {
       "body": null,
@@ -144,7 +164,7 @@
       "last_paid_at": "2026-12-29T15:03:35Z",
       "last_paid_status": 200,
       "last_tx": "0x44dccbf068ed89915187d0187cf7a765d2c86ae487d7d3647ed2944fb98b7a75",
-      "last_validated_at": "2026-12-29T15:39:01Z",
+      "last_validated_at": "2026-12-30T05:17:01Z",
       "method": "GET",
       "name": "shipgate_ping",
       "url": "https://shipgate402.fly.dev/v1/ping",
@@ -345,7 +365,7 @@
       "last_paid_at": "2026-12-29T15:03:37Z",
       "last_paid_status": 200,
       "last_tx": "0x9da82969b767798f13f2f9454833e47580562c430cc65270080b178c8bdaa0e5",
-      "last_validated_at": "2026-12-29T15:39:01Z",
+      "last_validated_at": "2026-12-30T05:17:02Z",
       "method": "POST",
       "name": "shipgate_ship_check",
       "url": "https://shipgate402.fly.dev/v1/ship-check",
@@ -548,7 +568,7 @@
       "last_paid_at": "2026-12-29T15:03:38Z",
       "last_paid_status": 200,
       "last_tx": "0x64a503f1a85eb672839c7f43872719a309f70b5504b9db67837b5e64a7b7c738",
-      "last_validated_at": "2026-12-29T15:39:01Z",
+      "last_validated_at": "2026-12-30T05:17:02Z",
       "method": "POST",
       "name": "shipgate_ship_check_batch",
       "url": "https://shipgate402.fly.dev/v1/ship-check/batch",
