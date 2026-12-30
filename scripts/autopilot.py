@@ -70,6 +70,31 @@ BASELINE_INTERNAL_USDC = float(os.environ.get("BASELINE_INTERNAL_USDC", "0.05"))
 NOISE_EMAIL = ("example.com", "acme.io", "john.doe", "johndoe", "noreply", "no-reply", "sentry.io", "wixpress",
                 "cloudflare.com", "googlemail.com.invalid", "your@email", ".png", ".jpg", ".svg")
 
+# Emails scraped from marketing copy / docs, not the endpoint owner: a bare
+# placeholder local part or a big-vendor domain that has nothing to do with the
+# endpoint being probed. Sending to these bounces and harms sender reputation.
+PLACEHOLDER_EMAIL_DOMAINS = ("x.com", "twitter.com", "apple.com", "google.com", "microsoft.com", "amazon.com",
+                               "facebook.com", "github.com", "w3.org", "schema.org", "localhost")
+
+
+def is_valid_contact_email(email, origin=""):
+    """True when email looks like a real contact for the endpoint at origin."""
+    e = (email or "").strip().lower()
+    if e.count("@") != 1:
+        return False
+    local, _, dom = e.partition("@")
+    if len(local) < 2 or local.isdigit() or "." not in dom or len(dom.rsplit(".", 1)[-1]) < 2:
+        return False
+    if any(n in e for n in NOISE_EMAIL):
+        return False
+    ohost = origin.split("//")[-1].split("/")[0].lower()
+    ohost = re.sub(r"^www\.", "", ohost)
+    for pd in PLACEHOLDER_EMAIL_DOMAINS:
+        if dom == pd or dom.endswith("." + pd):
+            if not (ohost == pd or ohost.endswith("." + pd)):
+                return False
+    return True
+
 
 def now():
     return datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
@@ -665,7 +690,7 @@ def find_contact_emails(origin):
                 emails.add(m.lower())
             if len(emails) >= 3:
                 break
-    good = sorted(e for e in emails if not any(n in e for n in NOISE_EMAIL))
+    good = sorted(e for e in emails if is_valid_contact_email(e, origin))
     return good[:3]
 
 
@@ -832,7 +857,7 @@ def cmd_outreach(args):
         dom = re.sub(r"^www\.", "", dom)
         if dom in out["sent"] or dom in out["opt_outs"]:
             continue
-        emails = [e for e in (c.get("emails") or []) if not any(n in e for n in NOISE_EMAIL)]
+        emails = [e for e in (c.get("emails") or []) if is_valid_contact_email(e, origin)]
         row = rows_by_url.get(c.get("url"))
         if not emails or not row or row.get("grade") not in ("C", "F"):
             continue
