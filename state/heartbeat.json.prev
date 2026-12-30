@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-30T20:11:37Z",
-  "block": 77355619,
+  "generated_at": "2026-12-30T20:36:28Z",
+  "block": 77363084,
   "ok": false,
   "critical_down": [
     "shipgate_revenue"
@@ -16,7 +16,7 @@
       "status": 200,
       "expected": 200,
       "ok": true,
-      "ms": 90,
+      "ms": 148,
       "critical": true,
       "note": null
     },
@@ -26,7 +26,7 @@
       "status": 402,
       "expected": 402,
       "ok": true,
-      "ms": 50,
+      "ms": 78,
       "critical": true,
       "note": null
     },
@@ -36,7 +36,7 @@
       "status": 404,
       "expected": 200,
       "ok": false,
-      "ms": 48,
+      "ms": 71,
       "critical": true,
       "note": "expected 200, got 404"
     },
@@ -46,7 +46,7 @@
       "status": 402,
       "expected": 200,
       "ok": false,
-      "ms": 21,
+      "ms": 131,
       "critical": false,
       "note": "x-vercel-error=DEPLOYMENT_DISABLED (Vercel team billing overdue - owner must pay Vercel; agent cannot); expected 200, got 402"
     },
@@ -56,7 +56,7 @@
       "status": 402,
       "expected": 200,
       "ok": false,
-      "ms": 19,
+      "ms": 100,
       "critical": false,
       "note": "x-vercel-error=DEPLOYMENT_DISABLED (Vercel team billing overdue - owner must pay Vercel; agent cannot); expected 200, got 402"
     },
@@ -66,7 +66,7 @@
       "status": 200,
       "expected": 200,
       "ok": true,
-      "ms": 73,
+      "ms": 389,
       "critical": false,
       "note": null
     },
@@ -76,7 +76,7 @@
       "status": 200,
       "expected": 200,
       "ok": true,
-      "ms": 98,
+      "ms": 181,
       "critical": false,
       "note": null
     }
@@ -120,13 +120,13 @@
     "canonical": {
       "address": "0x9b8a27e03ceba490953cda8ab1291c0e13baf72f",
       "label": "RAEN treasury (canonical payTo)",
-      "usdc_base": 19.157104,
+      "usdc_base": 19.172104,
       "eth_base": 1e-06
     },
     "agentcash": {
       "address": "0xfbc0eb7811d477e55261d956df39f0046e192240",
       "label": "AgentCash (RAEN machine payer)",
-      "usdc_base": 10.737259,
+      "usdc_base": 10.722259,
       "eth_base": 0.001695,
       "usdc_ethereum": 5.0
     },
