@@ -837,11 +837,7 @@ Fix is usually small, then it re-grades automatically on the next run. You can c
 
 If you fix it and want a re-probe right away, just reply with the URL.
 
-Need it fixed for you? RAEN runs paid, agent-run audits in USDC on Base:
-- Deep Audit - $49: full 402/payment-surface audit of one endpoint, Markdown + JSON report, re-probe after the fix.
-- Fix & Verify - $149: Deep Audit + concrete fix guidance (patch), one re-probe round, Bazaar listing re-check, signed verification report.
-- Monitoring - $19/endpoint/month: weekly re-probe, email alert on regression, signed status JSON + badge.
-Details: {base_url}/services.html (machine-readable: {base_url}/services.json)
+Need it fixed for you? The usual option is Fix & Verify - 149 USDC: full audit of this endpoint, concrete fix guidance (patch or diff), one re-probe round and a signed verification report (Markdown + JSON). Order and pay in USDC on Base: {base_url}/order.html (machines: POST {base_url}/orders). Other tiers: Deep Audit - $49 (full 402/payment-surface audit, Markdown + JSON report, re-probe after the fix) · Monitoring - $19/endpoint/month (weekly re-probe, email alert on regression, signed status JSON + badge). Details: {base_url}/services.html (machine-readable: {base_url}/services.json)
 
 If you'd rather not hear from us, reply STOP and we won't contact this domain again.
 
