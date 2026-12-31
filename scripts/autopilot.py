@@ -82,6 +82,16 @@ PLACEHOLDER_EMAIL_DOMAINS = ("x.com", "twitter.com", "apple.com", "google.com", 
 RESERVED_EMAIL_DOMAINS = ("example.com", "example.net", "example.org", "example.edu")
 RESERVED_EMAIL_TLDS = ("example", "test", "invalid", "localhost")
 
+# Common typos of free mail domains and obvious placeholder local parts. These are
+# scraped from page copy, never the endpoint owner; mail to them bounces or lands
+# with a stranger and burns sender reputation (same reason as the reserved names).
+TYPO_EMAIL_DOMAINS = ("gmial.com", "gmai.com", "gamil.com", "gmal.com", "gmaiil.com", "gmail.co",
+                        "hotmial.com", "hotmai.com", "hotmial.co", "outlok.com", "outloo.com",
+                        "yaho.com", "yahooo.com", "yahho.com")
+PLACEHOLDER_EMAIL_LOCALS = ("jane.doe", "john.doe", "johndoe", "john.smith", "jane.smith",
+                              "firstname.lastname", "your.name", "your.email", "youremail",
+                              "yourname", "email", "name", "user", "abc", "test")
+
 
 def is_reserved_placeholder_domain(dom):
     """RFC 2606/6761 reserved names or the example.<tld> placeholder convention."""
@@ -104,6 +114,8 @@ def is_valid_contact_email(email, origin=""):
     if any(n in e for n in NOISE_EMAIL):
         return False
     if is_reserved_placeholder_domain(dom):
+        return False
+    if dom in TYPO_EMAIL_DOMAINS or local in PLACEHOLDER_EMAIL_LOCALS:
         return False
     ohost = origin.split("//")[-1].split("/")[0].lower()
     ohost = re.sub(r"^www\.", "", ohost)

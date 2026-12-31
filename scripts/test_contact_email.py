@@ -32,6 +32,14 @@ class TestContactEmail(unittest.TestCase):
         self.assertTrue(is_valid_contact_email("hi@myexample.com", "https://myexample.com"))
         self.assertTrue(is_valid_contact_email("hi@examplelabs.io", "https://examplelabs.io"))
 
+    def test_rejects_typo_domains_and_placeholder_locals(self):
+        self.assertFalse(is_valid_contact_email("founder@gmial.com", "https://iceagegamer.com"))
+        self.assertFalse(is_valid_contact_email("jane.doe@gmail.com", "https://x402.ochinimus.app"))
+        self.assertFalse(is_valid_contact_email("abc@x402.bankr.bot", "https://x402.agentutility.ai"))
+        self.assertFalse(is_valid_contact_email("test@gmail.com", "https://some-x402.dev"))
+        self.assertTrue(is_valid_contact_email("support@amnt.io", "https://amnt.io"))
+        self.assertTrue(is_valid_contact_email("dshah@hubspot.com", "https://api.getanyapi.com"))
+
     def test_vendor_domain_allowed_for_its_own_origin(self):
         self.assertTrue(is_valid_contact_email("secevent@apple.com", "https://www.apple.com"))
 
