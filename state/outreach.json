@@ -139,6 +139,76 @@
       "at": "2026-12-30T05:50:15Z",
       "grade": "C",
       "subject": "Your x402 endpoint sheet-sql.apikeg.com graded C (PRICE_DRIFT)"
+    },
+    "x402-agent-tools.nerolabs.workers.dev": {
+      "url": "https://x402-agent-tools.nerolabs.workers.dev/tenders/eu",
+      "email": "ana@silva.co.uk",
+      "at": "2026-12-31T00:49:43Z",
+      "grade": "C",
+      "subject": "Your x402 endpoint x402-agent-tools.nerolabs.workers.dev graded C (PRICE_DRIFT)"
+    },
+    "x402-bazaar-rank.x402-bazaar-rank-worker.workers.dev": {
+      "url": "https://x402-bazaar-rank.x402-bazaar-rank-worker.workers.dev/bank/us",
+      "email": "chebotarev.mike@gmail.com",
+      "at": "2026-12-31T00:49:47Z",
+      "grade": "C",
+      "subject": "Your x402 endpoint x402-bazaar-rank.x402-bazaar-rank-worker.workers.dev graded C (PRICE_DRIFT)"
+    },
+    "x402.aispace.bot": {
+      "url": "https://x402.aispace.bot/api/v1/image/multi-edit/nano-banana-pro-edit",
+      "email": "aispace.dev@proton.me",
+      "at": "2026-12-31T00:49:51Z",
+      "grade": "C",
+      "subject": "Your x402 endpoint x402.aispace.bot graded C (PRICE_DRIFT)"
+    },
+    "x402.baseguard402.xyz": {
+      "url": "https://x402.baseguard402.xyz/api/v1/domain-intel",
+      "email": "chefmaschine@live.de",
+      "at": "2026-12-31T00:49:55Z",
+      "grade": "C",
+      "subject": "Your x402 endpoint x402.baseguard402.xyz graded C (PRICE_DRIFT)"
+    },
+    "x402.opendata.best": {
+      "url": "https://x402.opendata.best/s/tickpick-com/v1/search",
+      "email": "ops@opendata.best",
+      "at": "2026-12-31T00:50:00Z",
+      "grade": "C",
+      "subject": "Your x402 endpoint x402.opendata.best graded C (PRICE_DRIFT)"
+    },
+    "x402.telnyx.com": {
+      "url": "https://x402.telnyx.com/v1/chat/completions/_t/glm-5.3",
+      "email": "ai.fde.squad@telnyx.com",
+      "at": "2026-12-31T00:50:04Z",
+      "grade": "C",
+      "subject": "Your x402 endpoint x402.telnyx.com graded C (PRICE_DRIFT)"
+    },
+    "agentapimarket.com": {
+      "url": "https://agentapimarket.com/api/v1/web-content-extraction",
+      "email": "s99815353@gmail.com",
+      "at": "2026-12-31T00:50:08Z",
+      "grade": "F",
+      "subject": "Your x402 endpoint agentapimarket.com graded F (DEAD)"
+    },
+    "agentconcierge.biz": {
+      "url": "https://agentconcierge.biz/api/agent/v1/notes/manners-c-korea-thanks-closing-records/content",
+      "email": "contact@agentconcierge.biz",
+      "at": "2026-12-31T00:50:12Z",
+      "grade": "F",
+      "subject": "Your x402 endpoint agentconcierge.biz graded F (DEAD)"
+    },
+    "agents.nulucre.com": {
+      "url": "https://agents.nulucre.com/v2/reputation/:wallet",
+      "email": "contact@nulucre.com",
+      "at": "2026-12-31T00:50:16Z",
+      "grade": "F",
+      "subject": "Your x402 endpoint agents.nulucre.com graded F (DEAD)"
+    },
+    "agentscolombia.io": {
+      "url": "https://agentscolombia.io/agentes/cielo/departamento",
+      "email": "contacto@agentscolombia.io",
+      "at": "2026-12-31T00:50:20Z",
+      "grade": "F",
+      "subject": "Your x402 endpoint agentscolombia.io graded F (DEAD)"
     }
   },
   "opt_outs": [
@@ -146,11 +216,11 @@
     "gmail.com"
   ],
   "last_run": {
-    "at": "2026-12-30T05:49:37Z",
-    "planned": 47,
+    "at": "2026-12-31T00:49:40Z",
+    "planned": 36,
     "sent": 10,
     "dry_run": false,
     "cap": 10,
-    "total_sent": 20
+    "total_sent": 30
   }
 }
