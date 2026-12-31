@@ -1,10 +1,8 @@
 {
-  "generated_at": "2026-12-31T00:45:28Z",
-  "block": 77437779,
-  "ok": false,
-  "critical_down": [
-    "shipgate_revenue"
-  ],
+  "generated_at": "2026-12-31T01:12:03Z",
+  "block": 77445754,
+  "ok": true,
+  "critical_down": [],
   "noncritical_down": [
     "worker_health",
     "worker_offers"
@@ -16,7 +14,7 @@
       "status": 200,
       "expected": 200,
       "ok": true,
-      "ms": 287,
+      "ms": 149,
       "critical": true,
       "note": null
     },
@@ -26,19 +24,19 @@
       "status": 402,
       "expected": 402,
       "ok": true,
-      "ms": 175,
+      "ms": 73,
       "critical": true,
       "note": null
     },
     {
       "name": "shipgate_revenue",
       "url": "https://shipgate402.fly.dev/revenue.json",
-      "status": 404,
+      "status": 200,
       "expected": 200,
-      "ok": false,
-      "ms": 141,
+      "ok": true,
+      "ms": 129,
       "critical": true,
-      "note": "expected 200, got 404"
+      "note": null
     },
     {
       "name": "worker_health",
@@ -46,7 +44,7 @@
       "status": 402,
       "expected": 200,
       "ok": false,
-      "ms": 100,
+      "ms": 39,
       "critical": false,
       "note": "x-vercel-error=DEPLOYMENT_DISABLED (Vercel team billing overdue - owner must pay Vercel; agent cannot); expected 200, got 402"
     },
@@ -56,7 +54,7 @@
       "status": 402,
       "expected": 200,
       "ok": false,
-      "ms": 90,
+      "ms": 25,
       "critical": false,
       "note": "x-vercel-error=DEPLOYMENT_DISABLED (Vercel team billing overdue - owner must pay Vercel; agent cannot); expected 200, got 402"
     },
@@ -66,7 +64,7 @@
       "status": 200,
       "expected": 200,
       "ok": true,
-      "ms": 170,
+      "ms": 185,
       "critical": false,
       "note": null
     },
@@ -76,7 +74,7 @@
       "status": 200,
       "expected": 200,
       "ok": true,
-      "ms": 151,
+      "ms": 144,
       "critical": false,
       "note": null
     }
