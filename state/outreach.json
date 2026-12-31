@@ -216,9 +216,9 @@
     "gmail.com"
   ],
   "last_run": {
-    "at": "2026-12-31T00:49:40Z",
-    "planned": 36,
-    "sent": 10,
+    "at": "2026-12-31T05:49:33Z",
+    "planned": 32,
+    "sent": 0,
     "dry_run": false,
     "cap": 10,
     "total_sent": 30
