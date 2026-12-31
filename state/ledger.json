@@ -1,6 +1,6 @@
 {
   "started_at": "2026-12-29T04:34:59Z",
-  "last_block": 77323781,
+  "last_block": 77435698,
   "baseline_external_usdc": 0.442104,
   "baseline_internal_usdc": 0.05,
   "inbound": [
@@ -143,6 +143,66 @@
       "usdc": 0.005,
       "internal": true,
       "explorer": "https://basescan.org/tx/0xfa2e22985be60c01fda079cc87b742ad3509933285d6f8f71614f730551c8073"
+    },
+    {
+      "at": "2026-12-31T00:38:35Z",
+      "block": 77360870,
+      "tx": "0x7fe408fbb1fa9e50d17e4d976ec5fc7bc2c474f6cd67bd0a5461be61387b4d98",
+      "from": "0xfbc0eb7811d477e55261d956df39f0046e192240",
+      "to": "0x9b8a27e03ceba490953cda8ab1291c0e13baf72f",
+      "usdc": 0.01,
+      "internal": true,
+      "explorer": "https://basescan.org/tx/0x7fe408fbb1fa9e50d17e4d976ec5fc7bc2c474f6cd67bd0a5461be61387b4d98"
+    },
+    {
+      "at": "2026-12-31T00:38:35Z",
+      "block": 77363063,
+      "tx": "0xa05ba4a1d4dbfce4b0e6ca493ffb2fb5a386db431fab8705732512c4829ae37a",
+      "from": "0xfbc0eb7811d477e55261d956df39f0046e192240",
+      "to": "0x9b8a27e03ceba490953cda8ab1291c0e13baf72f",
+      "usdc": 0.005,
+      "internal": true,
+      "explorer": "https://basescan.org/tx/0xa05ba4a1d4dbfce4b0e6ca493ffb2fb5a386db431fab8705732512c4829ae37a"
+    },
+    {
+      "at": "2026-12-31T00:38:35Z",
+      "block": 77363319,
+      "tx": "0xcc6027e07b2514d02180f402d4ae04ff5f848ab08a5da8cb6613ce44537153a8",
+      "from": "0xfbc0eb7811d477e55261d956df39f0046e192240",
+      "to": "0x9b8a27e03ceba490953cda8ab1291c0e13baf72f",
+      "usdc": 0.005,
+      "internal": true,
+      "explorer": "https://basescan.org/tx/0xcc6027e07b2514d02180f402d4ae04ff5f848ab08a5da8cb6613ce44537153a8"
+    },
+    {
+      "at": "2026-12-31T00:38:35Z",
+      "block": 77393161,
+      "tx": "0xdde7510ff2d65cc9b49cf3f308874ea983c108d9d446aa88202c65fe9ffe18ba",
+      "from": "0xfbc0eb7811d477e55261d956df39f0046e192240",
+      "to": "0x9b8a27e03ceba490953cda8ab1291c0e13baf72f",
+      "usdc": 0.005,
+      "internal": true,
+      "explorer": "https://basescan.org/tx/0xdde7510ff2d65cc9b49cf3f308874ea983c108d9d446aa88202c65fe9ffe18ba"
+    },
+    {
+      "at": "2026-12-31T00:38:35Z",
+      "block": 77395709,
+      "tx": "0x75229ce3673b287e3eae5b675e91afe6d5a7e8bf22aa6f915e953d6a3c00de54",
+      "from": "0xfbc0eb7811d477e55261d956df39f0046e192240",
+      "to": "0x9b8a27e03ceba490953cda8ab1291c0e13baf72f",
+      "usdc": 0.005,
+      "internal": true,
+      "explorer": "https://basescan.org/tx/0x75229ce3673b287e3eae5b675e91afe6d5a7e8bf22aa6f915e953d6a3c00de54"
+    },
+    {
+      "at": "2026-12-31T00:38:35Z",
+      "block": 77400214,
+      "tx": "0xe7411229fd5a9247d02669ff87cc32cb9c9e600886591e0da0ebfab4c32e61c2",
+      "from": "0xfbc0eb7811d477e55261d956df39f0046e192240",
+      "to": "0x9b8a27e03ceba490953cda8ab1291c0e13baf72f",
+      "usdc": 0.005,
+      "internal": true,
+      "explorer": "https://basescan.org/tx/0xe7411229fd5a9247d02669ff87cc32cb9c9e600886591e0da0ebfab4c32e61c2"
     }
   ],
   "snapshots": [
@@ -424,13 +484,44 @@
           "eth_base": 0.002492
         }
       }
+    },
+    {
+      "at": "2026-12-31T00:38:35Z",
+      "block": 77435698,
+      "balances": {
+        "canonical": {
+          "address": "0x9b8a27e03ceba490953cda8ab1291c0e13baf72f",
+          "label": "RAEN treasury (canonical payTo)",
+          "usdc_base": 19.192104,
+          "eth_base": 1e-06
+        },
+        "agentcash": {
+          "address": "0xfbc0eb7811d477e55261d956df39f0046e192240",
+          "label": "AgentCash (RAEN machine payer)",
+          "usdc_base": 10.702259,
+          "eth_base": 0.001695,
+          "usdc_ethereum": 5.0
+        },
+        "retired": {
+          "address": "0x7861db4efc14a1ed5dd8c96c528a3796560f1393",
+          "label": "RAEN legacy treasury (retired)",
+          "usdc_base": 16.628295,
+          "eth_base": 1e-06
+        },
+        "twin": {
+          "address": "0x9b8a2786a3df7a7837ccfc4e792e9eb90a36f72f",
+          "label": "RAEN twin wallet (no signer)",
+          "usdc_base": 26.696473,
+          "eth_base": 0.002492
+        }
+      }
     }
   ],
-  "updated_at": "2026-12-30T18:25:31Z",
+  "updated_at": "2026-12-31T00:38:35Z",
   "totals": {
     "external_usdc": 0.442104,
-    "internal_usdc": 0.101,
-    "new_inbound_count": 14,
+    "internal_usdc": 0.136,
+    "new_inbound_count": 20,
     "new_external_count": 0
   }
 }
