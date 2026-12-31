@@ -805,6 +805,126 @@ def build_outreach(row, base_url):
     return host, defects, adv, live
 
 
+# ---------------------------------------------------------- follow-up sequence
+#
+# One cold email per domain is not a sequence. Two follow-ups (day 3 and day 10
+# after the first send) are the standard minimum before a lead is written off,
+# and every touch is still capped by the same daily cap. Replies are detected
+# read-only via IMAP (FROM the contacted address), and a reply or STOP ends
+# the sequence immediately.
+
+FOLLOWUP_AFTER_DAYS = [int(x) for x in os.environ.get("OUTREACH_FOLLOWUP_DAYS", "3,10").split(",") if x.strip()]
+
+
+def parse_iso(ts):
+    if not ts:
+        return None
+    try:
+        return datetime.fromisoformat(str(ts).strip().replace("Z", "+00:00"))
+    except Exception:
+        return None
+
+
+def followup_plan(sent, followups, opt_outs, now_dt, after_days=None):
+    """Domains due for their next follow-up.
+
+    after_days[k-1] = days after the FIRST send at which follow-up stage k is
+    due (default [3, 10]). A domain is skipped when opted out or replied.
+    Returns a list of dicts sorted by first-send time (oldest first).
+    """
+    after_days = after_days or FOLLOWUP_AFTER_DAYS
+    due = []
+    for dom, rec in (sent or {}).items():
+        if dom in (opt_outs or []) or rec.get("replied_at"):
+            continue
+        first = parse_iso(rec.get("at"))
+        if first is None:
+            continue
+        fu = (followups or {}).get(dom) or {}
+        stage = int(fu.get("stage") or 0)
+        if stage >= len(after_days):
+            continue
+        if stage == 0:
+            anchor, wait = first, after_days[0]
+        else:
+            anchor = parse_iso(fu.get("last_at")) or first
+            wait = max(0, after_days[stage] - after_days[stage - 1])
+        elapsed_days = (now_dt - anchor).total_seconds() / 86400.0
+        if elapsed_days >= wait:
+            due.append({"dom": dom, "email": rec.get("email"), "url": rec.get("url"),
+                         "grade": rec.get("grade"), "subject": rec.get("subject"),
+                         "first_at": rec.get("at"), "stage": stage + 1})
+    due.sort(key=lambda x: str(x.get("first_at")))
+    return due
+
+
+def followup_body(rec, stage, base_url):
+    host = urllib.parse.urlsplit(rec.get("url") or "").netloc or str(rec.get("url") or "your endpoint")
+    grade = rec.get("grade") or "C"
+    subject = "Re: " + (rec.get("subject") or f"Your x402 endpoint {host} graded {grade}")
+    if stage <= 1:
+        body = f"""Hi,
+
+Following up on my note about {host} (x402 Correctness Index grade {grade}). I have not heard back, so this is a nudge, not a complaint.
+
+Two ways to close it:
+- Fix it yourself: the free index shows the exact defect and any URL can be checked: {base_url}/correctness-index.md . Reply with the URL after you deploy and we re-probe it.
+- Have it fixed and verified: Fix & Verify - 149 USDC (audit, concrete fix, one re-probe round, signed report). Order and pay in USDC on Base: {base_url}/order.html (machines: POST {base_url}/orders). Smaller option: Deep Audit - 49 USDC.
+
+If this is not your problem or not your address, reply and I will close it out. Reply STOP and we will not contact this domain again.
+
+RAEN - Royal Agentic Enterprises
+{base_url}
+"""
+    else:
+        body = f"""Hi,
+
+Last note from me about {host} (x402 Correctness Index grade {grade}).
+
+If you fix it, reply with the URL and we re-probe it for free. If you want it fixed and verified for you: {base_url}/order.html (Fix & Verify - 149 USDC; Deep Audit - 49 USDC; Monitoring - 19 USDC/endpoint/month). Machines: POST {base_url}/orders.
+
+Reply STOP and we will not contact this domain again.
+
+RAEN - Royal Agentic Enterprises
+{base_url}
+"""
+    return subject, body
+
+
+def check_replies(out):
+    """Mark domains that have replied (read-only IMAP FROM search on All Mail).
+
+    A reply ends the follow-up sequence. Never sends, never deletes.
+    """
+    pw = os.environ.get("GMAIL_APP_PASSWORD")
+    if not pw:
+        return out
+    sent = out.get("sent") or {}
+    pending = [(dom, rec) for dom, rec in sent.items() if rec.get("email") and not rec.get("replied_at")]
+    if not pending:
+        return out
+    try:
+        import imaplib
+        m = imaplib.IMAP4_SSL("imap.gmail.com", timeout=30)
+        m.login(GMAIL_USER, pw.strip().splitlines()[0])
+        m.select('"[Gmail]/All Mail"', readonly=True)
+        for dom, rec in pending:
+            first = parse_iso(rec.get("at"))
+            crit = f'FROM "{rec["email"]}"'
+            if first is not None:
+                crit += f' SINCE {first.strftime("%d-%b-%Y")}'
+            typ, data = m.search(None, crit)
+            ids = (data[0] or b"").split() if data else []
+            if ids:
+                rec["replied_at"] = now()
+                rec["replied_via"] = "imap-from"
+                log(f"REPLY detected for {dom} ({rec['email']}); follow-ups stopped")
+        m.logout()
+    except Exception as e:
+        log(f"imap reply check skipped: {type(e).__name__}: {str(e)[:120]}")
+    return out
+
+
 def outreach_body(row, base_url):
     host, defects, adv, live = build_outreach(row, base_url)
     problem = []
@@ -861,8 +981,12 @@ RAEN - Royal Agentic Enterprises
 
 def cmd_outreach(args):
     at = now()
+    now_dt = datetime.now(timezone.utc)
     path = STATE / "outreach.json"
     out = read_json(path) or {"sent": {}, "opt_outs": [], "last_run": None}
+    out.setdefault("sent", {})
+    out.setdefault("opt_outs", [])
+    out.setdefault("followups", {})
     st = read_json(STATE / "correctness.json") or {}
     cap = int(os.environ.get("OUTREACH_DAILY_CAP", "10"))
     dry = args.dry_run or os.environ.get("OUTREACH_ENABLED", "1") == "0"
@@ -872,7 +996,9 @@ def cmd_outreach(args):
     base_url = WORKER if wr["status"] == 200 else SHIPGATE
 
     out["opt_outs"] = check_optouts(out.get("opt_outs") or [])
-    sent_today = sum(1 for v in out["sent"].values() if str(v.get("at", ""))[:10] == at[:10])
+    out = check_replies(out)
+    sent_today = sum(1 for v in out["sent"].values() if str(v.get("at", ""))[:10] == at[:10]) \
+        + sum(1 for v in out["followups"].values() if str(v.get("last_at", ""))[:10] == at[:10])
     room = max(0, cap - sent_today)
 
     rows_by_url = {r["url"]: r for r in (st.get("rows") or [])}
@@ -889,9 +1015,35 @@ def cmd_outreach(args):
             continue
         plan.append((dom, emails[0], row))
     plan.sort(key=lambda x: (x[2].get("grade") != "C", x[0]))
-    log(f"outreach plan={len(plan)} sent_today={sent_today} cap={cap} room={room} base_url={base_url} dry_run={dry}")
+
+    fu_plan = followup_plan(out["sent"], out["followups"], out["opt_outs"], now_dt)
+    log(f"outreach plan={len(plan)} followup_plan={len(fu_plan)} sent_today={sent_today} cap={cap} room={room} base_url={base_url} dry_run={dry}")
 
     sent_now = 0
+    followups_now = 0
+
+    # Follow-ups first: the contact already heard from us (warmer than a new cold email).
+    for item in fu_plan:
+        if sent_now >= room:
+            break
+        dom, stage, email = item["dom"], item["stage"], item["email"]
+        if not email:
+            continue
+        subject, body = followup_body(out["sent"][dom], stage, base_url)
+        if dry:
+            log(f"DRY would follow up stage {stage} -> {email} ({dom}) {subject}")
+            continue
+        res = send_email(subject, body, to=email)
+        if res.get("sent"):
+            out["followups"][dom] = {"stage": stage, "last_at": now(), "email": email, "subject": subject}
+            sent_now += 1
+            followups_now += 1
+            log(f"SENT follow-up {stage} {email} ({dom})")
+        else:
+            log(f"FAIL follow-up {email} ({dom}): {res.get('reason')}")
+            break
+        time.sleep(3)
+
     for dom, email, row in plan:
         if sent_now >= room:
             break
@@ -910,10 +1062,11 @@ def cmd_outreach(args):
             break
         time.sleep(3)
 
-    out["last_run"] = {"at": at, "planned": len(plan), "sent": sent_now, "dry_run": dry, "cap": cap,
-                        "total_sent": len(out["sent"])}
+    out["last_run"] = {"at": at, "planned": len(plan), "followup_planned": len(fu_plan),
+                        "sent": sent_now, "followups_sent": followups_now, "dry_run": dry, "cap": cap,
+                        "total_sent": len(out["sent"]), "total_followups": len(out["followups"])}
     write_json(path, out)
-    log(f"outreach done: sent_now={sent_now} total_sent={len(out['sent'])}")
+    log(f"outreach done: sent_now={sent_now} followups_now={followups_now} total_sent={len(out['sent'])}")
     return 0
 
 

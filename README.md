@@ -15,7 +15,7 @@ laptop, no human clicks, and no local cron.
 | `heartbeat.yml` | every 30 min | Probes every live RAEN surface (shipgate402 health/ping/revenue, Vercel Tool Worker, GitHub Pages directory), searches the public x402 Bazaar for RAEN's resources, reads Base/Ethereum USDC balances. Writes `state/heartbeat.json`. Opens a GitHub issue (and auto-closes it on recovery) when a surface is down. Emails the owner on wallet balance changes >= 0.01 USDC. |
 | `ledger.yml` | every 6 h | Scans Base `USDC.Transfer` logs to the canonical treasury from the last block forward. External inbound -> GitHub issue + email to owner. Snapshots all wallets. Writes `state/ledger.json`. |
 | `correctness.yml` | daily 04:23 | Pulls the full x402 Bazaar (~55k resources), probes a rotating 300-endpoint slice, grades A/B/C/F (dead, malformed 402, price drift, payee mismatch, wrong network, non-USDC asset, unit suspect, slow), finds contact emails for non-clean endpoints. Writes `state/correctness.json`. |
-| `outreach.yml` | daily 05:47 | Emails owners of non-clean endpoints (max `OUTREACH_DAILY_CAP`/day, default 10; opt-out `STOP` honored; one email per domain ever). Points them at the free Correctness Index and the paid audit services. Writes `state/outreach.json`. |
+| `outreach.yml` | daily 05:47 | Emails owners of non-clean endpoints (max `OUTREACH_DAILY_CAP`/day, default 10; opt-out `STOP` honored; one first email per domain). The same daily run sends follow-up stage 1 after 3 days and stage 2 after 10 days (`OUTREACH_FOLLOWUP_DAYS`, default `3,10`) to domains that have not replied; a reply (read-only IMAP FROM search) or STOP ends the sequence. Every touch counts against the daily cap. Points at the free Correctness Index and the paid audit services. Writes `state/outreach.json`. |
 | `opensea.yml` | every 6 h | Read-only OpenSea watch: listings by RAEN's wallet (`0xfbc0eb7811d477e55261d956df39f0046e192240`) on Diamond Genesis, Ruby Wisdom, and the RAEN MCP Gateway identity; new offers -> GitHub issue. Writes `state/opensea.json`. |
 
 `python3 scripts/autopilot.py status` renders `state/status.md`.
@@ -50,7 +50,7 @@ Locally, `GITHUB_TOKEN` is not set so issue actions are skipped; state files are
 - `state/history.jsonl` - one compact line per heartbeat (last 2000).
 - `state/ledger.json` - inbound Base USDC transfers + wallet snapshots.
 - `state/correctness.json` - probed rows, grades, contacts, cursor.
-- `state/outreach.json` - sent emails (by domain), opt-outs.
+- `state/outreach.json` - sent emails (by domain), follow-ups sent per domain (stage 1/2), reply markers, opt-outs.
 - `state/opensea.json` - NFT listing/offer snapshot, seen offers.
 - `state/status.md` - human-readable summary of all state.
 
