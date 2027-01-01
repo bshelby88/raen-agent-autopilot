@@ -837,6 +837,10 @@ def followup_plan(sent, followups, opt_outs, now_dt, after_days=None):
     for dom, rec in (sent or {}).items():
         if dom in (opt_outs or []) or rec.get("replied_at"):
             continue
+        # Re-validate the stored address: placeholder contacts recorded before
+        # is_valid_contact_email existed must not get follow-ups either.
+        if not is_valid_contact_email(str(rec.get("email") or ""), str(rec.get("url") or "")):
+            continue
         first = parse_iso(rec.get("at"))
         if first is None:
             continue
