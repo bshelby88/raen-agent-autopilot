@@ -41,6 +41,20 @@ class TestFollowupPlan(unittest.TestCase):
         self.assertEqual(due[0]["stage"], 1)
         self.assertEqual(due[0]["email"], "a@old.example-owner.com")
 
+    def test_invalid_placeholder_email_is_skipped(self):
+        sent = {"placeholder.example-owner.com": {
+            "url": "https://placeholder.example-owner.com/api/x", "email": "ceo@apple.com",
+            "at": "2026-12-01T00:00:00Z", "grade": "C",
+            "subject": "Your x402 endpoint placeholder.example-owner.com graded C"}}
+        self.assertEqual(followup_plan(sent, {}, [], dt("2026-12-10T00:00:00Z")), [])
+
+    def test_reserved_domain_email_is_skipped(self):
+        sent = {"placeholder.example-owner.com": {
+            "url": "https://placeholder.example-owner.com/api/x", "email": "alan@example.org",
+            "at": "2026-12-01T00:00:00Z", "grade": "C",
+            "subject": "Your x402 endpoint placeholder.example-owner.com graded C"}}
+        self.assertEqual(followup_plan(sent, {}, [], dt("2026-12-10T00:00:00Z")), [])
+
     def test_replied_flag_in_sent_record_also_skips(self):
         sent = {"x.example-owner.com": dict(SENT["old.example-owner.com"], replied_at="2026-12-02T00:00:00Z")}
         self.assertEqual(followup_plan(sent, {}, [], dt("2026-12-10T00:00:00Z")), [])

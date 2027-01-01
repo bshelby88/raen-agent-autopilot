@@ -125,6 +125,33 @@ def is_valid_contact_email(email, origin=""):
                 return False
     return True
 
+def is_placeholder_contact_email(email, origin=""):
+    """True when a stored contact address must NOT be emailed (placeholder/invalid).
+
+    Unlike is_valid_contact_email (used for contact discovery, also rejecting
+    short locals), this only rejects addresses that can never be a real contact:
+    malformed values, noise strings, reserved/placeholder domains (example.org,
+    x.com, apple.com, ...) unless the endpoint itself is on that domain, and
+    placeholder locals.
+    """
+    e = (email or "").strip().lower()
+    if e.count("@") != 1:
+        return True
+    local, _, dom = e.partition("@")
+    if any(n in e for n in NOISE_EMAIL):
+        return True
+    if is_reserved_placeholder_domain(dom):
+        return True
+    if dom in TYPO_EMAIL_DOMAINS or local in PLACEHOLDER_EMAIL_LOCALS:
+        return True
+    ohost = origin.split("//")[-1].split("/")[0].lower()
+    ohost = re.sub(r"^www\.", "", ohost)
+    for pd in PLACEHOLDER_EMAIL_DOMAINS:
+        if dom == pd or dom.endswith("." + pd):
+            if not (ohost == pd or ohost.endswith("." + pd)):
+                return True
+    return False
+
 
 def now():
     return datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
@@ -836,6 +863,8 @@ def followup_plan(sent, followups, opt_outs, now_dt, after_days=None):
     due = []
     for dom, rec in (sent or {}).items():
         if dom in (opt_outs or []) or rec.get("replied_at"):
+            continue
+        if is_placeholder_contact_email(rec.get("email"), rec.get("url") or dom):
             continue
         first = parse_iso(rec.get("at"))
         if first is None:

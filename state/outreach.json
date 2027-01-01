@@ -91,7 +91,10 @@
       "email": "sales@apikeg.com",
       "at": "2026-12-30T05:49:47Z",
       "grade": "C",
-      "subject": "Your x402 endpoint barcode-pass.apikeg.com graded C (PRICE_DRIFT)"
+      "subject": "Your x402 endpoint barcode-pass.apikeg.com graded C (PRICE_DRIFT)",
+      "replied_at": "2026-12-30T20:44:37Z",
+      "replied_via": "juanterry-ledger",
+      "replied_from": "domenico@doco.llc"
     },
     "beggar-bot-demand.beggarbot.workers.dev": {
       "url": "https://beggar-bot-demand.beggarbot.workers.dev/v1/x402check",
@@ -140,7 +143,10 @@
       "email": "sales@apikeg.com",
       "at": "2026-12-30T05:50:15Z",
       "grade": "C",
-      "subject": "Your x402 endpoint sheet-sql.apikeg.com graded C (PRICE_DRIFT)"
+      "subject": "Your x402 endpoint sheet-sql.apikeg.com graded C (PRICE_DRIFT)",
+      "replied_at": "2026-12-30T20:44:28Z",
+      "replied_via": "juanterry-ledger",
+      "replied_from": "domenico@doco.llc"
     },
     "x402-agent-tools.nerolabs.workers.dev": {
       "url": "https://x402-agent-tools.nerolabs.workers.dev/tenders/eu",
@@ -215,7 +221,12 @@
   },
   "opt_outs": [
     "emails.hertz.com",
-    "gmail.com"
+    "gmail.com",
+    "agensi.opendata.best",
+    "api.vextorium.com",
+    "gethandora.com",
+    "radarbg.com",
+    "list-smith-production.up.railway.app"
   ],
   "last_run": {
     "at": "2026-12-31T19:28:50Z",
@@ -228,5 +239,54 @@
     "total_sent": 30,
     "total_followups": 0
   },
-  "followups": {}
+  "followups": {
+    "app.mihenkai.com": {
+      "stage": 1,
+      "last_at": "2026-12-31T14:39:13Z",
+      "email": "hello@mihenkai.com",
+      "subject": "Re: Your x402 endpoint app.mihenkai.com graded C (PRICE_DRIFT)",
+      "recorded_by": "juanterry-closer",
+      "note": "manual follow-up reply sent 2026-12-31T14:39Z"
+    },
+    "ledgerproofhq.io": {
+      "stage": 1,
+      "last_at": "2026-12-31T14:39:16Z",
+      "email": "hello@ledgerproofhq.io",
+      "subject": "Re: Your x402 endpoint ledgerproofhq.io graded C (PRICE_DRIFT)",
+      "recorded_by": "juanterry-closer",
+      "note": "manual follow-up reply sent 2026-12-31T14:39Z"
+    },
+    "aipaygen.com": {
+      "stage": 1,
+      "last_at": "2026-12-31T14:39:19Z",
+      "email": "hello@aipaygen.com",
+      "subject": "Re: Your x402 endpoint aipaygen.com graded C (PRICE_DRIFT)",
+      "recorded_by": "juanterry-closer",
+      "note": "manual follow-up reply sent 2026-12-31T14:39Z"
+    },
+    "agent.chiemgaufilms.com": {
+      "stage": 1,
+      "last_at": "2026-12-31T14:39:40Z",
+      "email": "info@chiemgaufilms.de",
+      "subject": "Re: Your x402 endpoint agent.chiemgaufilms.com graded C (PAYEE_MISMATCH)",
+      "recorded_by": "juanterry-closer",
+      "note": "manual follow-up reply sent 2026-12-31T14:39Z"
+    },
+    "ask.singitai.app": {
+      "stage": 1,
+      "last_at": "2026-12-31T14:39:43Z",
+      "email": "contact@singitai.app",
+      "subject": "Re: Your x402 endpoint ask.singitai.app graded C (PRICE_DRIFT)",
+      "recorded_by": "juanterry-closer",
+      "note": "manual follow-up reply sent 2026-12-31T14:39Z"
+    },
+    "gero.uz": {
+      "stage": 1,
+      "last_at": "2026-12-31T14:39:45Z",
+      "email": "kadyrbekovhamit@gmail.com",
+      "subject": "Re: Your x402 endpoint www.gero.uz graded C (PRICE_DRIFT)",
+      "recorded_by": "juanterry-closer",
+      "note": "manual follow-up reply sent 2026-12-31T14:39Z"
+    }
+  }
 }
