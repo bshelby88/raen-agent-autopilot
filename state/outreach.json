@@ -77,7 +77,11 @@
       "email": "gadgethumans@agentmail.to",
       "at": "2026-12-30T05:49:39Z",
       "grade": "C",
-      "subject": "Your x402 endpoint api.gadgethumans.com graded C (PRICE_DRIFT)"
+      "subject": "Your x402 endpoint api.gadgethumans.com graded C (PRICE_DRIFT)",
+      "replied_at": "2026-12-30T14:46:13Z",
+      "replied_via": "juanterry-ledger",
+      "replied_from": "gadgethumans@agentmail.to",
+      "replied_note": "lead wrote 2026-12-30T05:52:09Z; JuanTerry answered 2026-12-30T14:46:13Z"
     },
     "astrayaoracle.com": {
       "url": "https://astrayaoracle.com/api/x402/v1/dating/viral-compatibility-card",
@@ -92,9 +96,10 @@
       "at": "2026-12-30T05:49:47Z",
       "grade": "C",
       "subject": "Your x402 endpoint barcode-pass.apikeg.com graded C (PRICE_DRIFT)",
-      "replied_at": "2026-12-30T20:44:37Z",
+      "replied_at": "2026-12-30T21:46:39Z",
       "replied_via": "juanterry-ledger",
-      "replied_from": "domenico@doco.llc"
+      "replied_from": "domenico@doco.llc",
+      "replied_note": "Domenico wrote 2026-12-30T20:44:37Z; JuanTerry answered 2026-12-30T21:46:39Z"
     },
     "beggar-bot-demand.beggarbot.workers.dev": {
       "url": "https://beggar-bot-demand.beggarbot.workers.dev/v1/x402check",
@@ -144,9 +149,10 @@
       "at": "2026-12-30T05:50:15Z",
       "grade": "C",
       "subject": "Your x402 endpoint sheet-sql.apikeg.com graded C (PRICE_DRIFT)",
-      "replied_at": "2026-12-30T20:44:28Z",
+      "replied_at": "2026-12-30T21:31:22Z",
       "replied_via": "juanterry-ledger",
-      "replied_from": "domenico@doco.llc"
+      "replied_from": "domenico@doco.llc",
+      "replied_note": "Domenico wrote 2026-12-30T20:44:28Z; JuanTerry answered 2026-12-30T21:31:22Z"
     },
     "x402-agent-tools.nerolabs.workers.dev": {
       "url": "https://x402-agent-tools.nerolabs.workers.dev/tenders/eu",
@@ -160,7 +166,11 @@
       "email": "chebotarev.mike@gmail.com",
       "at": "2026-12-31T00:49:47Z",
       "grade": "C",
-      "subject": "Your x402 endpoint x402-bazaar-rank.x402-bazaar-rank-worker.workers.dev graded C (PRICE_DRIFT)"
+      "subject": "Your x402 endpoint x402-bazaar-rank.x402-bazaar-rank-worker.workers.dev graded C (PRICE_DRIFT)",
+      "replied_at": "2026-12-31T14:41:03Z",
+      "replied_via": "juanterry-ledger",
+      "replied_from": "chebotarev.mike@gmail.com",
+      "replied_note": "Mike Chebotarev wrote 2026-12-31T01:08Z; answered 2026-12-31T01:10:21Z and 2026-12-31T14:41:03Z"
     },
     "x402.aispace.bot": {
       "url": "https://x402.aispace.bot/api/v1/image/multi-edit/nano-banana-pro-edit",
@@ -229,10 +239,11 @@
   "opt_outs": [
     "emails.hertz.com",
     "gmail.com",
+    "gethandora.com",
+    "radarbg.com",
     "agensi.opendata.best",
     "api.vextorium.com",
-    "gethandora.com",
-    "radarbg.com"
+    "list-smith-production.up.railway.app"
   ],
   "last_run": {
     "at": "2027-01-01T05:49:36Z",
@@ -253,16 +264,18 @@
       "subject": "Re: Your x402 endpoint agensi.opendata.best graded C (PRICE_DRIFT)"
     },
     "agent.chiemgaufilms.com": {
-      "stage": 1,
+      "stage": 2,
       "last_at": "2027-01-01T05:49:43Z",
       "email": "info@chiemgaufilms.de",
-      "subject": "Re: Your x402 endpoint agent.chiemgaufilms.com graded C (PAYEE_MISMATCH)"
+      "subject": "Re: Your x402 endpoint agent.chiemgaufilms.com graded C (PAYEE_MISMATCH)",
+      "stopped_reason": "JuanTerry 2027-01-01: 3 touches in 3 days already (12-29 cold, 12-31 manual follow-up, 01-01 auto day-3). No further auto follow-up without a reply."
     },
     "aipaygen.com": {
-      "stage": 1,
+      "stage": 2,
       "last_at": "2027-01-01T05:49:47Z",
       "email": "hello@aipaygen.com",
-      "subject": "Re: Your x402 endpoint aipaygen.com graded C (PRICE_DRIFT)"
+      "subject": "Re: Your x402 endpoint aipaygen.com graded C (PRICE_DRIFT)",
+      "stopped_reason": "JuanTerry 2027-01-01: 3 touches in 3 days already (12-29 cold, 12-31 manual follow-up, 01-01 auto day-3). No further auto follow-up without a reply."
     },
     "api.vextorium.com": {
       "stage": 1,
@@ -271,28 +284,32 @@
       "subject": "Re: Your x402 endpoint api.vextorium.com graded C (PAYEE_MISMATCH)"
     },
     "app.mihenkai.com": {
-      "stage": 1,
+      "stage": 2,
       "last_at": "2027-01-01T05:49:54Z",
       "email": "hello@mihenkai.com",
-      "subject": "Re: Your x402 endpoint app.mihenkai.com graded C (PRICE_DRIFT)"
+      "subject": "Re: Your x402 endpoint app.mihenkai.com graded C (PRICE_DRIFT)",
+      "stopped_reason": "JuanTerry 2027-01-01: 3 touches in 3 days already (12-29 cold, 12-31 manual follow-up, 01-01 auto day-3). No further auto follow-up without a reply."
     },
     "ask.singitai.app": {
-      "stage": 1,
+      "stage": 2,
       "last_at": "2027-01-01T05:49:58Z",
       "email": "contact@singitai.app",
-      "subject": "Re: Your x402 endpoint ask.singitai.app graded C (PRICE_DRIFT)"
+      "subject": "Re: Your x402 endpoint ask.singitai.app graded C (PRICE_DRIFT)",
+      "stopped_reason": "JuanTerry 2027-01-01: 3 touches in 3 days already (12-29 cold, 12-31 manual follow-up, 01-01 auto day-3). No further auto follow-up without a reply."
     },
     "gero.uz": {
-      "stage": 1,
+      "stage": 2,
       "last_at": "2027-01-01T05:50:02Z",
       "email": "kadyrbekovhamit@gmail.com",
-      "subject": "Re: Your x402 endpoint www.gero.uz graded C (PRICE_DRIFT)"
+      "subject": "Re: Your x402 endpoint www.gero.uz graded C (PRICE_DRIFT)",
+      "stopped_reason": "JuanTerry 2027-01-01: 3 touches in 3 days already (12-29 cold, 12-31 manual follow-up, 01-01 auto day-3). No further auto follow-up without a reply."
     },
     "ledgerproofhq.io": {
-      "stage": 1,
+      "stage": 2,
       "last_at": "2027-01-01T05:50:05Z",
       "email": "hello@ledgerproofhq.io",
-      "subject": "Re: Your x402 endpoint ledgerproofhq.io graded C (PRICE_DRIFT)"
+      "subject": "Re: Your x402 endpoint ledgerproofhq.io graded C (PRICE_DRIFT)",
+      "stopped_reason": "JuanTerry 2027-01-01: 3 touches in 3 days already (12-29 cold, 12-31 manual follow-up, 01-01 auto day-3). No further auto follow-up without a reply."
     },
     "list-smith-production.up.railway.app": {
       "stage": 1,
