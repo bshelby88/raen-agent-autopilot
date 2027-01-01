@@ -91,7 +91,10 @@
       "email": "sales@apikeg.com",
       "at": "2026-12-30T05:49:47Z",
       "grade": "C",
-      "subject": "Your x402 endpoint barcode-pass.apikeg.com graded C (PRICE_DRIFT)"
+      "subject": "Your x402 endpoint barcode-pass.apikeg.com graded C (PRICE_DRIFT)",
+      "replied_at": "2026-12-30T20:44:37Z",
+      "replied_via": "juanterry-ledger",
+      "replied_from": "domenico@doco.llc"
     },
     "beggar-bot-demand.beggarbot.workers.dev": {
       "url": "https://beggar-bot-demand.beggarbot.workers.dev/v1/x402check",
@@ -140,7 +143,10 @@
       "email": "sales@apikeg.com",
       "at": "2026-12-30T05:50:15Z",
       "grade": "C",
-      "subject": "Your x402 endpoint sheet-sql.apikeg.com graded C (PRICE_DRIFT)"
+      "subject": "Your x402 endpoint sheet-sql.apikeg.com graded C (PRICE_DRIFT)",
+      "replied_at": "2026-12-30T20:44:28Z",
+      "replied_via": "juanterry-ledger",
+      "replied_from": "domenico@doco.llc"
     },
     "x402-agent-tools.nerolabs.workers.dev": {
       "url": "https://x402-agent-tools.nerolabs.workers.dev/tenders/eu",
@@ -222,7 +228,11 @@
   },
   "opt_outs": [
     "emails.hertz.com",
-    "gmail.com"
+    "gmail.com",
+    "agensi.opendata.best",
+    "api.vextorium.com",
+    "gethandora.com",
+    "radarbg.com"
   ],
   "last_run": {
     "at": "2027-01-01T05:49:36Z",
