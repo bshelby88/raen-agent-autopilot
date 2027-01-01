@@ -1,17 +1,17 @@
-# RAEN Autopilot status (2026-12-31T23:36:25Z)
+# RAEN Autopilot status (2027-01-01T00:31:02Z)
 
-- heartbeat: ok=True critical_down=[] noncritical_down=['worker_health', 'worker_offers'] block=77849031
-  - OK shipgate_health HTTP 200 (213ms) 
-  - OK shipgate_ping HTTP 402 (140ms) 
-  - OK shipgate_revenue HTTP 200 (140ms) 
-  - DOWN worker_health HTTP 402 (50ms) x-vercel-error=DEPLOYMENT_DISABLED (Vercel team billing overdue - owner must pay Vercel; agent cannot); expected 200, got 402
-  - DOWN worker_offers HTTP 402 (43ms) x-vercel-error=DEPLOYMENT_DISABLED (Vercel team billing overdue - owner must pay Vercel; agent cannot); expected 200, got 402
-  - OK directory HTTP 200 (151ms) 
-  - OK directory_agents HTTP 200 (117ms) 
+- heartbeat: ok=True critical_down=[] noncritical_down=['worker_health', 'worker_offers'] block=77865405
+  - OK shipgate_health HTTP 200 (281ms) 
+  - OK shipgate_ping HTTP 402 (217ms) 
+  - OK shipgate_revenue HTTP 200 (210ms) 
+  - DOWN worker_health HTTP 402 (156ms) x-vercel-error=DEPLOYMENT_DISABLED (Vercel team billing overdue - owner must pay Vercel; agent cannot); expected 200, got 402
+  - DOWN worker_offers HTTP 402 (163ms) x-vercel-error=DEPLOYMENT_DISABLED (Vercel team billing overdue - owner must pay Vercel; agent cannot); expected 200, got 402
+  - OK directory HTTP 200 (117ms) 
+  - OK directory_agents HTTP 200 (148ms) 
 - bazaar RAEN hits: 0
 - ledger totals: {'external_usdc': 0.447104, 'internal_usdc': 0.156, 'new_inbound_count': 25, 'new_external_count': 1} last_block=77755548
-  - canonical: 19.277104 USDC Base, 1e-06 ETH Base
-  - agentcash: 10.622259 USDC Base, 0.001695 ETH Base, 5.0 USDC Ethereum
+  - canonical: 19.358104 USDC Base, 1e-06 ETH Base
+  - agentcash: 10.542259 USDC Base, 0.001695 ETH Base, 5.0 USDC Ethereum
   - retired: 16.628295 USDC Base, 1e-06 ETH Base
   - twin: 26.696473 USDC Base, 0.002492 ETH Base
 - correctness: last run {'at': '2026-12-31T04:30:35Z', 'probed': 300, 'grades': {'A': 250, 'F': 28, 'C': 21, 'B': 1}, 'defects': {'DEAD': 28, 'PRICE_DRIFT': 11, 'PAYEE_MISMATCH': 10, 'SLOW': 1}, 'cursor_before': 670, 'cursor_after': 970, 'pool': 29879, 'new_contacts': 12}
