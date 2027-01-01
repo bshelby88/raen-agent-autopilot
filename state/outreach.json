@@ -211,6 +211,13 @@
       "at": "2026-12-31T00:50:20Z",
       "grade": "F",
       "subject": "Your x402 endpoint agentscolombia.io graded F (DEAD)"
+    },
+    "agent.goinsider.kr": {
+      "url": "https://agent.goinsider.kr/v1/disclosures/summarize",
+      "email": "help@goinsider.kr",
+      "at": "2027-01-01T05:50:13Z",
+      "grade": "C",
+      "subject": "Your x402 endpoint agent.goinsider.kr graded C (PAYEE_MISMATCH)"
     }
   },
   "opt_outs": [
@@ -218,15 +225,70 @@
     "gmail.com"
   ],
   "last_run": {
-    "at": "2026-12-31T19:28:50Z",
-    "planned": 32,
-    "followup_planned": 0,
-    "sent": 0,
-    "followups_sent": 0,
-    "dry_run": true,
+    "at": "2027-01-01T05:49:36Z",
+    "planned": 40,
+    "followup_planned": 9,
+    "sent": 10,
+    "followups_sent": 9,
+    "dry_run": false,
     "cap": 10,
-    "total_sent": 30,
-    "total_followups": 0
+    "total_sent": 31,
+    "total_followups": 9
   },
-  "followups": {}
+  "followups": {
+    "agensi.opendata.best": {
+      "stage": 1,
+      "last_at": "2027-01-01T05:49:40Z",
+      "email": "ceo@apple.com",
+      "subject": "Re: Your x402 endpoint agensi.opendata.best graded C (PRICE_DRIFT)"
+    },
+    "agent.chiemgaufilms.com": {
+      "stage": 1,
+      "last_at": "2027-01-01T05:49:43Z",
+      "email": "info@chiemgaufilms.de",
+      "subject": "Re: Your x402 endpoint agent.chiemgaufilms.com graded C (PAYEE_MISMATCH)"
+    },
+    "aipaygen.com": {
+      "stage": 1,
+      "last_at": "2027-01-01T05:49:47Z",
+      "email": "hello@aipaygen.com",
+      "subject": "Re: Your x402 endpoint aipaygen.com graded C (PRICE_DRIFT)"
+    },
+    "api.vextorium.com": {
+      "stage": 1,
+      "last_at": "2027-01-01T05:49:51Z",
+      "email": "a@x.com",
+      "subject": "Re: Your x402 endpoint api.vextorium.com graded C (PAYEE_MISMATCH)"
+    },
+    "app.mihenkai.com": {
+      "stage": 1,
+      "last_at": "2027-01-01T05:49:54Z",
+      "email": "hello@mihenkai.com",
+      "subject": "Re: Your x402 endpoint app.mihenkai.com graded C (PRICE_DRIFT)"
+    },
+    "ask.singitai.app": {
+      "stage": 1,
+      "last_at": "2027-01-01T05:49:58Z",
+      "email": "contact@singitai.app",
+      "subject": "Re: Your x402 endpoint ask.singitai.app graded C (PRICE_DRIFT)"
+    },
+    "gero.uz": {
+      "stage": 1,
+      "last_at": "2027-01-01T05:50:02Z",
+      "email": "kadyrbekovhamit@gmail.com",
+      "subject": "Re: Your x402 endpoint www.gero.uz graded C (PRICE_DRIFT)"
+    },
+    "ledgerproofhq.io": {
+      "stage": 1,
+      "last_at": "2027-01-01T05:50:05Z",
+      "email": "hello@ledgerproofhq.io",
+      "subject": "Re: Your x402 endpoint ledgerproofhq.io graded C (PRICE_DRIFT)"
+    },
+    "list-smith-production.up.railway.app": {
+      "stage": 1,
+      "last_at": "2027-01-01T05:50:09Z",
+      "email": "patrol@verdictrow.com",
+      "subject": "Re: Your x402 endpoint list-smith-production.up.railway.app graded C (PAYEE_MISMATCH)"
+    }
+  }
 }
