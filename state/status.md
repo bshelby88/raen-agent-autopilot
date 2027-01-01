@@ -1,17 +1,17 @@
-# RAEN Autopilot status (2027-01-01T10:52:41Z)
+# RAEN Autopilot status (2027-01-01T18:48:15Z)
 
-- heartbeat: ok=True critical_down=[] noncritical_down=['worker_health', 'worker_offers'] block=78051911
-  - OK shipgate_health HTTP 200 (223ms) 
-  - OK shipgate_ping HTTP 402 (67ms) 
-  - OK shipgate_revenue HTTP 200 (52ms) 
-  - DOWN worker_health HTTP 402 (100ms) x-vercel-error=DEPLOYMENT_DISABLED (Vercel team billing overdue - owner must pay Vercel; agent cannot); expected 200, got 402
-  - DOWN worker_offers HTTP 402 (98ms) x-vercel-error=DEPLOYMENT_DISABLED (Vercel team billing overdue - owner must pay Vercel; agent cannot); expected 200, got 402
-  - OK directory HTTP 200 (42ms) 
-  - OK directory_agents HTTP 200 (29ms) 
+- heartbeat: ok=True critical_down=[] noncritical_down=[] block=78194560
+  - OK shipgate_health HTTP 200 (250ms) 
+  - OK shipgate_ping HTTP 402 (202ms) 
+  - OK shipgate_revenue HTTP 200 (202ms) 
+  - OK worker_health HTTP 200 (181ms) 
+  - OK worker_offers HTTP 200 (177ms) 
+  - OK directory HTTP 200 (221ms) 
+  - OK directory_agents HTTP 200 (146ms) 
 - bazaar RAEN hits: 0
 - ledger totals: {'external_usdc': 0.466562, 'internal_usdc': 0.488, 'new_inbound_count': 71, 'new_external_count': 8} last_block=77973982
-  - canonical: 20.960562 USDC Base, 1e-06 ETH Base
-  - agentcash: 8.958259 USDC Base, 0.001695 ETH Base, 5.0 USDC Ethereum
+  - canonical: 21.438562 USDC Base, 1e-06 ETH Base
+  - agentcash: 8.482259 USDC Base, 0.001695 ETH Base, 5.0 USDC Ethereum
   - retired: 16.628295 USDC Base, 1e-06 ETH Base
   - twin: 26.696473 USDC Base, 0.002492 ETH Base
 - correctness: last run {'at': '2027-01-01T04:30:33Z', 'probed': 300, 'grades': {'A': 257, 'F': 23, 'C': 19, 'B': 1}, 'defects': {'DEAD': 23, 'PAYEE_MISMATCH': 7, 'UNIT_SUSPECT': 1, 'PRICE_DRIFT': 12}, 'cursor_before': 970, 'cursor_after': 1270, 'pool': 29873, 'new_contacts': 14}

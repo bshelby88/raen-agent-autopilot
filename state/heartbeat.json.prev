@@ -1,12 +1,9 @@
 {
-  "generated_at": "2027-01-01T10:52:35Z",
-  "block": 78051911,
+  "generated_at": "2027-01-01T18:48:02Z",
+  "block": 78194560,
   "ok": true,
   "critical_down": [],
-  "noncritical_down": [
-    "worker_health",
-    "worker_offers"
-  ],
+  "noncritical_down": [],
   "checks": [
     {
       "name": "shipgate_health",
@@ -14,7 +11,7 @@
       "status": 200,
       "expected": 200,
       "ok": true,
-      "ms": 223,
+      "ms": 250,
       "critical": true,
       "note": null
     },
@@ -24,7 +21,7 @@
       "status": 402,
       "expected": 402,
       "ok": true,
-      "ms": 67,
+      "ms": 202,
       "critical": true,
       "note": null
     },
@@ -34,29 +31,29 @@
       "status": 200,
       "expected": 200,
       "ok": true,
-      "ms": 52,
+      "ms": 202,
       "critical": true,
       "note": null
     },
     {
       "name": "worker_health",
       "url": "https://serverless-worker-red.vercel.app/api/health",
-      "status": 402,
+      "status": 200,
       "expected": 200,
-      "ok": false,
-      "ms": 100,
+      "ok": true,
+      "ms": 181,
       "critical": false,
-      "note": "x-vercel-error=DEPLOYMENT_DISABLED (Vercel team billing overdue - owner must pay Vercel; agent cannot); expected 200, got 402"
+      "note": null
     },
     {
       "name": "worker_offers",
       "url": "https://serverless-worker-red.vercel.app/api/offers.json",
-      "status": 402,
+      "status": 200,
       "expected": 200,
-      "ok": false,
-      "ms": 98,
+      "ok": true,
+      "ms": 177,
       "critical": false,
-      "note": "x-vercel-error=DEPLOYMENT_DISABLED (Vercel team billing overdue - owner must pay Vercel; agent cannot); expected 200, got 402"
+      "note": null
     },
     {
       "name": "directory",
@@ -64,7 +61,7 @@
       "status": 200,
       "expected": 200,
       "ok": true,
-      "ms": 42,
+      "ms": 221,
       "critical": false,
       "note": null
     },
@@ -74,7 +71,7 @@
       "status": 200,
       "expected": 200,
       "ok": true,
-      "ms": 29,
+      "ms": 146,
       "critical": false,
       "note": null
     }
@@ -118,13 +115,13 @@
     "canonical": {
       "address": "0x9b8a27e03ceba490953cda8ab1291c0e13baf72f",
       "label": "RAEN treasury (canonical payTo)",
-      "usdc_base": 20.960562,
+      "usdc_base": 21.438562,
       "eth_base": 1e-06
     },
     "agentcash": {
       "address": "0xfbc0eb7811d477e55261d956df39f0046e192240",
       "label": "AgentCash (RAEN machine payer)",
-      "usdc_base": 8.958259,
+      "usdc_base": 8.482259,
       "eth_base": 0.001695,
       "usdc_ethereum": 5.0
     },
