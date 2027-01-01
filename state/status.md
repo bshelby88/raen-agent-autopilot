@@ -1,13 +1,13 @@
-# RAEN Autopilot status (2027-01-01T01:39:28Z)
+# RAEN Autopilot status (2027-01-01T02:15:42Z)
 
-- heartbeat: ok=True critical_down=[] noncritical_down=['worker_health', 'worker_offers'] block=77885947
-  - OK shipgate_health HTTP 200 (222ms) 
-  - OK shipgate_ping HTTP 402 (163ms) 
-  - OK shipgate_revenue HTTP 200 (97ms) 
-  - DOWN worker_health HTTP 402 (123ms) x-vercel-error=DEPLOYMENT_DISABLED (Vercel team billing overdue - owner must pay Vercel; agent cannot); expected 200, got 402
-  - DOWN worker_offers HTTP 402 (78ms) x-vercel-error=DEPLOYMENT_DISABLED (Vercel team billing overdue - owner must pay Vercel; agent cannot); expected 200, got 402
-  - OK directory HTTP 200 (130ms) 
-  - OK directory_agents HTTP 200 (52ms) 
+- heartbeat: ok=True critical_down=[] noncritical_down=['worker_health', 'worker_offers'] block=77896821
+  - OK shipgate_health HTTP 200 (229ms) 
+  - OK shipgate_ping HTTP 402 (219ms) 
+  - OK shipgate_revenue HTTP 200 (168ms) 
+  - DOWN worker_health HTTP 402 (163ms) x-vercel-error=DEPLOYMENT_DISABLED (Vercel team billing overdue - owner must pay Vercel; agent cannot); expected 200, got 402
+  - DOWN worker_offers HTTP 402 (129ms) x-vercel-error=DEPLOYMENT_DISABLED (Vercel team billing overdue - owner must pay Vercel; agent cannot); expected 200, got 402
+  - OK directory HTTP 200 (179ms) 
+  - OK directory_agents HTTP 200 (125ms) 
 - bazaar RAEN hits: 0
 - ledger totals: {'external_usdc': 0.448104, 'internal_usdc': 0.326, 'new_inbound_count': 43, 'new_external_count': 2} last_block=77869277
   - canonical: 19.389104 USDC Base, 1e-06 ETH Base
