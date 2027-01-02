@@ -2,27 +2,27 @@
   "last_check": {
     "agentic_market": [
       {
-        "bytes": 3424,
+        "bytes": 3309,
         "found": true,
         "query": "shipgate",
         "status": 200
       },
       {
-        "bytes": 11678,
-        "found": true,
+        "bytes": 8112,
+        "found": false,
         "query": "RAEN",
         "status": 200
       },
       {
-        "bytes": 21298,
+        "bytes": 20600,
         "found": false,
         "query": "address check",
         "status": 200
       }
     ],
-    "catalog_hits": 0,
+    "catalog_hits": 2,
     "catalog_scanned": 10000,
-    "catalog_total": 58657,
+    "catalog_total": 59727,
     "payto_hits": 20,
     "payto_status": 200,
     "queries": [
@@ -44,21 +44,21 @@
         "error": null,
         "items": 16,
         "query": "validate x402 endpoint",
-        "raen_hits": 0,
-        "status": 200
-      },
-      {
-        "error": null,
-        "items": 18,
-        "query": "x402 liveness ping",
         "raen_hits": 1,
         "status": 200
       },
       {
         "error": null,
-        "items": 14,
+        "items": 17,
+        "query": "x402 liveness ping",
+        "raen_hits": 4,
+        "status": 200
+      },
+      {
+        "error": null,
+        "items": 9,
         "query": "RAEN",
-        "raen_hits": 14,
+        "raen_hits": 9,
         "status": 200
       }
     ],
@@ -66,32 +66,72 @@
       {
         "amount": "2000",
         "description": "Batch deploy-gate validation: one $0.002 call validates up to 25 x402 endpoints (the directory-embed tier \u2014 built for >=10; fewer are processed with a tier note, a payer is never stranded). POST { url",
-        "l30DaysTotalCalls": 6,
+        "l30DaysTotalCalls": 7,
         "l30DaysUniquePayers": 4,
-        "lastCalledAt": "2026-12-29T15:03:38.342Z",
+        "lastCalledAt": "2027-01-01T04:04:21.338Z",
         "network": "eip155:8453",
         "payTo": "0x9b8a27e03ceba490953cda8ab1291c0e13baf72f",
         "resource": "https://shipgate402.fly.dev/v1/ship-check/batch"
       },
       {
+        "amount": "1000",
+        "description": "Cheapest alive-check on this wall: GET or POST /v1/ping for $0.001 USDC on Base and receive {status:'alive', service, price_usdc, latency_ms, catalog_url}. Built for crawlers, uptime watchers, and mac",
+        "l30DaysTotalCalls": 5,
+        "l30DaysUniquePayers": 2,
+        "lastCalledAt": "2027-01-01T15:28:42.665Z",
+        "network": "eip155:8453",
+        "payTo": "0x9b8a27e03ceba490953cda8ab1291c0e13baf72f",
+        "resource": "https://shipgate402.fly.dev/v1/ping"
+      },
+      {
         "amount": "5000",
         "description": "Deploy-gate validation for one x402 endpoint. POST { url, expect?: {amountAtoms, payTo, network}, probe? } -> live 402 decode (S1), manifest lint (S2), payTo/price truth vs on-chain settlements (S3), ",
-        "l30DaysTotalCalls": 2,
+        "l30DaysTotalCalls": 3,
         "l30DaysUniquePayers": 1,
-        "lastCalledAt": "2026-12-29T15:03:37.256Z",
+        "lastCalledAt": "2027-01-01T04:04:09.351Z",
         "network": "eip155:8453",
         "payTo": "0x9b8a27e03ceba490953cda8ab1291c0e13baf72f",
         "resource": "https://shipgate402.fly.dev/v1/ship-check"
       },
       {
-        "amount": "1000",
-        "description": "Cheapest alive-check on this wall: GET or POST /v1/ping for $0.001 USDC on Base and receive {status:'alive', service, price_usdc, latency_ms, catalog_url}. Built for crawlers, uptime watchers, and mac",
+        "amount": "10000",
+        "description": "Scan any public x402 endpoint: probe its 402 response, list defects, and grade it A-F (accepts, payee/network/asset check, latency).",
         "l30DaysTotalCalls": 1,
         "l30DaysUniquePayers": 1,
-        "lastCalledAt": "2026-12-29T15:03:35.94Z",
+        "lastCalledAt": "2027-01-02T00:05:19.055Z",
         "network": "eip155:8453",
         "payTo": "0x9b8a27e03ceba490953cda8ab1291c0e13baf72f",
-        "resource": "https://shipgate402.fly.dev/v1/ping"
+        "resource": "https://raen-tool-worker.fly.dev/api/x402-scan"
+      },
+      {
+        "amount": "1000",
+        "description": "Cheapest alive-check in the x402 ecosystem: GET /api/ping for $0.001 USDC on Base and receive {status:'alive', block, latency_ms, catalog_url} \u2014 the current Base block number, response latency, and th",
+        "l30DaysTotalCalls": 2,
+        "l30DaysUniquePayers": 2,
+        "lastCalledAt": "2027-01-01T06:43:17.801Z",
+        "network": "eip155:8453",
+        "payTo": "0x9b8a27e03ceba490953cda8ab1291c0e13baf72f",
+        "resource": "https://royal-ruby-x402.fly.dev/api/ping"
+      },
+      {
+        "amount": "1000",
+        "description": "Check if the RAEN Tool Worker paid API is alive: current Base block height, round-trip latency, catalog URL.",
+        "l30DaysTotalCalls": 3,
+        "l30DaysUniquePayers": 1,
+        "lastCalledAt": "2027-01-02T00:04:57.849Z",
+        "network": "eip155:8453",
+        "payTo": "0x9b8a27e03ceba490953cda8ab1291c0e13baf72f",
+        "resource": "https://raen-tool-worker.fly.dev/api/ping"
+      },
+      {
+        "amount": "1000",
+        "description": "Cheapest alive-check on this wall: GET or POST /api/ping for $0.001 USDC on Base and receive {status:'alive', service, price_usdc, latency_ms, catalog_url}. Built for crawlers, uptime watchers, and ma",
+        "l30DaysTotalCalls": 1,
+        "l30DaysUniquePayers": 1,
+        "lastCalledAt": "2027-01-01T18:09:22.033Z",
+        "network": "eip155:8453",
+        "payTo": "0x9b8a27e03ceba490953cda8ab1291c0e13baf72f",
+        "resource": "https://contract-eye-x402.fly.dev/api/ping"
       },
       {
         "amount": "1000",
@@ -115,6 +155,16 @@
       },
       {
         "amount": "1000",
+        "description": "Use when an agent needs the current Base gas price before sending a transaction: Base gas price, EIP-1559 base fee and suggested priority fee (gas fee) in gwei, plus block height.",
+        "l30DaysTotalCalls": 4,
+        "l30DaysUniquePayers": 1,
+        "lastCalledAt": "2027-01-02T04:06:21.142Z",
+        "network": "eip155:8453",
+        "payTo": "0x9b8a27e03ceba490953cda8ab1291c0e13baf72f",
+        "resource": "https://raen-tool-worker.fly.dev/api/gas-price"
+      },
+      {
+        "amount": "1000",
         "description": "Verify a Base transaction receipt: success or reverted status, block, decoded USDC transfers, and whether it is an x402 settlement.",
         "l30DaysTotalCalls": 2,
         "l30DaysUniquePayers": 1,
@@ -134,139 +184,89 @@
         "resource": "https://serverless-worker-red.vercel.app/api/address-check"
       },
       {
-        "amount": "1000",
-        "description": "Check if the RAEN Tool Worker paid API is alive: current Base block height, round-trip latency, catalog URL.",
-        "l30DaysTotalCalls": null,
-        "l30DaysUniquePayers": null,
-        "lastCalledAt": "2027-01-01T00:13:19.14Z",
+        "amount": "50000",
+        "description": "Buy a 10-call Contract Eye pack for $0.050 USDC on Base (10x the $0.005 per-call price; X402_PACK_DISCOUNT_BPS=0, 0 = none). Settlement-collector matches the contract-eye-pack-10 SKU and grants a RAEN",
+        "l30DaysTotalCalls": 1,
+        "l30DaysUniquePayers": 1,
+        "lastCalledAt": "2027-01-01T18:09:47.909Z",
         "network": "eip155:8453",
         "payTo": "0x9b8a27e03ceba490953cda8ab1291c0e13baf72f",
-        "resource": "https://raen-tool-worker.fly.dev/api/ping"
-      },
-      {
-        "amount": "10000",
-        "description": "Scan any public x402 endpoint (POST JSON body { url }): probe its 402 response, list defects, grade it A-F.",
-        "l30DaysTotalCalls": null,
-        "l30DaysUniquePayers": null,
-        "lastCalledAt": "2027-01-01T00:16:10.465Z",
-        "network": "eip155:8453",
-        "payTo": "0x9b8a27e03ceba490953cda8ab1291c0e13baf72f",
-        "resource": "https://raen-tool-worker.fly.dev/api/x402-scan"
+        "resource": "https://contract-eye-x402.fly.dev/api/analyze-pack"
       },
       {
         "amount": "5000",
-        "description": "Generate ready-to-serve MCP server-card and A2A agent-card JSON documents (POST JSON body { url, name, description?, tools?, version? }).",
-        "l30DaysTotalCalls": null,
-        "l30DaysUniquePayers": null,
-        "lastCalledAt": "2027-01-01T00:16:25.777Z",
+        "description": "Generate ready-to-serve /.well-known/mcp/server-card.json and /.well-known/agent-card.json JSON documents for an x402 seller origin from name + url + optional tools.",
+        "l30DaysTotalCalls": 1,
+        "l30DaysUniquePayers": 1,
+        "lastCalledAt": "2027-01-02T00:05:28.28Z",
         "network": "eip155:8453",
         "payTo": "0x9b8a27e03ceba490953cda8ab1291c0e13baf72f",
         "resource": "https://raen-tool-worker.fly.dev/api/server-card"
       },
       {
-        "amount": "1000",
-        "description": "Use when an agent needs the current Base gas price before sending a transaction: gas price, base fee and suggested priority fee in gwei, plus block height.",
-        "l30DaysTotalCalls": null,
-        "l30DaysUniquePayers": null,
-        "lastCalledAt": "2027-01-01T00:15:35.792Z",
-        "network": "eip155:8453",
-        "payTo": "0x9b8a27e03ceba490953cda8ab1291c0e13baf72f",
-        "resource": "https://raen-tool-worker.fly.dev/api/gas-price"
-      },
-      {
-        "amount": "10000",
-        "description": "Audit a public seller origin for x402 machine-discovery surfaces (POST JSON body { url, ai_tool_slug? }): per-surface pass/fail, grade A-F, findings + fix hints.",
-        "l30DaysTotalCalls": null,
-        "l30DaysUniquePayers": null,
-        "lastCalledAt": "2027-01-01T00:16:14.422Z",
-        "network": "eip155:8453",
-        "payTo": "0x9b8a27e03ceba490953cda8ab1291c0e13baf72f",
-        "resource": "https://raen-tool-worker.fly.dev/api/discovery-audit"
-      },
-      {
-        "amount": "1000",
-        "description": "Verify a Base transaction receipt (POST JSON body { tx }): status, block, decoded USDC transfers, x402 settlement check.",
-        "l30DaysTotalCalls": null,
-        "l30DaysUniquePayers": null,
-        "lastCalledAt": "2027-01-01T00:15:51.437Z",
-        "network": "eip155:8453",
-        "payTo": "0x9b8a27e03ceba490953cda8ab1291c0e13baf72f",
-        "resource": "https://raen-tool-worker.fly.dev/api/receipt-check"
-      },
-      {
-        "amount": "1000",
-        "description": "Use before approving or revoking an ERC-20 approval (POST JSON body { owner, spender, token? }): ERC-20 approval scan returning allowance_atomic, decimal allowance and an unlimited flag.",
-        "l30DaysTotalCalls": null,
-        "l30DaysUniquePayers": null,
-        "lastCalledAt": "2027-01-01T00:15:38.719Z",
-        "network": "eip155:8453",
-        "payTo": "0x9b8a27e03ceba490953cda8ab1291c0e13baf72f",
-        "resource": "https://raen-tool-worker.fly.dev/api/allowance-check"
-      },
-      {
-        "amount": "49000",
-        "description": "Audit a public seller origin and generate all missing discovery files (POST JSON body { url, name, description?, tools?, version?, ai_tool_slug? }).",
-        "l30DaysTotalCalls": null,
-        "l30DaysUniquePayers": null,
-        "lastCalledAt": "2027-01-01T00:16:28.968Z",
-        "network": "eip155:8453",
-        "payTo": "0x9b8a27e03ceba490953cda8ab1291c0e13baf72f",
-        "resource": "https://raen-tool-worker.fly.dev/api/discovery-fix-pack"
-      },
-      {
-        "amount": "1000",
-        "description": "Use when an agent needs the USDC balance of an address on Base (POST JSON body { address }): returns balance_atomic and balance_usdc, plus block height.",
-        "l30DaysTotalCalls": null,
-        "l30DaysUniquePayers": null,
-        "lastCalledAt": "2027-01-01T00:15:33.03Z",
-        "network": "eip155:8453",
-        "payTo": "0x9b8a27e03ceba490953cda8ab1291c0e13baf72f",
-        "resource": "https://raen-tool-worker.fly.dev/api/usdc-balance"
-      },
-      {
-        "amount": "1000",
-        "description": "Check an EVM address before sending USDC (POST JSON body { address, compare? }): EIP-55 checksum, known-token label, address-poisoning lookalikes.",
-        "l30DaysTotalCalls": null,
-        "l30DaysUniquePayers": null,
-        "lastCalledAt": "2027-01-01T00:15:47.148Z",
-        "network": "eip155:8453",
-        "payTo": "0x9b8a27e03ceba490953cda8ab1291c0e13baf72f",
-        "resource": "https://raen-tool-worker.fly.dev/api/address-check"
-      },
-      {
         "amount": "5000",
         "description": "Look up US federal and state consumer-protection law citations on a topic. Returns FCRA / FDCPA / TILA / state UDAP statutes with formal citations, plain-English summaries, key provisions, reporting t",
-        "l30DaysTotalCalls": 23,
+        "l30DaysTotalCalls": 29,
         "l30DaysUniquePayers": 3,
-        "lastCalledAt": "2026-12-31T20:44:30.664Z",
+        "lastCalledAt": "2027-01-02T03:38:43.039Z",
         "network": "eip155:8453",
         "payTo": "0x9b8a27e03ceba490953cda8ab1291c0e13baf72f",
         "resource": "https://royal-ruby-x402.fly.dev/api/law-lookup"
       },
       {
-        "amount": "5000",
-        "description": "Analyze contract text for risky, one-sided, or unusual clauses. POST {text, focus?}, receive risk score, flagged clauses with severity/explanation/suggested edits as JSON. $0.005 per call, Base USDC x",
-        "l30DaysTotalCalls": 6,
+        "amount": "10000",
+        "description": "Check whether an x402 seller origin is listed in the CDP Bazaar catalog: resolves payTo from the manifest/live 402, lists Bazaar resources, probes each listing against its live 402 (amount/payTo), tes",
+        "l30DaysTotalCalls": 4,
         "l30DaysUniquePayers": 1,
-        "lastCalledAt": "2026-12-31T20:44:37.717Z",
+        "lastCalledAt": "2027-01-02T00:05:38.254Z",
         "network": "eip155:8453",
         "payTo": "0x9b8a27e03ceba490953cda8ab1291c0e13baf72f",
-        "resource": "https://contract-eye-x402.fly.dev/api/analyze-contract"
+        "resource": "https://raen-tool-worker.fly.dev/api/bazaar-check"
       },
       {
-        "amount": "5000",
-        "description": "Analyze contract text for risky, one-sided, or unusual clauses. POST {text, focus?}, receive risk score, flagged clauses with severity/explanation/suggested edits as JSON. $0.005 per call, Base USDC x",
-        "l30DaysTotalCalls": 1,
+        "amount": "1000",
+        "description": "Use before approving or revoking an ERC-20 approval: ERC-20 approval (allowance) scan for owner + spender (token defaults to USDC on Base), returning allowance_atomic, decimal allowance and an unlimit",
+        "l30DaysTotalCalls": 3,
         "l30DaysUniquePayers": 1,
-        "lastCalledAt": "2026-12-31T14:41:20.439Z",
+        "lastCalledAt": "2027-01-02T04:06:38.421Z",
         "network": "eip155:8453",
         "payTo": "0x9b8a27e03ceba490953cda8ab1291c0e13baf72f",
-        "resource": "https://contract-eye-x402.fly.dev/contract/analyze"
+        "resource": "https://raen-tool-worker.fly.dev/api/allowance-check"
+      },
+      {
+        "amount": "1000",
+        "description": "Check an EVM wallet address before sending USDC: EIP-55 checksum, known-token label, and address-poisoning lookalike detection against addresses you pass in compare=.",
+        "l30DaysTotalCalls": 3,
+        "l30DaysUniquePayers": 1,
+        "lastCalledAt": "2027-01-02T04:06:31.535Z",
+        "network": "eip155:8453",
+        "payTo": "0x9b8a27e03ceba490953cda8ab1291c0e13baf72f",
+        "resource": "https://raen-tool-worker.fly.dev/api/address-check"
+      },
+      {
+        "amount": "49000",
+        "description": "Audit a public seller origin for x402 discovery surfaces, then generate every missing discovery file (MCP server card, A2A agent card, pricing.md, llms.txt, sample.json) plus an ordered fix checklist.",
+        "l30DaysTotalCalls": 1,
+        "l30DaysUniquePayers": 1,
+        "lastCalledAt": "2027-01-02T00:05:33.254Z",
+        "network": "eip155:8453",
+        "payTo": "0x9b8a27e03ceba490953cda8ab1291c0e13baf72f",
+        "resource": "https://raen-tool-worker.fly.dev/api/discovery-fix-pack"
+      },
+      {
+        "amount": "10000",
+        "description": "Audit a public seller origin for x402 machine-discovery surfaces (/.well-known/x402.json, /llms.txt, /pricing.md, /sample, /openapi.json, MCP server card, A2A agent card, ai-tool manifest, root JSON):",
+        "l30DaysTotalCalls": 1,
+        "l30DaysUniquePayers": 1,
+        "lastCalledAt": "2027-01-02T00:05:23.889Z",
+        "network": "eip155:8453",
+        "payTo": "0x9b8a27e03ceba490953cda8ab1291c0e13baf72f",
+        "resource": "https://raen-tool-worker.fly.dev/api/discovery-audit"
       }
     ]
   },
-  "last_check_at": "2027-01-01T05:33:20Z",
-  "last_validate_at": "2027-01-01T05:18:11Z",
+  "last_check_at": "2027-01-02T12:23:11Z",
+  "last_validate_at": "2027-01-02T12:07:59Z",
   "routes": {
     "https://shipgate402.fly.dev/v1/ping": {
       "body": null,
@@ -274,7 +274,7 @@
       "last_paid_at": "2026-12-29T15:03:35Z",
       "last_paid_status": 200,
       "last_tx": "0x44dccbf068ed89915187d0187cf7a765d2c86ae487d7d3647ed2944fb98b7a75",
-      "last_validated_at": "2027-01-01T05:18:11Z",
+      "last_validated_at": "2027-01-02T12:07:58Z",
       "method": "GET",
       "name": "shipgate_ping",
       "url": "https://shipgate402.fly.dev/v1/ping",
@@ -475,7 +475,7 @@
       "last_paid_at": "2026-12-29T15:03:37Z",
       "last_paid_status": 200,
       "last_tx": "0x9da82969b767798f13f2f9454833e47580562c430cc65270080b178c8bdaa0e5",
-      "last_validated_at": "2027-01-01T05:18:11Z",
+      "last_validated_at": "2027-01-02T12:07:59Z",
       "method": "POST",
       "name": "shipgate_ship_check",
       "url": "https://shipgate402.fly.dev/v1/ship-check",
@@ -678,7 +678,7 @@
       "last_paid_at": "2026-12-29T15:03:38Z",
       "last_paid_status": 200,
       "last_tx": "0x64a503f1a85eb672839c7f43872719a309f70b5504b9db67837b5e64a7b7c738",
-      "last_validated_at": "2027-01-01T05:18:11Z",
+      "last_validated_at": "2027-01-02T12:07:59Z",
       "method": "POST",
       "name": "shipgate_ship_check_batch",
       "url": "https://shipgate402.fly.dev/v1/ship-check/batch",
