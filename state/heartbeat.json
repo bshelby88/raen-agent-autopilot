@@ -1,6 +1,6 @@
 {
-  "generated_at": "2027-01-01T18:48:02Z",
-  "block": 78194560,
+  "generated_at": "2027-01-02T00:33:17Z",
+  "block": 78298126,
   "ok": true,
   "critical_down": [],
   "noncritical_down": [],
@@ -21,7 +21,7 @@
       "status": 402,
       "expected": 402,
       "ok": true,
-      "ms": 202,
+      "ms": 133,
       "critical": true,
       "note": null
     },
@@ -31,7 +31,7 @@
       "status": 200,
       "expected": 200,
       "ok": true,
-      "ms": 202,
+      "ms": 140,
       "critical": true,
       "note": null
     },
@@ -41,7 +41,7 @@
       "status": 200,
       "expected": 200,
       "ok": true,
-      "ms": 181,
+      "ms": 131,
       "critical": false,
       "note": null
     },
@@ -51,7 +51,7 @@
       "status": 200,
       "expected": 200,
       "ok": true,
-      "ms": 177,
+      "ms": 133,
       "critical": false,
       "note": null
     },
@@ -61,7 +61,7 @@
       "status": 200,
       "expected": 200,
       "ok": true,
-      "ms": 221,
+      "ms": 134,
       "critical": false,
       "note": null
     },
@@ -71,7 +71,7 @@
       "status": 200,
       "expected": 200,
       "ok": true,
-      "ms": 146,
+      "ms": 120,
       "critical": false,
       "note": null
     }
@@ -115,13 +115,13 @@
     "canonical": {
       "address": "0x9b8a27e03ceba490953cda8ab1291c0e13baf72f",
       "label": "RAEN treasury (canonical payTo)",
-      "usdc_base": 21.438562,
+      "usdc_base": 21.648562,
       "eth_base": 1e-06
     },
     "agentcash": {
       "address": "0xfbc0eb7811d477e55261d956df39f0046e192240",
       "label": "AgentCash (RAEN machine payer)",
-      "usdc_base": 8.482259,
+      "usdc_base": 8.275259,
       "eth_base": 0.001695,
       "usdc_ethereum": 5.0
     },
