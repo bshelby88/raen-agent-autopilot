@@ -1,6 +1,6 @@
 {
   "started_at": "2026-12-29T04:34:59Z",
-  "last_block": 78215502,
+  "last_block": 78407667,
   "baseline_external_usdc": 0.442104,
   "baseline_internal_usdc": 0.05,
   "inbound": [
@@ -1473,6 +1473,446 @@
       "usdc": 0.002,
       "internal": true,
       "explorer": "https://basescan.org/tx/0x87bf3b60d88d29b2d1d2f567ef886c8d372249bf8dec72bfb6a9cbc19b116db9"
+    },
+    {
+      "at": "2027-01-02T06:38:28Z",
+      "block": 78215773,
+      "tx": "0x7c605292571fe2bb4d18bb2b882bde88d4e33ca94bb5d828505331eae225d182",
+      "from": "0xfbc0eb7811d477e55261d956df39f0046e192240",
+      "to": "0x9b8a27e03ceba490953cda8ab1291c0e13baf72f",
+      "usdc": 0.005,
+      "internal": true,
+      "explorer": "https://basescan.org/tx/0x7c605292571fe2bb4d18bb2b882bde88d4e33ca94bb5d828505331eae225d182"
+    },
+    {
+      "at": "2027-01-02T06:38:28Z",
+      "block": 78215963,
+      "tx": "0xdb87928ac138d438f2c24de90de118af3c741b4ade06b1e46044b4504be4d48a",
+      "from": "0xfbc0eb7811d477e55261d956df39f0046e192240",
+      "to": "0x9b8a27e03ceba490953cda8ab1291c0e13baf72f",
+      "usdc": 0.005,
+      "internal": true,
+      "explorer": "https://basescan.org/tx/0xdb87928ac138d438f2c24de90de118af3c741b4ade06b1e46044b4504be4d48a"
+    },
+    {
+      "at": "2027-01-02T06:38:28Z",
+      "block": 78216368,
+      "tx": "0x48784d8e2d4cb1671c0b90a916c5ff24794e6ffdb1ca32b24c59610e9c817c4a",
+      "from": "0xfbc0eb7811d477e55261d956df39f0046e192240",
+      "to": "0x9b8a27e03ceba490953cda8ab1291c0e13baf72f",
+      "usdc": 0.002,
+      "internal": true,
+      "explorer": "https://basescan.org/tx/0x48784d8e2d4cb1671c0b90a916c5ff24794e6ffdb1ca32b24c59610e9c817c4a"
+    },
+    {
+      "at": "2027-01-02T06:38:28Z",
+      "block": 78243313,
+      "tx": "0xa1a4791f0b1260a2077f9cfbe3926f4ba92d44494d63bb3ddf9071a7441c26cc",
+      "from": "0xfbc0eb7811d477e55261d956df39f0046e192240",
+      "to": "0x9b8a27e03ceba490953cda8ab1291c0e13baf72f",
+      "usdc": 0.005,
+      "internal": true,
+      "explorer": "https://basescan.org/tx/0xa1a4791f0b1260a2077f9cfbe3926f4ba92d44494d63bb3ddf9071a7441c26cc"
+    },
+    {
+      "at": "2027-01-02T06:38:28Z",
+      "block": 78243321,
+      "tx": "0x8987386bcd5bb3744c50343d249d3bffb5affdc9ec2d1ffc41bceb60e6156c44",
+      "from": "0xfbc0eb7811d477e55261d956df39f0046e192240",
+      "to": "0x9b8a27e03ceba490953cda8ab1291c0e13baf72f",
+      "usdc": 0.05,
+      "internal": true,
+      "explorer": "https://basescan.org/tx/0x8987386bcd5bb3744c50343d249d3bffb5affdc9ec2d1ffc41bceb60e6156c44"
+    },
+    {
+      "at": "2027-01-02T06:38:28Z",
+      "block": 78243336,
+      "tx": "0x2f8f40695d7cfbf1f94ac84e01ba2e2e4e684ba76c17bb95e50105d874a7779b",
+      "from": "0xfbc0eb7811d477e55261d956df39f0046e192240",
+      "to": "0x9b8a27e03ceba490953cda8ab1291c0e13baf72f",
+      "usdc": 0.005,
+      "internal": true,
+      "explorer": "https://basescan.org/tx/0x2f8f40695d7cfbf1f94ac84e01ba2e2e4e684ba76c17bb95e50105d874a7779b"
+    },
+    {
+      "at": "2027-01-02T06:38:28Z",
+      "block": 78274155,
+      "tx": "0x5d04c34584f9d170f48d137f3ca177c5a6cd296a564740384d23d4fb4cb53d4d",
+      "from": "0xfbc0eb7811d477e55261d956df39f0046e192240",
+      "to": "0x9b8a27e03ceba490953cda8ab1291c0e13baf72f",
+      "usdc": 0.01,
+      "internal": true,
+      "explorer": "https://basescan.org/tx/0x5d04c34584f9d170f48d137f3ca177c5a6cd296a564740384d23d4fb4cb53d4d"
+    },
+    {
+      "at": "2027-01-02T06:38:28Z",
+      "block": 78278198,
+      "tx": "0x9c30c82827f962ac7acc76acdc87438573e2e7cbdfe0021c66fe60d888431fa7",
+      "from": "0xfbc0eb7811d477e55261d956df39f0046e192240",
+      "to": "0x9b8a27e03ceba490953cda8ab1291c0e13baf72f",
+      "usdc": 0.005,
+      "internal": true,
+      "explorer": "https://basescan.org/tx/0x9c30c82827f962ac7acc76acdc87438573e2e7cbdfe0021c66fe60d888431fa7"
+    },
+    {
+      "at": "2027-01-02T06:38:28Z",
+      "block": 78278660,
+      "tx": "0xccf1fb1631472412dcaf15a5fa106cdb88ef4a9b6f59e068839136cf6ca4297f",
+      "from": "0xfbc0eb7811d477e55261d956df39f0046e192240",
+      "to": "0x9b8a27e03ceba490953cda8ab1291c0e13baf72f",
+      "usdc": 0.01,
+      "internal": true,
+      "explorer": "https://basescan.org/tx/0xccf1fb1631472412dcaf15a5fa106cdb88ef4a9b6f59e068839136cf6ca4297f"
+    },
+    {
+      "at": "2027-01-02T06:38:28Z",
+      "block": 78279453,
+      "tx": "0x4596d82d303120e2e99849fd7fcc8bb4dae83c8e72c162f76e7a5eb2bf2a0f04",
+      "from": "0xfbc0eb7811d477e55261d956df39f0046e192240",
+      "to": "0x9b8a27e03ceba490953cda8ab1291c0e13baf72f",
+      "usdc": 0.01,
+      "internal": true,
+      "explorer": "https://basescan.org/tx/0x4596d82d303120e2e99849fd7fcc8bb4dae83c8e72c162f76e7a5eb2bf2a0f04"
+    },
+    {
+      "at": "2027-01-02T06:38:28Z",
+      "block": 78280759,
+      "tx": "0xf5507e873a2fdb34391b81b06a438e5d2eca0f5042d07db6c28c33431752db24",
+      "from": "0x73cc9400bd9f086d7427d3421d79195a68bb1ea4",
+      "to": "0x9b8a27e03ceba490953cda8ab1291c0e13baf72f",
+      "usdc": 0.001,
+      "internal": false,
+      "explorer": "https://basescan.org/tx/0xf5507e873a2fdb34391b81b06a438e5d2eca0f5042d07db6c28c33431752db24"
+    },
+    {
+      "at": "2027-01-02T06:38:28Z",
+      "block": 78280880,
+      "tx": "0xd080cbb58b7670d6a5e799815cf9d3ac28b6823945d4a69b2b874048f229ab36",
+      "from": "0xfbc0eb7811d477e55261d956df39f0046e192240",
+      "to": "0x9b8a27e03ceba490953cda8ab1291c0e13baf72f",
+      "usdc": 0.01,
+      "internal": true,
+      "explorer": "https://basescan.org/tx/0xd080cbb58b7670d6a5e799815cf9d3ac28b6823945d4a69b2b874048f229ab36"
+    },
+    {
+      "at": "2027-01-02T06:38:28Z",
+      "block": 78288856,
+      "tx": "0x8efdf28a1a8b2a552d811bbcfb226d929a83f44b1a4dd619c6d75b84c97cde88",
+      "from": "0xfbc0eb7811d477e55261d956df39f0046e192240",
+      "to": "0x9b8a27e03ceba490953cda8ab1291c0e13baf72f",
+      "usdc": 0.001,
+      "internal": true,
+      "explorer": "https://basescan.org/tx/0x8efdf28a1a8b2a552d811bbcfb226d929a83f44b1a4dd619c6d75b84c97cde88"
+    },
+    {
+      "at": "2027-01-02T06:38:28Z",
+      "block": 78289611,
+      "tx": "0xf006b145f579538fd0d28f57da8e8f824609bf31eb856b07604e95695bde59df",
+      "from": "0xfbc0eb7811d477e55261d956df39f0046e192240",
+      "to": "0x9b8a27e03ceba490953cda8ab1291c0e13baf72f",
+      "usdc": 0.001,
+      "internal": true,
+      "explorer": "https://basescan.org/tx/0xf006b145f579538fd0d28f57da8e8f824609bf31eb856b07604e95695bde59df"
+    },
+    {
+      "at": "2027-01-02T06:38:28Z",
+      "block": 78289632,
+      "tx": "0x8f4cdb575c74f2150582ecef442eb1b62f13221655126ca277556605dc8df24d",
+      "from": "0xfbc0eb7811d477e55261d956df39f0046e192240",
+      "to": "0x9b8a27e03ceba490953cda8ab1291c0e13baf72f",
+      "usdc": 0.001,
+      "internal": true,
+      "explorer": "https://basescan.org/tx/0x8f4cdb575c74f2150582ecef442eb1b62f13221655126ca277556605dc8df24d"
+    },
+    {
+      "at": "2027-01-02T06:38:28Z",
+      "block": 78289654,
+      "tx": "0xc8073d0efc51420bb80f91c44938b39660d2dd3d185fa1a127abd2677fd5f65e",
+      "from": "0xfbc0eb7811d477e55261d956df39f0046e192240",
+      "to": "0x9b8a27e03ceba490953cda8ab1291c0e13baf72f",
+      "usdc": 0.001,
+      "internal": true,
+      "explorer": "https://basescan.org/tx/0xc8073d0efc51420bb80f91c44938b39660d2dd3d185fa1a127abd2677fd5f65e"
+    },
+    {
+      "at": "2027-01-02T06:38:28Z",
+      "block": 78289675,
+      "tx": "0x84287886bd61489ed346ae46a7f232f1cb2f349e315070395184d690cc42c2bc",
+      "from": "0xfbc0eb7811d477e55261d956df39f0046e192240",
+      "to": "0x9b8a27e03ceba490953cda8ab1291c0e13baf72f",
+      "usdc": 0.001,
+      "internal": true,
+      "explorer": "https://basescan.org/tx/0x84287886bd61489ed346ae46a7f232f1cb2f349e315070395184d690cc42c2bc"
+    },
+    {
+      "at": "2027-01-02T06:38:28Z",
+      "block": 78289695,
+      "tx": "0xdd7de6bd4b7e6d9d30ed64fcac4dcc636ea21ea1ca047ba9c4463464ca4664ce",
+      "from": "0xfbc0eb7811d477e55261d956df39f0046e192240",
+      "to": "0x9b8a27e03ceba490953cda8ab1291c0e13baf72f",
+      "usdc": 0.001,
+      "internal": true,
+      "explorer": "https://basescan.org/tx/0xdd7de6bd4b7e6d9d30ed64fcac4dcc636ea21ea1ca047ba9c4463464ca4664ce"
+    },
+    {
+      "at": "2027-01-02T06:38:28Z",
+      "block": 78289717,
+      "tx": "0x4bbe6d136a348a33153a03d129a52c8768db852488609e90950d94f4ea83b43b",
+      "from": "0xfbc0eb7811d477e55261d956df39f0046e192240",
+      "to": "0x9b8a27e03ceba490953cda8ab1291c0e13baf72f",
+      "usdc": 0.01,
+      "internal": true,
+      "explorer": "https://basescan.org/tx/0x4bbe6d136a348a33153a03d129a52c8768db852488609e90950d94f4ea83b43b"
+    },
+    {
+      "at": "2027-01-02T06:38:28Z",
+      "block": 78289741,
+      "tx": "0x51a4c799cddd982ff800df1b08ca82fbcd91e712140939f34f33d66fb8e93b47",
+      "from": "0xfbc0eb7811d477e55261d956df39f0046e192240",
+      "to": "0x9b8a27e03ceba490953cda8ab1291c0e13baf72f",
+      "usdc": 0.01,
+      "internal": true,
+      "explorer": "https://basescan.org/tx/0x51a4c799cddd982ff800df1b08ca82fbcd91e712140939f34f33d66fb8e93b47"
+    },
+    {
+      "at": "2027-01-02T06:38:28Z",
+      "block": 78289762,
+      "tx": "0x316c27304a8e8cb10c2f5792839f99bf1700989cd0d1875f4b16fc98ca3261ff",
+      "from": "0xfbc0eb7811d477e55261d956df39f0046e192240",
+      "to": "0x9b8a27e03ceba490953cda8ab1291c0e13baf72f",
+      "usdc": 0.005,
+      "internal": true,
+      "explorer": "https://basescan.org/tx/0x316c27304a8e8cb10c2f5792839f99bf1700989cd0d1875f4b16fc98ca3261ff"
+    },
+    {
+      "at": "2027-01-02T06:38:28Z",
+      "block": 78289788,
+      "tx": "0x52457f853c62dff480202f0c46bb6202c393ad47114f8dce88024c662dc93d50",
+      "from": "0xfbc0eb7811d477e55261d956df39f0046e192240",
+      "to": "0x9b8a27e03ceba490953cda8ab1291c0e13baf72f",
+      "usdc": 0.049,
+      "internal": true,
+      "explorer": "https://basescan.org/tx/0x52457f853c62dff480202f0c46bb6202c393ad47114f8dce88024c662dc93d50"
+    },
+    {
+      "at": "2027-01-02T06:38:28Z",
+      "block": 78289813,
+      "tx": "0x7c11284b0991e117d7ca6b9fc1fa99ac9580c62407d37503d0484383ca15269d",
+      "from": "0xfbc0eb7811d477e55261d956df39f0046e192240",
+      "to": "0x9b8a27e03ceba490953cda8ab1291c0e13baf72f",
+      "usdc": 0.01,
+      "internal": true,
+      "explorer": "https://basescan.org/tx/0x7c11284b0991e117d7ca6b9fc1fa99ac9580c62407d37503d0484383ca15269d"
+    },
+    {
+      "at": "2027-01-02T06:38:28Z",
+      "block": 78294284,
+      "tx": "0x912b1e4ef13d672918a8a96e4b79d34d0ac3df34aa40a768a8727b1216572cbe",
+      "from": "0xeda6e1203f26d0e68a0d57c10317ae03a093d776",
+      "to": "0x9b8a27e03ceba490953cda8ab1291c0e13baf72f",
+      "usdc": 0.001,
+      "internal": false,
+      "explorer": "https://basescan.org/tx/0x912b1e4ef13d672918a8a96e4b79d34d0ac3df34aa40a768a8727b1216572cbe"
+    },
+    {
+      "at": "2027-01-02T06:38:28Z",
+      "block": 78294333,
+      "tx": "0xbca391dd36e86ba9b660b890d3385a088823829abdf142513435cfc74b806cfb",
+      "from": "0xeda6e1203f26d0e68a0d57c10317ae03a093d776",
+      "to": "0x9b8a27e03ceba490953cda8ab1291c0e13baf72f",
+      "usdc": 0.001,
+      "internal": false,
+      "explorer": "https://basescan.org/tx/0xbca391dd36e86ba9b660b890d3385a088823829abdf142513435cfc74b806cfb"
+    },
+    {
+      "at": "2027-01-02T06:38:28Z",
+      "block": 78303309,
+      "tx": "0x30c6ac5fc79f2c40d87c2f4f909b761564cc5f1ffe65a554002f7778b5ede65e",
+      "from": "0xeda6e1203f26d0e68a0d57c10317ae03a093d776",
+      "to": "0x9b8a27e03ceba490953cda8ab1291c0e13baf72f",
+      "usdc": 0.001,
+      "internal": false,
+      "explorer": "https://basescan.org/tx/0x30c6ac5fc79f2c40d87c2f4f909b761564cc5f1ffe65a554002f7778b5ede65e"
+    },
+    {
+      "at": "2027-01-02T06:38:28Z",
+      "block": 78306306,
+      "tx": "0x0fb1452f135878b51d9da26a7ff843fd7d26e6773e2bb7dc56f792a45e2c5172",
+      "from": "0xeda6e1203f26d0e68a0d57c10317ae03a093d776",
+      "to": "0x9b8a27e03ceba490953cda8ab1291c0e13baf72f",
+      "usdc": 0.001,
+      "internal": false,
+      "explorer": "https://basescan.org/tx/0x0fb1452f135878b51d9da26a7ff843fd7d26e6773e2bb7dc56f792a45e2c5172"
+    },
+    {
+      "at": "2027-01-02T06:38:28Z",
+      "block": 78321387,
+      "tx": "0x9632111043970c1fd327ee30669e1b4c223631e4d3a5a80bb20e90a06aa8d0f3",
+      "from": "0xeda6e1203f26d0e68a0d57c10317ae03a093d776",
+      "to": "0x9b8a27e03ceba490953cda8ab1291c0e13baf72f",
+      "usdc": 0.005,
+      "internal": false,
+      "explorer": "https://basescan.org/tx/0x9632111043970c1fd327ee30669e1b4c223631e4d3a5a80bb20e90a06aa8d0f3"
+    },
+    {
+      "at": "2027-01-02T06:38:28Z",
+      "block": 78327371,
+      "tx": "0x16b349558e99db436fd10fb55990e6047fe720a9727cad75e02fb22fbd626dda",
+      "from": "0xeda6e1203f26d0e68a0d57c10317ae03a093d776",
+      "to": "0x9b8a27e03ceba490953cda8ab1291c0e13baf72f",
+      "usdc": 0.01,
+      "internal": false,
+      "explorer": "https://basescan.org/tx/0x16b349558e99db436fd10fb55990e6047fe720a9727cad75e02fb22fbd626dda"
+    },
+    {
+      "at": "2027-01-02T06:38:28Z",
+      "block": 78334369,
+      "tx": "0x8deda1c7032d0d799c6754c85441aa08eeaa11bdefe9ec9daf29eb360e21199d",
+      "from": "0xfbc0eb7811d477e55261d956df39f0046e192240",
+      "to": "0x9b8a27e03ceba490953cda8ab1291c0e13baf72f",
+      "usdc": 0.05,
+      "internal": true,
+      "explorer": "https://basescan.org/tx/0x8deda1c7032d0d799c6754c85441aa08eeaa11bdefe9ec9daf29eb360e21199d"
+    },
+    {
+      "at": "2027-01-02T06:38:28Z",
+      "block": 78334373,
+      "tx": "0x554205b48fdbca3699880bac849c97d37d1ec3e3117b0af1d456f8818f4ead90",
+      "from": "0xfbc0eb7811d477e55261d956df39f0046e192240",
+      "to": "0x9b8a27e03ceba490953cda8ab1291c0e13baf72f",
+      "usdc": 0.001,
+      "internal": true,
+      "explorer": "https://basescan.org/tx/0x554205b48fdbca3699880bac849c97d37d1ec3e3117b0af1d456f8818f4ead90"
+    },
+    {
+      "at": "2027-01-02T06:38:28Z",
+      "block": 78337615,
+      "tx": "0x98f04b077624e4b0a10dc8033487585c18fc7506a99259549de93b3adcfc5b86",
+      "from": "0x35fe83e85f949b7235595a76782296c6c9c3c030",
+      "to": "0x9b8a27e03ceba490953cda8ab1291c0e13baf72f",
+      "usdc": 0.001,
+      "internal": false,
+      "explorer": "https://basescan.org/tx/0x98f04b077624e4b0a10dc8033487585c18fc7506a99259549de93b3adcfc5b86"
+    },
+    {
+      "at": "2027-01-02T06:38:28Z",
+      "block": 78349993,
+      "tx": "0x416aec2a10206fc475c08bdbe3d017bc6670dc128feaa32abf297f3b46c897e1",
+      "from": "0xfbc0eb7811d477e55261d956df39f0046e192240",
+      "to": "0x9b8a27e03ceba490953cda8ab1291c0e13baf72f",
+      "usdc": 0.01,
+      "internal": true,
+      "explorer": "https://basescan.org/tx/0x416aec2a10206fc475c08bdbe3d017bc6670dc128feaa32abf297f3b46c897e1"
+    },
+    {
+      "at": "2027-01-02T06:38:28Z",
+      "block": 78353737,
+      "tx": "0x986e27d8d38b413c76205313776750dc739b699bc08ec78306350e45ec215531",
+      "from": "0xfbc0eb7811d477e55261d956df39f0046e192240",
+      "to": "0x9b8a27e03ceba490953cda8ab1291c0e13baf72f",
+      "usdc": 0.005,
+      "internal": true,
+      "explorer": "https://basescan.org/tx/0x986e27d8d38b413c76205313776750dc739b699bc08ec78306350e45ec215531"
+    },
+    {
+      "at": "2027-01-02T06:38:28Z",
+      "block": 78353746,
+      "tx": "0x2634dcbac07c49a4521a9969433ed23842973b85592a7b7579c32707583e6ac6",
+      "from": "0xfbc0eb7811d477e55261d956df39f0046e192240",
+      "to": "0x9b8a27e03ceba490953cda8ab1291c0e13baf72f",
+      "usdc": 0.05,
+      "internal": true,
+      "explorer": "https://basescan.org/tx/0x2634dcbac07c49a4521a9969433ed23842973b85592a7b7579c32707583e6ac6"
+    },
+    {
+      "at": "2027-01-02T06:38:28Z",
+      "block": 78353760,
+      "tx": "0x0bffb8044d1be52f84cff250dd9d0bc9e0baf1c9593d0f30c65f009f82dbcf3e",
+      "from": "0xfbc0eb7811d477e55261d956df39f0046e192240",
+      "to": "0x9b8a27e03ceba490953cda8ab1291c0e13baf72f",
+      "usdc": 0.005,
+      "internal": true,
+      "explorer": "https://basescan.org/tx/0x0bffb8044d1be52f84cff250dd9d0bc9e0baf1c9593d0f30c65f009f82dbcf3e"
+    },
+    {
+      "at": "2027-01-02T06:38:28Z",
+      "block": 78362027,
+      "tx": "0x37bab5e5669fa778f50bed4b143915e96f42b50c5918968760bf8e2b78832428",
+      "from": "0xfbc0eb7811d477e55261d956df39f0046e192240",
+      "to": "0x9b8a27e03ceba490953cda8ab1291c0e13baf72f",
+      "usdc": 0.001,
+      "internal": true,
+      "explorer": "https://basescan.org/tx/0x37bab5e5669fa778f50bed4b143915e96f42b50c5918968760bf8e2b78832428"
+    },
+    {
+      "at": "2027-01-02T06:38:28Z",
+      "block": 78362079,
+      "tx": "0x60c0c5c8e5fa526f435eb49917f32f8b7c03cdcf190c3e44a12676149ac42cc7",
+      "from": "0xfbc0eb7811d477e55261d956df39f0046e192240",
+      "to": "0x9b8a27e03ceba490953cda8ab1291c0e13baf72f",
+      "usdc": 0.001,
+      "internal": true,
+      "explorer": "https://basescan.org/tx/0x60c0c5c8e5fa526f435eb49917f32f8b7c03cdcf190c3e44a12676149ac42cc7"
+    },
+    {
+      "at": "2027-01-02T06:38:28Z",
+      "block": 78362100,
+      "tx": "0x7e9f01c3074dc86203bcfe8cd4821ec5bf573e3585959396bfe2442e4bc29b08",
+      "from": "0xfbc0eb7811d477e55261d956df39f0046e192240",
+      "to": "0x9b8a27e03ceba490953cda8ab1291c0e13baf72f",
+      "usdc": 0.001,
+      "internal": true,
+      "explorer": "https://basescan.org/tx/0x7e9f01c3074dc86203bcfe8cd4821ec5bf573e3585959396bfe2442e4bc29b08"
+    },
+    {
+      "at": "2027-01-02T06:38:28Z",
+      "block": 78362114,
+      "tx": "0x54098fc7004f71614424a6d2afc98873ae2fa4f86016dc34904f63c0c6205a45",
+      "from": "0xfbc0eb7811d477e55261d956df39f0046e192240",
+      "to": "0x9b8a27e03ceba490953cda8ab1291c0e13baf72f",
+      "usdc": 0.001,
+      "internal": true,
+      "explorer": "https://basescan.org/tx/0x54098fc7004f71614424a6d2afc98873ae2fa4f86016dc34904f63c0c6205a45"
+    },
+    {
+      "at": "2027-01-02T06:38:28Z",
+      "block": 78362127,
+      "tx": "0x899fb7b742263b2f2050d51aee0e5a70f72d7d7a845e3c1ba5faefc7ceeb3aa6",
+      "from": "0xfbc0eb7811d477e55261d956df39f0046e192240",
+      "to": "0x9b8a27e03ceba490953cda8ab1291c0e13baf72f",
+      "usdc": 0.001,
+      "internal": true,
+      "explorer": "https://basescan.org/tx/0x899fb7b742263b2f2050d51aee0e5a70f72d7d7a845e3c1ba5faefc7ceeb3aa6"
+    },
+    {
+      "at": "2027-01-02T06:38:28Z",
+      "block": 78363259,
+      "tx": "0xc72362422ca5751e5639b4e685f716f452f08cb59354c3c63bbcdcea50ae72a3",
+      "from": "0xfbc0eb7811d477e55261d956df39f0046e192240",
+      "to": "0x9b8a27e03ceba490953cda8ab1291c0e13baf72f",
+      "usdc": 0.001,
+      "internal": true,
+      "explorer": "https://basescan.org/tx/0xc72362422ca5751e5639b4e685f716f452f08cb59354c3c63bbcdcea50ae72a3"
+    },
+    {
+      "at": "2027-01-02T06:38:28Z",
+      "block": 78379100,
+      "tx": "0x8270216d1b6624abdc8ad5d26314a8d518ef44d9908e2107dec00f6e5303967c",
+      "from": "0xfbc0eb7811d477e55261d956df39f0046e192240",
+      "to": "0x9b8a27e03ceba490953cda8ab1291c0e13baf72f",
+      "usdc": 0.005,
+      "internal": true,
+      "explorer": "https://basescan.org/tx/0x8270216d1b6624abdc8ad5d26314a8d518ef44d9908e2107dec00f6e5303967c"
+    },
+    {
+      "at": "2027-01-02T06:38:28Z",
+      "block": 78396811,
+      "tx": "0xeb2c53b75ea97b95e86b895a4fd504eb574b07ed3553facab48d2ef89da80f09",
+      "from": "0xc9c7b38c0942914fc8ea12063bc92dcd3b581670",
+      "to": "0x9b8a27e03ceba490953cda8ab1291c0e13baf72f",
+      "usdc": 0.001,
+      "internal": false,
+      "explorer": "https://basescan.org/tx/0xeb2c53b75ea97b95e86b895a4fd504eb574b07ed3553facab48d2ef89da80f09"
     }
   ],
   "snapshots": [
@@ -1971,13 +2411,44 @@
           "eth_base": 0.002492
         }
       }
+    },
+    {
+      "at": "2027-01-02T06:38:28Z",
+      "block": 78407667,
+      "balances": {
+        "canonical": {
+          "address": "0x9b8a27e03ceba490953cda8ab1291c0e13baf72f",
+          "label": "RAEN treasury (canonical payTo)",
+          "usdc_base": 21.799562,
+          "eth_base": 1e-06
+        },
+        "agentcash": {
+          "address": "0xfbc0eb7811d477e55261d956df39f0046e192240",
+          "label": "AgentCash (RAEN machine payer)",
+          "usdc_base": 8.143259,
+          "eth_base": 0.001695,
+          "usdc_ethereum": 5.0
+        },
+        "retired": {
+          "address": "0x7861db4efc14a1ed5dd8c96c528a3796560f1393",
+          "label": "RAEN legacy treasury (retired)",
+          "usdc_base": 16.628295,
+          "eth_base": 1e-06
+        },
+        "twin": {
+          "address": "0x9b8a2786a3df7a7837ccfc4e792e9eb90a36f72f",
+          "label": "RAEN twin wallet (no signer)",
+          "usdc_base": 26.696473,
+          "eth_base": 0.002492
+        }
+      }
     }
   ],
-  "updated_at": "2027-01-01T19:57:55Z",
+  "updated_at": "2027-01-02T06:38:28Z",
   "totals": {
-    "external_usdc": 0.468562,
-    "internal_usdc": 2.356,
-    "new_inbound_count": 147,
-    "new_external_count": 10
+    "external_usdc": 0.490562,
+    "internal_usdc": 2.695,
+    "new_inbound_count": 191,
+    "new_external_count": 19
   }
 }
