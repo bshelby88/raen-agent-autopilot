@@ -234,6 +234,41 @@
       "at": "2027-01-01T05:50:13Z",
       "grade": "C",
       "subject": "Your x402 endpoint agent.goinsider.kr graded C (PAYEE_MISMATCH)"
+    },
+    "api.babyblueviper.com": {
+      "url": "https://api.babyblueviper.com/prove",
+      "email": "contact@invinoveritas.dev",
+      "at": "2027-01-02T12:40:21Z",
+      "grade": "C",
+      "subject": "Your x402 endpoint api.babyblueviper.com graded C (PRICE_DRIFT)"
+    },
+    "api.melvea.com": {
+      "url": "https://api.melvea.com/v1/catalog",
+      "email": "hello@melvea.com",
+      "at": "2027-01-02T12:40:24Z",
+      "grade": "C",
+      "subject": "Your x402 endpoint api.melvea.com graded C (PAYEE_MISMATCH)"
+    },
+    "ax-x201-vgd7cd74bq-ew.a.run.app": {
+      "url": "https://ax-x201-vgd7cd74bq-ew.a.run.app/v1/web-intelligence/extract_structured_data",
+      "email": "support@axivor.eu",
+      "at": "2027-01-02T12:40:28Z",
+      "grade": "C",
+      "subject": "Your x402 endpoint ax-x201-vgd7cd74bq-ew.a.run.app graded C (PRICE_DRIFT)"
+    },
+    "inference.taifoon.dev": {
+      "url": "https://inference.taifoon.dev/v1/chat/completions/inkling-2-small",
+      "email": "info@taifoon.io",
+      "at": "2027-01-02T12:40:32Z",
+      "grade": "C",
+      "subject": "Your x402 endpoint inference.taifoon.dev graded C (PRICE_DRIFT)"
+    },
+    "leandrocaladoferreira.com": {
+      "url": "https://leandrocaladoferreira.com/api/package-check",
+      "email": "contato@lcfconsulting.com.br",
+      "at": "2027-01-02T12:40:36Z",
+      "grade": "C",
+      "subject": "Your x402 endpoint leandrocaladoferreira.com graded C (PRICE_DRIFT)"
     }
   },
   "opt_outs": [
@@ -246,15 +281,15 @@
     "list-smith-production.up.railway.app"
   ],
   "last_run": {
-    "at": "2027-01-02T04:46:01Z",
-    "planned": 39,
-    "followup_planned": 0,
-    "sent": 0,
-    "followups_sent": 0,
-    "dry_run": true,
+    "at": "2027-01-02T12:39:40Z",
+    "planned": 47,
+    "followup_planned": 5,
+    "sent": 10,
+    "followups_sent": 5,
+    "dry_run": false,
     "cap": 10,
-    "total_sent": 31,
-    "total_followups": 9
+    "total_sent": 36,
+    "total_followups": 14
   },
   "followups": {
     "agensi.opendata.best": {
@@ -316,6 +351,36 @@
       "last_at": "2027-01-01T05:50:09Z",
       "email": "patrol@verdictrow.com",
       "subject": "Re: Your x402 endpoint list-smith-production.up.railway.app graded C (PAYEE_MISMATCH)"
+    },
+    "astrayaoracle.com": {
+      "stage": 1,
+      "last_at": "2027-01-02T12:40:02Z",
+      "email": "astrayaoracle@gmail.com",
+      "subject": "Re: Your x402 endpoint astrayaoracle.com graded C (PAYEE_MISMATCH)"
+    },
+    "beggar-bot-demand.beggarbot.workers.dev": {
+      "stage": 1,
+      "last_at": "2027-01-02T12:40:05Z",
+      "email": "beggarbot@mail.grokbot.com",
+      "subject": "Re: Your x402 endpoint beggar-bot-demand.beggarbot.workers.dev graded C (PRICE_DRIFT)"
+    },
+    "invinoveritas.dev": {
+      "stage": 1,
+      "last_at": "2027-01-02T12:40:09Z",
+      "email": "contact@invinoveritas.dev",
+      "subject": "Re: Your x402 endpoint invinoveritas.dev graded C (PRICE_DRIFT)"
+    },
+    "marvelous-turbo-tabs.replit.app": {
+      "stage": 1,
+      "last_at": "2027-01-02T12:40:13Z",
+      "email": "x.cameron.x@gmail.com",
+      "subject": "Re: Your x402 endpoint marvelous-turbo-tabs.replit.app graded C (PRICE_DRIFT)"
+    },
+    "octio.xyz": {
+      "stage": 1,
+      "last_at": "2027-01-02T12:40:17Z",
+      "email": "admin@octio.xyz",
+      "subject": "Re: Your x402 endpoint www.octio.xyz graded C (PRICE_DRIFT)"
     }
   }
 }

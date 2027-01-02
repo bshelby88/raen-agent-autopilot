@@ -1,4 +1,4 @@
-# RAEN Autopilot status (2027-01-02T11:39:54Z)
+# RAEN Autopilot status (2027-01-02T12:40:39Z)
 
 - heartbeat: ok=True critical_down=[] noncritical_down=[] block=78425688
   - OK shipgate_health HTTP 200 (228ms) 
@@ -15,5 +15,5 @@
   - retired: 16.628295 USDC Base, 1e-06 ETH Base
   - twin: 26.696473 USDC Base, 0.002492 ETH Base
 - correctness: last run {'at': '2027-01-02T11:39:18Z', 'probed': 300, 'grades': {'A': 259, 'B': 1, 'C': 11, 'F': 29}, 'defects': {'SLOW': 1, 'PRICE_DRIFT': 9, 'DEAD': 29, 'PAYEE_MISMATCH': 2}, 'cursor_before': 1270, 'cursor_after': 1570, 'pool': 30368, 'new_contacts': 8}
-- outreach: sent total 31 last {'at': '2027-01-02T04:46:01Z', 'planned': 39, 'followup_planned': 0, 'sent': 0, 'followups_sent': 0, 'dry_run': True, 'cap': 10, 'total_sent': 31, 'total_followups': 9}
+- outreach: sent total 36 last {'at': '2027-01-02T12:39:40Z', 'planned': 47, 'followup_planned': 5, 'sent': 10, 'followups_sent': 5, 'dry_run': False, 'cap': 10, 'total_sent': 36, 'total_followups': 14}
 - opensea: {'at': '2027-01-02T07:17:14Z', 'assets_checked': 21, 'listed': 0, 'unlisted': 21, 'new_offers': 0, 'total_offers_now': 0}
