@@ -246,12 +246,12 @@
     "list-smith-production.up.railway.app"
   ],
   "last_run": {
-    "at": "2027-01-01T05:49:36Z",
-    "planned": 40,
-    "followup_planned": 9,
-    "sent": 10,
-    "followups_sent": 9,
-    "dry_run": false,
+    "at": "2027-01-02T04:46:01Z",
+    "planned": 39,
+    "followup_planned": 0,
+    "sent": 0,
+    "followups_sent": 0,
+    "dry_run": true,
     "cap": 10,
     "total_sent": 31,
     "total_followups": 9
