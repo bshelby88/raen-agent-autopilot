@@ -1,17 +1,17 @@
-# RAEN Autopilot status (2027-01-02T07:17:14Z)
+# RAEN Autopilot status (2027-01-02T07:38:39Z)
 
-- heartbeat: ok=True critical_down=[] noncritical_down=[] block=78298126
-  - OK shipgate_health HTTP 200 (250ms) 
-  - OK shipgate_ping HTTP 402 (133ms) 
-  - OK shipgate_revenue HTTP 200 (140ms) 
-  - OK worker_health HTTP 200 (131ms) 
-  - OK worker_offers HTTP 200 (133ms) 
-  - OK directory HTTP 200 (134ms) 
-  - OK directory_agents HTTP 200 (120ms) 
+- heartbeat: ok=True critical_down=[] noncritical_down=[] block=78425688
+  - OK shipgate_health HTTP 200 (228ms) 
+  - OK shipgate_ping HTTP 402 (65ms) 
+  - OK shipgate_revenue HTTP 200 (57ms) 
+  - OK worker_health HTTP 200 (75ms) 
+  - OK worker_offers HTTP 200 (79ms) 
+  - OK directory HTTP 200 (120ms) 
+  - OK directory_agents HTTP 200 (90ms) 
 - bazaar RAEN hits: 0
 - ledger totals: {'external_usdc': 0.490562, 'internal_usdc': 2.695, 'new_inbound_count': 191, 'new_external_count': 19} last_block=78407667
-  - canonical: 21.648562 USDC Base, 1e-06 ETH Base
-  - agentcash: 8.275259 USDC Base, 0.001695 ETH Base, 5.0 USDC Ethereum
+  - canonical: 21.800562 USDC Base, 1e-06 ETH Base
+  - agentcash: 8.142259 USDC Base, 0.001695 ETH Base, 5.0 USDC Ethereum
   - retired: 16.628295 USDC Base, 1e-06 ETH Base
   - twin: 26.696473 USDC Base, 0.002492 ETH Base
 - correctness: last run {'at': '2027-01-01T04:30:33Z', 'probed': 300, 'grades': {'A': 257, 'F': 23, 'C': 19, 'B': 1}, 'defects': {'DEAD': 23, 'PAYEE_MISMATCH': 7, 'UNIT_SUSPECT': 1, 'PRICE_DRIFT': 12}, 'cursor_before': 970, 'cursor_after': 1270, 'pool': 29873, 'new_contacts': 14}
