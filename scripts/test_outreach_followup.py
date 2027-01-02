@@ -14,17 +14,17 @@ def dt(s):
 
 
 SENT = {
-    "old.example-owner.com": {"url": "https://old.example-owner.com/api/x", "email": "a@old.example-owner.com",
+    "old.example-owner.com": {"url": "https://old.example-owner.com/api/x", "email": "alice@old.example-owner.com",
                                 "at": "2026-12-01T00:00:00Z", "grade": "C",
                                 "subject": "Your x402 endpoint old.example-owner.com graded C (PRICE_DRIFT)"},
-    "fresh.example-owner.com": {"url": "https://fresh.example-owner.com/api/x", "email": "b@fresh.example-owner.com",
+    "fresh.example-owner.com": {"url": "https://fresh.example-owner.com/api/x", "email": "bob@fresh.example-owner.com",
                                   "at": "2026-12-29T00:00:00Z", "grade": "F",
                                   "subject": "Your x402 endpoint fresh.example-owner.com graded F (DEAD)"},
-    "replied.example-owner.com": {"url": "https://replied.example-owner.com/api/x", "email": "c@replied.example-owner.com",
+    "replied.example-owner.com": {"url": "https://replied.example-owner.com/api/x", "email": "carol@replied.example-owner.com",
                                      "at": "2026-11-01T00:00:00Z", "grade": "C",
                                      "subject": "Your x402 endpoint replied.example-owner.com graded C",
                                      "replied_at": "2026-11-02T00:00:00Z"},
-    "optout.example-owner.com": {"url": "https://optout.example-owner.com/api/x", "email": "d@optout.example-owner.com",
+    "optout.example-owner.com": {"url": "https://optout.example-owner.com/api/x", "email": "dave@optout.example-owner.com",
                                    "at": "2026-11-01T00:00:00Z", "grade": "C",
                                    "subject": "Your x402 endpoint optout.example-owner.com graded C"},
 }
@@ -39,7 +39,7 @@ class TestFollowupPlan(unittest.TestCase):
         due = followup_plan(SENT, {}, ["optout.example-owner.com"], dt("2026-12-05T00:00:00Z"))
         self.assertEqual([d["dom"] for d in due], ["old.example-owner.com"])
         self.assertEqual(due[0]["stage"], 1)
-        self.assertEqual(due[0]["email"], "a@old.example-owner.com")
+        self.assertEqual(due[0]["email"], "alice@old.example-owner.com")
 
     def test_replied_flag_in_sent_record_also_skips(self):
         sent = {"x.example-owner.com": dict(SENT["old.example-owner.com"], replied_at="2026-12-02T00:00:00Z")}
@@ -55,12 +55,35 @@ class TestFollowupPlan(unittest.TestCase):
         # after stage 2 -> sequence complete for old (fresh is unrelated and still stage 1 by then)
         fups2 = {"old.example-owner.com": {"stage": 2, "last_at": "2026-12-12T00:00:00Z"}}
         self.assertEqual(followup_plan(SENT, fups2, ["optout.example-owner.com"], dt("2027-01-30T00:00:00Z")),
-                         [{"dom": "fresh.example-owner.com", "email": "b@fresh.example-owner.com",
+                         [{"dom": "fresh.example-owner.com", "email": "bob@fresh.example-owner.com",
                            "url": "https://fresh.example-owner.com/api/x", "grade": "F",
                            "subject": "Your x402 endpoint fresh.example-owner.com graded F (DEAD)",
                            "first_at": "2026-12-29T00:00:00Z", "stage": 1}])
         sent_old_only = {"old.example-owner.com": SENT["old.example-owner.com"]}
         self.assertEqual(followup_plan(sent_old_only, fups2, [], dt("2027-01-30T00:00:00Z")), [])
+
+    def test_placeholder_and_impersonation_emails_never_get_followups(self):
+        sent = {
+            "agensi.opendata.best": {"url": "https://agensi.opendata.best/api/x", "email": "ceo@apple.com",
+                                        "at": "2026-12-29T04:51:09Z", "grade": "C",
+                                        "subject": "Your x402 endpoint agensi.opendata.best graded C"},
+            "api.vextorium.com": {"url": "https://api.vextorium.com/x", "email": "a@x.com",
+                                     "at": "2026-12-29T04:51:25Z", "grade": "C",
+                                     "subject": "Your x402 endpoint api.vextorium.com graded C"},
+            "gethandora.com": {"url": "https://www.gethandora.com/api", "email": "alan@example.org",
+                                 "at": "2026-12-30T05:49:55Z", "grade": "F",
+                                 "subject": "Your x402 endpoint gethandora.com graded F"},
+            "radarbg.com": {"url": "https://radarbg.com/x", "email": "buyer1@example.fr",
+                             "at": "2026-12-30T05:50:11Z", "grade": "C",
+                             "subject": "Your x402 endpoint radarbg.com graded C"},
+        }
+        self.assertEqual(followup_plan(sent, {}, [], dt("2027-01-01T05:49:00Z")), [])
+        # A real owner address for a vendor domain still gets its follow-up.
+        sent_ok = {"shop.example-owner.com": {"url": "https://www.apple.com/x", "email": "secevent@apple.com",
+                                                 "at": "2026-12-29T00:00:00Z", "grade": "C",
+                                                 "subject": "s"}}
+        due = followup_plan(sent_ok, {}, [], dt("2027-01-02T00:00:00Z"))
+        self.assertEqual([d["dom"] for d in due], ["shop.example-owner.com"])
 
     def test_custom_delays(self):
         due = followup_plan(SENT, {}, ["optout.example-owner.com"], dt("2026-12-06T00:00:00Z"), after_days=[5])
